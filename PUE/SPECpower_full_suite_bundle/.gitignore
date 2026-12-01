@@ -1,0 +1,21 @@
+# OS / Python
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+
+# Archives, downloads and raw data (large; keep outside Git)
+*.zip
+drive-download-*/
+Real Traces for Simulation/raw/
+Real Traces for Simulation/*.pdf
+external_gpu_power_benchmark/benchmark_results/
+E2_analysis_output/*.csv
+
+# Generated caches and large outputs (rebuilt by the scripts)
+*.npy
+Sim_figs/water_validation/usgs_tower_plant_months.csv
+SimulationIteration2/snapshot_before_iteration2/Sim_figs/water_validation/usgs_tower_plant_months.csv
+E2_full_models_and_diagnostics.ipynb
+
+# PDFs (exports and course readings; sources are the .md files)
+*.pdf

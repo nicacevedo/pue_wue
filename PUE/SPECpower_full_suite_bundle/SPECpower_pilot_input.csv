@@ -1,0 +1,12 @@
+result_id,hardware_group,nodes,target_pct,actual_pct,power_W,ops_s,min_inlet_C,source_url
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,0,0.0,166.0,0,26.4,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,10,10.0,247.0,1741378,26.6,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,20,20.0,283.0,3490299,26.9,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,30,30.0,316.0,5232935,26.9,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,40,40.0,349.0,6963446,26.8,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,50,50.0,388.0,8704379,26.6,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,60,60.3,435.0,10501469,26.5,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,70,70.9,506.0,12360238,26.5,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,80,81.9,591.0,14271201,26.6,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,90,90.3,658.0,15733873,26.4,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html
+power_ssj2008-20240422-01401,ASUS_ESC4000-E11_2xXeon8592+_256GB,1,100,99.7,783.0,17371154,26.3,https://www.spec.org/power_ssj2008/results/res2024q2/power_ssj2008-20240422-01401.html

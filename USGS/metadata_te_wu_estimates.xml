@@ -1,0 +1,2138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Amy E. Galanter</origin>
+        <origin>Lillian E. Gorman Sanisaca</origin>
+        <origin>Kenneth D. Skinner</origin>
+        <origin>Melissa A. Harris</origin>
+        <origin>Timothy H. Diehl</origin>
+        <origin>Melissa A. Lombard</origin>
+        <origin>Catherine A. Chamberlin</origin>
+        <origin>Brendan A. McCarthy</origin>
+        <origin>Andrew S. Halper</origin>
+        <origin>Richard Niswonger</origin>
+        <origin>Jana S. Stewart</origin>
+        <origin>Steven L. Markstrom</origin>
+        <origin>Irucka Embry</origin>
+        <origin>Scott Worland</origin>
+        <origin>Kristen J. Valseth</origin>
+        <pubdate>20231031</pubdate>
+        <title>Thermoelectric-power water use reanalysis for the 2008-2020 period by power plant, month, and year for the conterminous United States</title>
+        <geoform>tabular digital data</geoform>
+        <onlink>https://doi.org/10.5066/P9ZE2FVM</onlink>
+        <lworkcit>
+          <citeinfo>
+            <origin>Timothy H. Diehl</origin>
+            <origin>Melissa Harris</origin>
+            <origin>Jennifer C. Murphy</origin>
+            <origin>Susan S. Hutson</origin>
+            <origin>David E. Ladd</origin>
+            <pubdate>2013</pubdate>
+            <title>Methods for estimating water consumption for thermoelectric power plants in the United States</title>
+            <geoform>publication</geoform>
+            <pubinfo>
+              <pubplace>n/a</pubplace>
+              <publish>US Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/sir20135188</onlink>
+          </citeinfo>
+        </lworkcit>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>Previous work by the U.S. Geological Survey (USGS) developed models to estimate the amount of water that is withdrawn and consumed by thermoelectric power plants (Diehl and others, 2013; Diehl and Harris, 2014; Harris and Diehl, 2019 [full citations listed in srcinfo of the metadata file]). This data release presents a historical reanalysis of thermoelectric water use from 2008 to 2020 and includes monthly and annual water withdrawal and consumption estimates, thermodynamically plausible ranges of minimum and maximum withdrawal and consumption estimates, and associated information for 1,360 water-using, utility-scale thermoelectric power plants in the United States.  The term “reanalysis” refers to the process of reevaluating and recalculating water-use data using updated or refined methods, data sources, models, or assumptions. For this case, new estimates of withdrawal and consumption were made using new data sources and methods which involved taking existing historical data and subjecting it to a thorough review and revision to improve accuracy, completeness, and consistency. Reanalysis included incorporating new datasets, refining methodologies, and adjusting for changes in technology, regulations, or knowledge. The goal of reanalysis was to provide more accurate and up-to-date water-use estimates that reflects the most current understanding of water-use patterns and factors affecting water usage in the United States. This historical reanalysis was completed by running thermoelectric water-use models that are based on linked heat-and-water budgets (models contained within this data release). The linked heat-and-water budgets are constrained by the following data (also contained within this data release): power plant generation and cooling system technologies, the quantity of fuels consumed and electricity generated, as well as environmental variables. The heat-budget component of the models calculates the amount of waste heat (fuel heat that is not converted to electricity) that is removed from the steam used to drive the turbines that generate electricity. The waste heat is transferred to the cooling system in a thermoelectric power plant’s condenser, which is defined as the condenser duty (Diehl and others, 2013). The water-budget component of the models calculates the amount of water that is withdrawn and consumed based on plant-specific condenser duty, and environmental variables (air temperatures, water temperatures, wind speed, and elevation). The models were updated using the same formulation previously developed (Diehl and others, 2013) and updates include enhancements of automatic data collectors, nationally consistent and operational environmental variables, and simulated water temperatures for plant intakes provided by the USGS National Hydrologic Model (Regan and others, 2018; Hay and others, 2023). These new features enable reproducibility and are an important step toward an operational modeling framework for making nationally consistent historical and forecasted future water-use estimates that are independent of Federal plant-operator reported water withdrawal and consumption data. Total estimated water withdrawal (including fresh and saline sources) ranged from 132 billion gallons per day (Bgal/d) in 2008 to 80 Bgal/d in 2020. Total estimated water consumption (including only fresh sources; consumption at coastal saline plants was not modeled) ranged from 3.6 Bgal/d in 2008 to 2.7 Bgal/d in 2020. Gorman Sanisaca and others, 2023, provides monthly condenser duty estimates and associated information from 2008 to 2020 that are used by the models reported here for estimating withdrawals and consumption.</abstract>
+      <purpose>This water-use reanalysis supports the Water Availability and Use Science Program goals of determining the quantity and quality of water that is available for human and ecological uses, now and in the future and helps to identify where and when the Nation may have challenges meeting its demand for water because of insufficient water quantity or quality. National data, consistently estimated, that accounts for water removed (withdrawal) and consumed, respectively, from a groundwater or surface-water source provides needed information of how water is used for thermoelectric water use and can be used to evaluate the balance between supply and demand.</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20080101</begdate>
+          <enddate>20201231</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>ground condition</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>As needed</update>
+    </status>
+    <spdom>
+      <descgeog>Conterminous United States</descgeog>
+      <bounding>
+        <westbc>-124.9805</westbc>
+        <eastbc>-66.0938</eastbc>
+        <northbc>48.9225</northbc>
+        <southbc>24.6870</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>water use</themekey>
+        <themekey>power generation water use</themekey>
+        <themekey>water supply and demand</themekey>
+        <themekey>water budget</themekey>
+        <themekey>hydrology</themekey>
+        <themekey>water-energy nexus</themekey>
+        <themekey>water census</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:63adc826d34e92aad3ca5af4</themekey>
+      </theme>
+      <place>
+        <placekt>Conterminous United States</placekt>
+        <placekey>USA</placekey>
+      </place>
+    </keywords>
+    <accconst>None.  Please see 'Distribution Info' for details.</accconst>
+    <useconst>None.  Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Amy E. Galanter</cntper>
+          <cntorg>U.S. Geological Survey, New Mexico Water Science Center</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>6700 Edith Blvd. NE</address>
+          <city>Albuquerque</city>
+          <state>NM</state>
+          <postal>87113</postal>
+        </cntaddr>
+        <cntvoice>(505) 816-1009</cntvoice>
+        <cntemail>agalanter@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+    <datacred>U.S. Geological Survey Water Availability and Use Program
+U.S. Energy Information Administration</datacred>
+    <native>Data set created using a Windows operating system (and also functional on Unix) using Python 3.10.5 (https://docs.python.org/release/3.10.5/) and R-4.1.1 (https://cran.r-project.org/bin/windows/base/old/4.1.1/) and rtools4.0 (https://cran.r-project.org/bin/windows/Rtools/rtools40.html). Python dependencies are detailed in environment.yml.  Please see Gorman Sanisaca and others 2023 for R dependencies.
+File names and file sizes:
+
+0_env_data_pullers/gridMET_puller.py (13 KB)
+0_env_data_pullers/pull_env_data.py (6 KB)
+0_env_data_pullers/water_temp_compiler.py (10 KB)
+1_model_inputs/CTI_input.csv (5 KB)
+1_model_inputs/missingWTdata.csv (3 KB)
+1_model_inputs/NOAA_SST_glsea_saline_wtemp.csv (493 KB)
+1_model_inputs/seg_tave_water_070722_subset.csv (2,015,582 KB)
+1_model_inputs/te_plants.csv (127 KB)
+1_model_inputs/TOWERmodelPlantChar.csv (33 KB)
+2_intermediate_data/cd_env_2008-2020.csv (22,724 KB)
+3_run_model/compileFEWSRtowerForRelease.R (12 KB)
+3_run_model/fewsr.R (153 KB)
+3_run_model/formatENV.R (12 KB)
+3_run_model/Prep_FEWSR_loop.R (10 KB)
+3_run_model/Prep_Tower_loop.R (5 KB)
+3_run_model/run_fewsr_mult_years.R (3 KB)
+3_run_model/Tower_model.R (19 KB)
+3_run_model/wrapper_models.R (6 KB)
+4_model_results/published_annual_thermoelectric_water_use_estimates_2008-2020.csv (3,184 KB)
+4_model_results/published_monthly_thermoelectric_water_use_estimates_2008-2020.csv (27,201 KB)
+environment.yml (5 KB)
+README.txt (13 KB)
+README.html (15 KB)
+
+Regarding the software released within this data release, the following disclaimer applies:
+This software is preliminary or provisional and is subject to revision. It is being provided to meet the need for timely best science. The software has not received final approval by the U.S. Geological Survey (USGS). No warranty, expressed or implied, is made by the USGS or the U.S. Government as to the functionality of the software and related material nor shall the fact of release constitute any such warranty. The software is provided on the condition that neither the USGS nor the U.S. Government shall be held liable for any damages resulting from the authorized or unauthorized use of the software
+
+This software is in the public domain because it contains materials that originally came from the U.S. Geological Survey, an agency of the United States Department of Interior. For more information, see the USGS copyright policy.
+
+Although this software program has been used by the U.S. Geological Survey (USGS), no warranty, expressed or implied, is made by the USGS or the U.S. Government as to the accuracy and functioning of the program and related program material nor shall the fact of distribution constitute any such warranty, and no responsibility is assumed by the USGS in connection therewith. This software is provided "AS IS"</native>
+    <crossref>
+      <citeinfo>
+        <origin>Lillian E. Gorman Sanisaca</origin>
+        <origin>Amy E. Galanter</origin>
+        <origin>Kenneth D. Skinner</origin>
+        <origin>Melissa A. Harris</origin>
+        <origin>Timothy H. Diehl</origin>
+        <origin>Andrew S. Halper</origin>
+        <origin>Tristan G. Mohs</origin>
+        <origin>Victor L. Roland</origin>
+        <origin>Jana S. Stewart</origin>
+        <origin>Richard Niswonger</origin>
+        <pubdate>20230000</pubdate>
+        <title>Thermoelectric-power condenser duty estimates by month and cooling type for use to calculate water use by power plant for the 2008-2020 reanalysis period for the conterminous United States</title>
+        <geoform>tabular digital data</geoform>
+        <onlink>https://doi.org/10.5066/P9XG876W</onlink>
+      </citeinfo>
+    </crossref>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>The attribute values have been cross-checked with reported and published data for USGS model estimates and U.S. Energy Information Administration (EIA)-reported data.</attraccr>
+    </attracc>
+    <logic>Data were compared to previously-published USGS model estimates and EIA datasets. Data are complete and accurate with no duplications or omissions.</logic>
+    <complete>Dataset is considered complete for the information presented, as described in the abstract. Users are advised to read the rest of the metadata record carefully for additional details.</complete>
+    <posacc>
+      <horizpa>
+        <horizpar>Thermoelectric power plant location data obtained from EIA, U.S. Environmental Protection Agency (EPA), and National Energy Technology Laboratory (NETL) databases were evaluated, verified, and where needed, modified using standard geographic information system (GIS) procedures. These verified location data were used to run the models and the results represent water use at those verified locations. Note that the latitude and longitude values associated with thermoelectric power plants provided in this data release are not the values that were used to produce the model results. Due to the USGS policy to not release specific locations of thermoelectric power plant locations (see README(.txt or .html) part 3b), and in order for the scripts to run, latitude and longitude values are provided that were interpolated from the centroid of the Watershed Boundary Dataset Hydrologic Unit Code 12 (HUC12)(Luukkonen and others, 2023; full citation available in citeinfo for this reference).</horizpar>
+      </horizpa>
+      <vertacc>
+        <vertaccr>Thermoelectric power plant elevation data obtained from EIA, U.S. Environmental Protection Agency (EPA), and National Energy Technology Laboratory (NETL) databases were evaluated, verified, and where needed, modified using standard geographic information system (GIS) procedures.</vertaccr>
+      </vertacc>
+    </posacc>
+    <lineage>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>National Oceanic and Atmospheric Administration</origin>
+            <pubdate>20220913</pubdate>
+            <title>Great Lakes Surface Environmental Analysis that uses the Advanced Clear-sky Processor for Oceans</title>
+            <geoform>tabular digital data</geoform>
+            <onlink>https://coastwatch.glerl.noaa.gov/erddap/griddap/GLSEA_ACSPO_GCS.html?sst%</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20080101</begdate>
+              <enddate>20201231</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>20220913</srccurr>
+        </srctime>
+        <srccitea>ASPCO GLSEA</srccitea>
+        <srccontr>Water temperature data at locations where power plants withdraw water from the Great Lakes.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Irucka Embry</origin>
+            <pubdate>20190108</pubdate>
+            <title>Original FEWSR (github repository of Forced Evaporation Surface Water R)</title>
+            <geoform>application/service</geoform>
+            <onlink>https://github.com/iembry-USGS/FEWSR</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2015</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>FEWSR v0.1</srccitea>
+        <srccontr>This is the first publicly available version of the Forced Evaporation Water Surface R (FEWSR) codes and was used as a basis for the fewsr.R script.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Andrew R Bock</origin>
+            <origin>Marilyn Santiago</origin>
+            <origin>Michael E Wieczorek</origin>
+            <origin>Sydney S Foks</origin>
+            <origin>Melissa A Lombard</origin>
+            <pubdate>2020</pubdate>
+            <title>Geospatial Fabric for National Hydrologic Modeling, version 1.1</title>
+            <geoform>dataset</geoform>
+            <pubinfo>
+              <pubplace>https://www.sciencebase.gov</pubplace>
+              <publish>U.S. Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.5066/p971jagf</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2020</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>2020</srccurr>
+        </srctime>
+        <srccitea>Geospatial Fabric V1.1</srccitea>
+        <srccontr>Stream segments (gsf_v11_id in te_plants.csv) nearest to thermoelectric power plants were identified in a GIS. These segment ids were used to link to the prms_id unique to SNTemp data (Sanders and others, 2017; Regan and others, 2018; Hay and others, 2023).</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Climatology Lab</origin>
+            <pubdate>2021</pubdate>
+            <title>gridMET: daily high-spatial resolution (~4km, 1/24th degree) surface meterological data covering the contiguous US from 1979-yesterday</title>
+            <geoform>tabular digital data</geoform>
+            <othercit>Abatzoglou, J.T., 2013, Development of gridded surface meteorological data for ecological applications and modelling. International Journal of Climatology, 33(1), pp.121-131.
+
+Stull, R., 2011, Wet-Bulb Temperature from Relative Humidity and Air Temperature, *Journal of Applied Meteorology and Climatology*,50(11), 2267-2269, https://doi.org/10.1175/JAMC-D-11-0143.1
+
+Allen, Richard G. and others, 1998, FAO Irrigation and Drainage Paper No. 56, Food and Agriculture Organization of the United Nations, Rome, 56.97: e15,http://www.climasouth.eu/sites/default/files/FAO%2056.pdf</othercit>
+            <onlink>https://www.climatologylab.org/gridmet.html</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20080101</begdate>
+              <enddate>20201231</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>20230330</srccurr>
+        </srctime>
+        <srccitea>gridMET</srccitea>
+        <srccontr>Environmental variables, including air temperature, relative humidity (to calculate wet-bulb temperature), wind speed, grass reference evapotranspiration (to calculate open water evaporation), were pulled from the above URL using gridMET_puller.py</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Timothy H. Diehl</origin>
+            <origin>Melissa Harris</origin>
+            <origin>Jennifer C. Murphy</origin>
+            <origin>Susan S. Hutson</origin>
+            <origin>David E. Ladd</origin>
+            <pubdate>2013</pubdate>
+            <title>Methods for estimating water consumption for thermoelectric power plants in the United States</title>
+            <geoform>publication</geoform>
+            <pubinfo>
+              <pubplace>n/a</pubplace>
+              <publish>US Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/sir20135188</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2010</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Methods, 2013</srccitea>
+        <srccontr>Methods and input data for the 'Tower' and 'FEWSR' (Forced Evaporation Water Surface R) models are within this publication.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Timothy H. Diehl</origin>
+            <origin>Melissa A. Harris</origin>
+            <pubdate>2014</pubdate>
+            <title>Withdrawal and consumption of water by thermoelectric power plants in the United States, 2010</title>
+            <geoform>publication</geoform>
+            <pubinfo>
+              <pubplace>n/a</pubplace>
+              <publish>US Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/sir20145184</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2010</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Methods, 2014</srccitea>
+        <srccontr>Methods and input data for the 'Tower' and 'FEWSR' (Forced Evaporation Water Surface R) models are within this publication.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Melissa A. Harris</origin>
+            <origin>Timothy H. Diehl</origin>
+            <pubdate>2019</pubdate>
+            <title>Withdrawal and consumption of water by thermoelectric power plants in the United States, 2015</title>
+            <geoform>publication</geoform>
+            <pubinfo>
+              <pubplace>n/a</pubplace>
+              <publish>US Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/sir20195103</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2015</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Methods, 2019a</srccitea>
+        <srccontr>Methods and input data for the 'Tower' and 'FEWSR' (Forced Evaporation Water Surface R) models are within this publication.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Melissa A Harris</origin>
+            <origin>Timothy H Diehl</origin>
+            <pubdate>2019</pubdate>
+            <title>Water withdrawal and consumption estimates for thermoelectric power plants in the United States, 2015 (ver. 1.1, February 2021)</title>
+            <geoform>dataset</geoform>
+            <pubinfo>
+              <pubplace>https://www.sciencebase.gov</pubplace>
+              <publish>U.S. Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.5066/p9v0t04b</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2015</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Methods, 2019b</srccitea>
+        <srccontr>Input data for the 'Tower' and 'FEWSR' (Forced Evaporation Water Surface R) models are within this publication.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>S.L. Markstrom</origin>
+            <pubdate>20220707</pubdate>
+            <title>Estimates of stream temperatures from the National Hydrologic Model</title>
+            <geoform>tabular digital data</geoform>
+            <othercit>The following publications describe methods and description of the SNTemp model, the National Hydrologic Model (NHM),  the most recent calibration of the NHM, and the version of the Precipitation-Runoff Modeling System (PRMS) that was used to run the NHM, respectively:  
+
+Sanders, M.J., Markstrom, S.L., Regan, R.S., and Atkinson, R.D., 2017, Documentation of a daily mean stream temperature module—An enhancement to the Precipitation-Runoff Modeling System: U.S. Geological Survey Techniques and Methods, book 6, chap. D4, 18 p., https://doi.org/10.3133/tm6D4.
+
+Regan, R. S., Markstrom, S. L., Hay, L. E., Viger, R. J., Norton, P. A., Driscoll, J. M., &amp; LaFontaine, J. H. (2018). Description of the national hydrologic model for use with the precipitation-runoff modeling system (prms) (No. 6-B9). US Geological Survey.
+
+Hay, L.E., LaFontaine, J.H., Van Beusekom, A.E., Norton, P.A., Farmer, W.H.,Regan, R.S., Markstrom, S.L., and Dickinson, J.E., 2023, Parameter estimation at the conterminous United States scale and streamflow routing enhancements for the National Hydrologic Model application of the Precipitation-Runoff Modeling System (NHM-PRMS): U.S. Geological Survey Techniques and Methods, book 6, chap. B10, XX p.,https://doi.org/10.3133/tm6B10. 
+
+PRMS version 5.2.1 was used (released February 10, 2022 and available at https://www.usgs.gov/software/precipitation-runoff-modeling-system-prms).</othercit>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20080101</begdate>
+              <enddate>20201231</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>SNTemp</srccitea>
+        <srccontr>Stream temperatures at stream segments near a power plant location (this citation is for the publication of the model, the estimates used are stored in 1_model_inputs/seg_tave_water_070722_subset.csv)</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>National Oceanic and Atmospheric Administration</origin>
+            <pubdate>20220926</pubdate>
+            <title>Sea Surface Temperature from the National Oceanic and Atmospheric Administration</title>
+            <geoform>tabular digital data</geoform>
+            <onlink>https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20080101</begdate>
+              <enddate>20201231</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>20220926</srccurr>
+        </srctime>
+        <srccitea>SST NOAA</srccitea>
+        <srccontr>Water temperature data at locations where power plants withdraw water from the ocean.</srccontr>
+      </srcinfo>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Carol L. Luukkonen</origin>
+            <origin>Ayman H. Alzraiee</origin>
+            <origin>Joshua D. Larsen</origin>
+            <origin>Donald Martin</origin>
+            <origin>Deidre M. Herbert</origin>
+            <origin>Cheryl A. Buchwald</origin>
+            <origin>Natalie A. Houston</origin>
+            <origin>Lisa D. Miller</origin>
+            <origin>Kristen J. Valseth</origin>
+            <origin>Scott Paulinski</origin>
+            <origin>Richard Niswonger</origin>
+            <origin>Jana S. Stewart</origin>
+            <origin>Cheryl A. Dieter</origin>
+            <pubdate>2023</pubdate>
+            <title>National watershed boundary dataset (HUC12) for the conterminous United States, retrieved 10/26/2022</title>
+            <geoform>vector digital data</geoform>
+            <onlink>https://doi.org/10.5066/P9FUL880</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <sngdate>
+              <caldate>2023</caldate>
+            </sngdate>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>WBD HUC12</srccitea>
+        <srccontr>This version of the hydrologic unit code 12 (HUC12) of the Watershed Boundary dataset was used to spatially link thermoelectric power plants locations to the HUC12.</srccontr>
+      </srcinfo>
+      <procstep>
+        <procdesc>Gridded climate data was pulled from gridMET (https://www.climatologylab.org/gridmet.html) using the gridMET_puller.py, processing steps are detailed within this script. The thermoelectric power plant location was used to pull data from gridMET at the 4 KM gridcell for the following variables: air temperature, relative humidity, wind speed, and grass reference evapotranspiration. Calculations within Stull (2011) and Allen  and others (1998) [full citatons listen in &lt;othercit&gt;]were used to calculate wet bulb temperature and open water evaporation, respectively. Units were converted and data were formatted to a dataframe with evnironmental variables at the thermoelectric power plant level.</procdesc>
+        <srcused>gridMET</srcused>
+        <procdate>20210515</procdate>
+        <proccont>
+          <cntinfo>
+            <cntperp>
+              <cntper>Amy E Galanter</cntper>
+              <cntorg>U.S. Geological Survey, ROCKY MOUNTAIN REGION</cntorg>
+            </cntperp>
+            <cntpos>Hydrologist</cntpos>
+            <cntaddr>
+              <addrtype>mailing and physical</addrtype>
+              <address>6700 Edith Blvd NE</address>
+              <city>Albuquerque</city>
+              <state>NM</state>
+              <postal>87113</postal>
+              <country>US</country>
+            </cntaddr>
+            <cntvoice>505-816-1009</cntvoice>
+            <cntemail>agalanter@usgs.gov</cntemail>
+          </cntinfo>
+        </proccont>
+      </procstep>
+      <procstep>
+        <procdesc>The Great Lakes Surface Environmental Analysis (ASPCO GLSEA) data from the National Oceanic and Atmospheric Administration were downloaded and converted from a netCDF file to a point feature layer in a GIS. The ASPCO GLSEA data included  the latitude and longitude of each Great Lake surface temperature point. The ASPCO GLSEA data were then spatially-joined to the nearest thermoelectric plant that uses Great Lakes water for cooling. The spatially joined dataset was then visually inspected to confirm a correct pairing of the data points. The paired ASPCO GLSEA and thermoelectric point data were exported from the GIS. The paired ASPCO GLSEA and thermoelectric point data were then joined with monthly ASPCO GLSEA data for the time period 2008 to 2020 using the latitude and longitude fields as a unique identifier to match with ASPCO GLSEA monthly data. A moving average filter was applied to the data to replace values of 0.2 which denote a frozen water surface. The moving average filter length is based on the number of concurrent 0.2 values.</procdesc>
+        <srcused>ASPCO GLSEA</srcused>
+        <procdate>20220913</procdate>
+        <proccont>
+          <cntinfo>
+            <cntperp>
+              <cntper>Kenneth D Skinner</cntper>
+              <cntorg>U.S. Geological Survey, NW-PACIFIC ISLAND REG</cntorg>
+            </cntperp>
+            <cntpos>Hydrologist</cntpos>
+            <cntaddr>
+              <addrtype>mailing address</addrtype>
+              <address>Mail Stop 939, 230 Collins Road</address>
+              <city>Boise</city>
+              <state>ID</state>
+              <postal>83702</postal>
+              <country>US</country>
+            </cntaddr>
+            <cntvoice>208-387-1343</cntvoice>
+            <cntfax>208-387-1372</cntfax>
+            <cntemail>kskinner@usgs.gov</cntemail>
+          </cntinfo>
+        </proccont>
+      </procstep>
+      <procstep>
+        <procdesc>The Sea Surface Temperature (SST) data from the National Oceanic and Atmospheric Administration were downloaded and converted from a netCDF file to a point feature layer in a GIS.  The SST data included the latitude and longitude of each SST point.  The SST data were then spatially joined to the nearest thermoelectric power plant that uses coastal saline water for cooling. The spatially-joined dataset was then visually inspected to confirm a correct pairing of the data points and the paired SST and thermoelectric power plant point data were exported from the GIS. The thermoelectric power plant point data paired with the SST point were then joined with monthly SST data for the time period 2008 to 2020 using the latitude and longitude fields as a unique identifier to match with SST monthly data.</procdesc>
+        <srcused>SST NOAA</srcused>
+        <procdate>20220926</procdate>
+        <proccont>
+          <cntinfo>
+            <cntperp>
+              <cntper>Kenneth D Skinner</cntper>
+              <cntorg>U.S. Geological Survey, NW-PACIFIC ISLAND REG</cntorg>
+            </cntperp>
+            <cntpos>Hydrologist</cntpos>
+            <cntaddr>
+              <addrtype>mailing address</addrtype>
+              <address>Mail Stop 939, 230 Collins Road</address>
+              <city>Boise</city>
+              <state>ID</state>
+              <postal>83702</postal>
+              <country>US</country>
+            </cntaddr>
+            <cntvoice>208-387-1343</cntvoice>
+            <cntfax>208-387-1372</cntfax>
+            <cntemail>kskinner@usgs.gov</cntemail>
+          </cntinfo>
+        </proccont>
+      </procstep>
+      <procstep>
+        <procdesc>Stream Temperature Network (SNTemp) estimates at segments of the National Hydrologic Model (NHM) were pulled from the provided csv file (seg_tave_water_070722_subset.csv). This csv file is a subset (only 2008-01-01 throug 2020-12-31) provided by a model run from 07/07/2022 by Steve Markstrom using the NHM (Regan and others, 2018; Hay and others, 2023). Processing steps are detailed in water_temp_compiler.py. Thermoelectric power plant locations were linked to the gsf_v11_id (identified from source Geospatial Fabric V1.1) using a GIS, and that identifier was linked to the prms_id. Within water_temp_compiler.py, thermoelectric power plants with a prms_id were linked to the SNTemp dataset, compiling daily temperature data for the stream segment near the thermoelectric power plant. Values above 35 degrees Celsius or below 0 degrees Celsius were replace with 'NAN' and monthly averages of the daily data were calculated.</procdesc>
+        <srcused>SNTemp</srcused>
+        <srcused>Geospatial Fabric V1.1</srcused>
+        <procdate>20220930</procdate>
+        <proccont>
+          <cntinfo>
+            <cntperp>
+              <cntper>Amy E Galanter</cntper>
+              <cntorg>U.S. Geological Survey, ROCKY MOUNTAIN REGION</cntorg>
+            </cntperp>
+            <cntpos>Hydrologist</cntpos>
+            <cntaddr>
+              <addrtype>mailing and physical</addrtype>
+              <address>6700 Edith Blvd NE</address>
+              <city>Albuquerque</city>
+              <state>NM</state>
+              <postal>87113</postal>
+              <country>US</country>
+            </cntaddr>
+            <cntvoice>505-816-1009</cntvoice>
+            <cntemail>agalanter@usgs.gov</cntemail>
+          </cntinfo>
+        </proccont>
+      </procstep>
+      <procstep>
+        <procdesc>Thermoelectric water withdrawals and consumption were estimated for power plants with generating capacities of at least one megawatt in the conterminous U.S. 2008-2020 based on the reported methods described in Methods, 2013, Methods 2014, Methods, 2019a, and Methods 2019b [respectively Diehl and others (2013); Diehl and Harris (2014); Harris and Diehl (2019a) and Harris and Diehl (2019b)] with the exception of the environmental variables described in processing steps 1-4. This was accomplished using the workflow that is scripted with the wrapper_models.R script. Briefly, for all years, input data containing condenser duty loads and environmental data were checked and corrected for instances of duplicate data, and duplicates were removed. The water temperatures for plants receiving water through groundwater and municipal sources were replaced with the annual average dry bulb temperature at that plant. The water temperature for plants receiving water from cooling ponds were replaced with the monthly average dry bulb temperature at that plant. Any instances of missing water temperature data were also set to the monthly average dry bulb temperature. After these replacements, all water temperature values less than 0 degrees Celsius were reassigned to 0. The FEWSR and TOWER models (using original version FEWSR v0.1 as a basis for the fewsr.R script and scripts written by Scott Worland as a basis for the Tower_model.R script) were then used to calculate water withdrawals and water consumption using the inputs given, with the following exceptions: 1) For modeling water use in recirculating towers only, any monthly average dry bulb temperatures less than 4.44 degrees Celsius were reassigned to 4.44; 2) Plant 6035 was given double the pond acreage in 2015 and following years. The following parameters were used in the FEWSR model: 1) For lake cooling, minimum heat loading was set to 0.1, for rivers, 0.2, and for ponds, 0.1; 2) The input wind function coefficients for lakes were a = 1.04, b = 1.05, and c = 0. For rivers, they were a = 2.96, b = 0.64, and c = 0. For ponds, a = 2.465993817, b = 0, and c = 0.123395469.The following parameters were used in the TOWER model: min_T = 4.4444, min_approach = 5, max_approach = 15, cond_approach = 5, min_stream = 79, and steam_cushion = 5.</procdesc>
+        <srcused>Methods, 2013</srcused>
+        <srcused>Methods, 2014</srcused>
+        <srcused>Methods, 2019a</srcused>
+        <srcused>Methods, 2019b</srcused>
+        <srcused>FEWSR v0.1</srcused>
+        <procdate>20221001</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <spref>
+    <horizsys>
+      <geograph>
+        <latres>0.000005</latres>
+        <longres>0.000005</longres>
+        <geogunit>Decimal degrees</geogunit>
+      </geograph>
+      <geodetic>
+        <horizdn>WGS 1984</horizdn>
+        <ellips>WGS 1984</ellips>
+        <semiaxis>6378137.0</semiaxis>
+        <denflat>298.257223563</denflat>
+      </geodetic>
+    </horizsys>
+  </spref>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>pull_env_data.py</enttypl>
+        <enttypd>Wrapper script for the python scripts. Runs the functions included in  gridMET_puller.py and water_temp_compiler.py and merges their outputs. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>gridMET_puller.py</enttypl>
+        <enttypd>Python script to pull and format environmental variables from gridMET. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>water_temp_compiler.py</enttypl>
+        <enttypd>Python script to link water temperature data from SNTemp, ASPCO GLSEA, and SST NOAA datasets. See README(.txt or .html)and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>CTI_input.csv</enttypl>
+        <enttypd>Comma Separated Value (csv) file containing parameters for the tower model. This file serves as a lookup table for cooling tower design characteristics (Merkel tower characteristic, described in Diehl and others (2013)). Since the details of each thermoelectric power plant's cooling tower design are largely unknown, this lookup table can be used to estimate the differences in temperature between water at different stages of the cooling process and the wet bulb temperature of the air. Some relationships are affected by the elevation of the thermoelectric power plant; therefore the lookup table includes a lower elevation (600 ft) and a higher elevation (3500 ft). It is noted that there are thermoelectric power plants outside of this elevation range, and this impact has not yet been evaluated.</enttypd>
+        <enttypds>Diehl and others (2013)</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>C</attrlabl>
+        <attrdef>Empirical coefficient based on cooling tower design</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.6</rdommin>
+            <rdommax>2.5</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>n</attrlabl>
+        <attrdef>Empirical value that depends on tower design</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-0.8</rdommin>
+            <rdommax>-0.6</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Range</attrlabl>
+        <attrdef>The difference in temperature (degrees Fahrenheit) between hot water entering the cooling tower and the cooler water in the cooling tower basin.</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>10</rdommin>
+            <rdommax>25</rdommax>
+            <attrunit>Fahrenheit</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Approach_600</attrlabl>
+        <attrdef>The difference in temperature (degrees Fahrenheit) of the water in a cooling tower basin compared to the wet bulb temperature of the ambient air. 600 refers to the lower elevation (in feet) for this lookup table.</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3.967</rdommin>
+            <rdommax>22.686</rdommax>
+            <attrunit>Fahrenheit</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Approach_3500</attrlabl>
+        <attrdef>The difference in temperature (degrees Fahrenheit) of the water in a cooling tower basin compared to the wet bulb temperature of the ambient air. 3500 refers to the upper elevation (in feet) for this lookup table..</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3.281</rdommin>
+            <rdommax>20.504</rdommax>
+            <attrunit>Fahrenheit</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>WBT</attrlabl>
+        <attrdef>Wet bulb air temperature (degrees Fahrenheit)</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>68</rdommin>
+            <rdommax>78</rdommax>
+            <attrunit>Fahrenheit</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>LG</attrlabl>
+        <attrdef>The mass ratio of water flow to dry air flow (L/G) in cooling towers.</attrdef>
+        <attrdefs>Diehl and others (2013)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.2</rdommin>
+            <rdommax>1.8</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>missingWTdata.csv</enttypl>
+        <enttypd>Comma Separated Value (csv) file containing information about thermoelectric plants for which water temperature data are unavailable.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)- assigned unique power plant code</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>160</rdommin>
+            <rdommax>58503</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>YEAR</attrlabl>
+        <attrdef>The year for which a surrogate air temperature was substituted for a plant's water temperature if the water source was a public-supply delivery, fresh groundwater, or if the cooling system was a recirculating pond.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2008</rdommin>
+            <rdommax>2020</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>gw_municipal</attrlabl>
+        <attrdef>Indicator that a plant's water source was fresh groundwater or a public-supply delivery, in which case an annual average dry-bulb air temperature was substituted for water temperature.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>1</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>pond</attrlabl>
+        <attrdef>Indicator that a plant's cooling system is a recirculating pond and monthly average dry-bulb air temperature was substituted for water temperature.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>1</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>NOAA_SST_glsea_saline_wtemp.csv</enttypl>
+        <enttypd>Comma Separated Value (csv) file containing water temperature data by plant for thermoelectric power plants that withdraw water from coastal saline or the great lakes.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)- assigned unique power plant code.</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>246</rdommin>
+            <rdommax>59764</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>w_tmp_C</attrlabl>
+        <attrdef>Temperature of the water source in degrees Celsius.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-0.869285703</rdommin>
+            <rdommax>31.49322319</rdommax>
+            <attrunit>Celsius</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>month</attrlabl>
+        <attrdef>Numeric representation of the month of the year where 1 is January and 12 is December.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>12</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>year</attrlabl>
+        <attrdef>The water temperature data year.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2008</rdommin>
+            <rdommax>2020</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>t_source</attrlabl>
+        <attrdef>The source of the water temperature data.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>saline</edomv>
+            <edomvd>National Oceanic and Atmospheric Administration (NOAA) sea surface water temperatures</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>glsea</edomv>
+            <edomvd>Great Lakes Surface Environmental Analysis (ASPCO GLSEA) water temperatures</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>seg_tave_water_070722_subset.csv</enttypl>
+        <enttypd>Large file (&gt;2 GB) containing daily stream temperatures  (degrees Celsius). Rows are dates (format YYYY-MM-DD) and columns are segment ids as defined by the SNTemp model.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>te_plants.csv</enttypl>
+        <enttypd>Comma Separated Value (csv) file containing data related to the power plants used in this study.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)- assigned unique power plant code.</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>64408</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>state</attrlabl>
+        <attrdef>EIA-reported state two letter abbreviation in which the thermoelectric power plant is located</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>EIA reported state</codesetn>
+            <codesets>Form EIA860: https://www.eia.gov/electricity/data/eia860/;Form EIA923: https://www.eia.gov/electricity/data/eia923/</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>water_source</attrlabl>
+        <attrdef>Source of water supplying cooling water to a thermoelectric power plant. This attribute was determined by inspecting a variety of sources of data, including data from the EIA, Google Earth, and EPA.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>sw_fresh</edomv>
+            <edomvd>surface water, fresh</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_fresh</edomv>
+            <edomvd>groundwater, fresh</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_sw_mix</edomv>
+            <edomvd>a mix of groundwater and surface water (split source)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>sw_saline</edomv>
+            <edomvd>coastal saline</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>reclaimed_ww</edomv>
+            <edomvd>reclaimed waste-water</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>municipal</edomv>
+            <edomvd>municipal (public supply)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>sw_muni_mix</edomv>
+            <edomvd>a mix of surface water and municipal water (split source)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_muni_mix</edomv>
+            <edomvd>a mix of groundwater and municipal water (split source)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>gsf_v11_id</attrlabl>
+        <attrdef>Stream segment associated with the Geospatial Fabric V1.1</attrdef>
+        <attrdefs>Bock and others (2020)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>unique id associated with the Geospatial Fabric V1.1 stream segment id. Indicators 'Great Lakes' indicate that ASPCO GLSEA data were used, indicators 'NOAA saline' indicate that NOAA SST data were used.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>prms_id</attrlabl>
+        <attrdef>Stream segment associated with the National Hydrologic Model (NHM) (Regan and others, 2018; Hay and others, 2023)</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>13</rdommin>
+            <rdommax>58476</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>elev_ft</attrlabl>
+        <attrdef>Elevation of power plant in feet (ft) above sea level, vertical datum NAVD88.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-175.24</rdommin>
+            <rdommax>6983.22</rdommax>
+            <attrunit>feet</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>pond_acres</attrlabl>
+        <attrdef>The water-surface area of a recirculating cooling pond in acres. Note that 1000000.0 is a flag that is used for non-recirculating ponds</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2.70412099</rdommin>
+            <rdommax>1000000.0</rdommax>
+            <attrunit>acres</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>latitude</attrlabl>
+        <attrdef>Latitude in WGS84 projection. Note that the values in this csv are not the values that were used to produce the model results, but instead were determined due to the USGS policy that does not allow the release of specific locations of thermoelectric power plants (see README(.txt or .html) part 3b), latitude values were interpolated from the centroid of the HUC12.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>25.500249</rdommin>
+            <rdommax>48.971806</rdommax>
+            <attrunit>degrees</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>longitude</attrlabl>
+        <attrdef>Longitude in WGS84 projection. Note that the values in this csv are not the values that were used to produce the model results, but instead were determined due to the USGS policy that does not allow the release of specific locations of thermoelectric power plants (see README(.txt or .html) part 3b) latitude values were interpolated from the centroid of the HUC12.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-124.150954</rdommin>
+            <rdommax>-67.627852</rdommax>
+            <attrunit>degrees</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>huc_12</attrlabl>
+        <attrdef>Watershed Boundary Dataset 12 digit Hydrologic unit code</attrdef>
+        <attrdefs>Luukkonen and others (2023)</attrdefs>
+        <attrdomv>
+          <udom>Values (treated best as strings due to leading zeros in some) are defined from this snapshot of the Watershed Boundary Dataset Hydrologic Unit Code-12</udom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>TOWERmodelPlantChar.csv</enttypl>
+        <enttypd>Comma Separated Value (csv) file containing plant characteristics for recirculating tower power plants.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)- assigned unique power plant code.</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>64408</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Tdb</attrlabl>
+        <attrdef>Dry-bulb air temperature in degrees Fahrenheit for the design condition of a plant's tower based on a suite of tower design characteristics.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>66.7071812</rdommin>
+            <rdommax>97.7</rdommax>
+            <attrunit>Fahrenheit</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Twb</attrlabl>
+        <attrdef>Wet-bulb air temperature in degrees Fahrenheit for the design condition of a plant's tower based on a suite of tower design characteristics.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>57.95811943</rdommin>
+            <rdommax>82.97218249</rdommax>
+            <attrunit>Fahrenheit</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>cd_env_2008-2020.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing results from the Condenser duty model (Gorman Sanisaca and others 2023) as well as environmental variables, by plant.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)- assigned unique power plant code.</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA))</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>64408</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cooling</attrlabl>
+        <attrdef>USGS model-assigned cooling-system technology category</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>tower</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a wet cooling tower, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>river</edomv>
+            <edomvd>A cooling system in which fresh water is withdrawn from a river to condense the steam used to generate electricity and that discharges the water back to surface water at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>pond</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a cooling pond, and then returned to the condenser</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>OS</edomv>
+            <edomvd>A cooling system in which saline water is withdrawn from the ocean to condense the steam used to generate electricity and that discharges the water back to surface 
+water at a higher temperature</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>lake</edomv>
+            <edomvd>A cooling system in which fresh water is withdrawn from a lake to condense the steam used to generate electricity and that discharges the water back to surface water at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>percentAllocation</attrlabl>
+        <attrdef>The percentage of condenser duty (CD) (the amount of waste heat delivered to the cooling system through the condenser) that is allocated to the cooling system. Most boiler-generator-cooling system associations (bogencoos) at thermoelectric power plants result in 100 percent CD allocation to cooling systems. However, there are plants that have more than one type of cooling system located on a single bogencoo. For those plants, the CD was allocated between the two cooling models using professional judgement. Additionally, for plants with more than one type of cooling system located on a single bogencoo, 100 percent of the CD was also allocated to each of the cooling system types in order to calculate plant-level minimum and maximum withdrawal and consumption.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>100</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>month</attrlabl>
+        <attrdef>Numeric representation of month of the year where 1 is January and 12 is December.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>12</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>CD_MMBtu</attrlabl>
+        <attrdef>The calculated condenser duty (CD) for the boiler-generator-cooling system unit-association group. The condenser duty is the amount of waste heat delivered to the cooling system through the condenser, calculated using the condenserDuty provisional R-package (Gorman Sanisaca and others, 2023).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>20564854.592</rdommax>
+            <attrunit>Metric Million British Thermal Unit (MMBtu)</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>YEAR</attrlabl>
+        <attrdef>The year for which condenser duty, water withdrawal, and water consumption were calculated.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2008</rdommin>
+            <rdommax>2020</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>DB_C</attrlabl>
+        <attrdef>The monthly average dry-bulb temperature in degrees Celsius.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-20.840317</rdommin>
+            <rdommax>36.541943</rdommax>
+            <attrunit>Celsius</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>WB_C</attrlabl>
+        <attrdef>The monthly average wet-bulb temperature in degrees Celsius.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-21.74901</rdommin>
+            <rdommax>27.538187</rdommax>
+            <attrunit>Celsius</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>WS_mph</attrlabl>
+        <attrdef>The monthly average wind speed in miles per hour (mph).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1.9410836</rdommin>
+            <rdommax>20.312826</rdommax>
+            <attrunit>miles per hour</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>EV_in</attrlabl>
+        <attrdef>Elevation of power plant in feet (ft), from sea level, vertical datum WGS84.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.007200914</rdommin>
+            <rdommax>0.4775984</rdommax>
+            <attrunit>inches</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>WT_C</attrlabl>
+        <attrdef>The monthly average water temperature in degrees Celsius.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>-0.869285703</rdommin>
+            <rdommax>34.9836</rdommax>
+            <attrunit>Celsius</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>t_source</attrlabl>
+        <attrdef>The source of the water temperature data.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>sntemp</edomv>
+            <edomvd>USGS SNTemp modeled water temperatures.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>saline</edomv>
+            <edomvd>National Oceanic and Atmospheric Administration (NOAA) sea surface water temperatures.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>glsea</edomv>
+            <edomvd>Great Lakes Surface Environmental Analysis (GLSEA) water temperatures</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>water_source</attrlabl>
+        <attrdef>Source of water supplying cooling water to a thermoelectric power plant. This attribute was determined by inspecting a variety of sources of data, including data from the EIA, Google Earth, and EPA.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>sw_fresh</edomv>
+            <edomvd>surface water</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_fresh</edomv>
+            <edomvd>groundwater</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>municipal</edomv>
+            <edomvd>municipal (public-supply)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_muni</edomv>
+            <edomvd>groundwater municipal (public-supply)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>sw_saline</edomv>
+            <edomvd>coastal saline</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>reclaimed ww</edomv>
+            <edomvd>reclaimed waste-water</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_sw_mix</edomv>
+            <edomvd>a mix of groundwater and surface water (split source)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>sw_muni_mix</edomv>
+            <edomvd>a mix of surface water and municipal water (split source)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gw_muni_mix</edomv>
+            <edomvd>a mix of groundwater and municipal water (split source)</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>sw_saline</edomv>
+            <edomvd>coastal saline</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>gsf_v11_id</attrlabl>
+        <attrdef>Stream segment associated with the Geospatial Fabric V1.1</attrdef>
+        <attrdefs>Bock and others(2020)</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>unique id associated with the Geospatial Fabric V1.1 stream segment id. Indicators 'Great Lakes' indicate that ASPCO GLSEA data were used, indicators 'NOAA saline' indicate that NOAA SST data were used.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>prms_id</attrlabl>
+        <attrdef>Stream segment associated with the National Hydrologic Model (NHM) (Regan and others, 2018; Hay and others, 2023)</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <rdom>
+            <rdommin>13</rdommin>
+            <rdommax>58476</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>compileFEWSRtowerForRelease.R</enttypl>
+        <enttypd>R script that compiles and formats raw FEWSR and Tower output files. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>fewsr.R</enttypl>
+        <enttypd>R script that models forced evaporation from a water surface. See README(.txt or .html) and commented lines within script for documentation.This script is based off of Diehl and others (2013), Diehl and Harris (2014), Harris and Diehl (2019a), Harris and Diehl (2019b), and Embry(2019) [full citations within lineage&gt;srcinfo].</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>formatENV.R</enttypl>
+        <enttypd>R script that formats environmental data and condenser duty results for analysis in Tower and FEWSR models. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Prep_FEWSR_loop.R</enttypl>
+        <enttypd>R script that prepares input files for the FEWSR model from the Condenser duty model outputs and environmental variables. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Prep_Tower_loop.R</enttypl>
+        <enttypd>R script that prepares input files for the Tower model from the Condenser duty model outputs and environmental variables. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>run_fewsr_mult_years.R</enttypl>
+        <enttypd>R script that runs the FEWSR model for each plant, year, cooling type combination. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Tower_model.R</enttypl>
+        <enttypd>R script that runs the tower model. See README(.txt or .html) and commented lines within script for documentation.This script is based off of Diehl and others (2013), Diehl and Harris (2014), Harris and Diehl (2019a), and Harris and Diehl (2019b) [full citations within lineage&gt;srcinfo], and previous versions of this script written by Scott Worland.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>wrapper_models.R</enttypl>
+        <enttypd>Wrapper script for the R scripts. See README(.txt or .html) and commented lines within script for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>published_annual_thermoelectric_water_use_estimates_2008-2020.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing model results by year (notably withdrawal and consumption). Note that this file is the "published" version, if the user runs the workflow, a file will be generated without the word "published_" starting the name of the file.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)-assigned unique power plant code.</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>64408</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>huc_12</attrlabl>
+        <attrdef>Hydrologic unit code 12</attrdef>
+        <attrdefs>Luukkonen and others (2023)</attrdefs>
+        <attrdomv>
+          <udom>Values (treated best as strings due to leading zeros in some) are defined from this static Watershed Boundary Dataset of the Hydrologic Unit Code-12</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>YEAR</attrlabl>
+        <attrdef>The year for which water-use estimates were calculated.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2008</rdommin>
+            <rdommax>2020</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Plant.Name</attrlabl>
+        <attrdef>EIA-reported name for the plant</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>EIA plant name</codesetn>
+            <codesets>Form EIA860: https://www.eia.gov/electricity/data/eia860/;Form 
+EIA923: https://www.eia.gov/electricity/data/eia923/</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>County</attrlabl>
+        <attrdef>Name of County where the power plant is located.</attrdef>
+        <attrdefs>U.S. Energy Information
+Administration (EIA)</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>EIA reported county</codesetn>
+            <codesets>Form EIA860: https://www.eia.gov/electricity/data/eia860/;Form 
+EIA923: https://www.eia.gov/electricity/data/eia923/</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>State</attrlabl>
+        <attrdef>EIA-reported state (2 letter code) in which the thermoelectric power plant is located</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>EIA reported state</codesetn>
+            <codesets>Form EIA860: https://www.eia.gov/electricity/data/eia860/;Form 
+EIA923: https://www.eia.gov/electricity/data/eia923/</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Name.of.Water.Source</attrlabl>
+        <attrdef>EIA-reported name of the plant's water source for cooling water.</attrdef>
+        <attrdefs>U.S. Energy Information Administration</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>n/a</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <codesetd>
+            <codesetn>EIA water source</codesetn>
+            <codesets>Form EIA860: https://www.eia.gov/electricity/data/eia860/;Form 
+EIA923: https://www.eia.gov/electricity/data/eia923/</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>coolingType</attrlabl>
+        <attrdef>USGS model-assigned cooling-system technology category.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Complex</edomv>
+            <edomvd>Power plants that have more than one cooling system type.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Once-through fresh</edomv>
+            <edomvd>A cooling system in which fresh water is withdrawn from a surface-water source other than a recirculating pond to condense the steam used to generate electricity and that discharges the water back to surface water at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Recirculating Tower</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a wet cooling tower, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Recirculating pond</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a cooling pond, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Once-through saline</edomv>
+            <edomvd>A cooling system in which saline water is withdrawn from a surface-water source other than a recirculating pond to condense the steam used to generate electricity and that discharges the water back to surface
+water at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>ModelType</attrlabl>
+        <attrdef>USGS modeling approach for estimating withdrawal and consumption as described in Diehl and others (2013), and Diehl and Harris (2014).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>complex</edomv>
+            <edomvd>Power plants that have more than one cooling system type.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>river</edomv>
+            <edomvd>Cooling system in which fresh water is withdrawn from a river to condense the steam used to generate electricity and that discharges the water back to a river at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>tower</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a wet cooling tower, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>lake</edomv>
+            <edomvd>Cooling system in which fresh water is withdrawn from a lake to condense the steam used to generate electricity and that discharges the water back to a lake at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>pond</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a cooling pond, and then returned to the condenser.  Recirculating cooling ponds are separate from the natural hydrology surrounding the power plant (e.g., levees), and have no inflow or outflow besides direct precipitation and evaporation.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>OS</edomv>
+            <edomvd>A cooling system in which saline water is withdrawn from a coastal, surface-water source to condense the steam used to generate electricity and that discharges the water back to a coastal, surface water source at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Plant.level_dom_fuel</attrlabl>
+        <attrdef>The predominant type of energy (fuel) used to produce electricity reported at the plant level.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>multi-fuel</edomv>
+            <edomvd>A thermoelectric power plant that uses more than one fuel type and where less than 80 percent of the heat that generates its electricity comes from a single fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>coal</edomv>
+            <edomvd>A thermoelectric combustion-steam power plant where more than 80 percent of the heat that generates its electricity comes from a coal fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>nuclear</edomv>
+            <edomvd>A thermoelectric nuclear power plant where more than 80 percent of the heat that generates its electricity comes from nuclear fission.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gas</edomv>
+            <edomvd>A thermoelectric combustion-steam or combined-cycle power plant where more than 80 percent of the heat that generates its electricity comes from a gas fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>oil</edomv>
+            <edomvd>A thermoelectric combustion-steam power plant where more than 80 percent of the heat that generates its electricity comes from an oil fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>biomass</edomv>
+            <edomvd>A thermoelectric combustion-steam power plant where more than 80 percent of the heat that generates its electricity comes from a biomass fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>general_mover</attrlabl>
+        <attrdef>Generalized version of the EIA Reported.Prime.Mover. EIA defines Reported.Prime.Mover as EIA assigned code for the prime mover (i.e. the engine, turbine, water wheel, or similar machine that drives an electric generator). All EIA Reported.Prime.Movers equal to CA (Combined Cycle Steam Part), CT(Combined Cycle Combustion Turbine Part), or CS (Combined Cycle Single Shaft [combustion turbine and steam turbine share a single generator]) are replaced by the string NGCC for Natural Gas Combined Cycle where the heat that generates a plant’s electricity comes from a gas-fired (or, uncommonly, oil-fired) combustion turbine and a steam turbine combined cycle; most commonly powered by natural gas.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>multiple</edomv>
+            <edomvd>Both NGCC and ST units present at a given plant.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>ST</edomv>
+            <edomvd>Original EIA Reported.Prime.Mover defined as Steam Turbine, including nuclear, geothermal and solar steam (does not include combined cycle).</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>NGCC</edomv>
+            <edomvd>All EIA Reported.Prime.Movers equal to CA (Combined Cycle Steam Part), CT(Combined Cycle Combustion Turbine Part), or CS (Combined Cycle Single Shaft [combustion turbine and steam turbine share a single generator]) are replaced by the string NGCC for Natural Gas Combined Cycle where the heat that generates a plant’s electricity comes from a gas-fired (or, uncommonly, oil-fired) combustion turbine and a steam turbine combined cycle; most commonly powered by natural gas.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Net.Generation.Year.To.Date</attrlabl>
+        <attrdef>Summed monthly reported EIA net generation in megawatthours (MWh) with negative net generation replaced by zero. This is total electrical output net of station service. In the case of combined heat and power plants, this value is intended to include internal consumption of electricity for the purposes of a production process, as well as power put on the grid.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>34043920.0</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cu_mgd</attrlabl>
+        <attrdef>USGS best estimate (based on the result of an algorithm using thermodynamically plausible ranges) of annual water consumption in million gallons per day (MGD), annual mean (multiplying by the number of days in each month would result in the sum of consumption for a given year).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>63.8942854420402</rdommax>
+            <attrunit>million gallons per day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cu_lower_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible minimum annual consumption in million gallons per day (MGD), annual mean (multiplying by the number of days in each month would result in the sum of consumption for a given year).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>51.9034506628795</rdommax>
+            <attrunit>million gallons per day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cu_upper_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible maximum annual consumption in million gallons per day (MGD), annual mean (multiplying by the number of days in each month would result in the sum of consumption for a given year).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>77.9510282392891</rdommax>
+            <attrunit>million gallons per day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>wd_mgd</attrlabl>
+        <attrdef>USGS best estimate ((based on the result of an algorithm using thermodynamically plausible ranges) of annual water withdrawal in million gallons per day (MGD), annual mean (multiplying by the number of days in each month would result in the sum of withdrawal for a given year).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>2650.35806418701</rdommax>
+            <attrunit>million gallons per day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>wd_lower_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible minimum annual withdrawal in million gallons per day (MGD),annual mean (multiplying by the number of days in each month would result in the sum of withdrawal for a given year).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>1099.72272325504</rdommax>
+            <attrunit>million gallons per day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>wd_upper_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible maximum annual withdrawal in million gallons per day (MGD),annual mean (multiplying by the number of days in each month would result in the sum of withdrawal for a given year).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>24245.6446503131</rdommax>
+            <attrunit>million gallons per day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>published_monthly_thermoelectric_water_use_estimates_2008-2020.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing model results by month (notably withdrawal and consumption). Note that this file is the "published" version, if the user runs the workflow, a file will be generated without the word "published_" starting the name of the file.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Plant.Code</attrlabl>
+        <attrdef>U.S. Energy Information Administration (EIA)- assigned unique power plant code.</attrdef>
+        <attrdefs>U.S. Energy Information Administration (EIA)</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3</rdommin>
+            <rdommax>64408</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>huc_12</attrlabl>
+        <attrdef>Hydrologic unit code 12</attrdef>
+        <attrdefs>Luukkonen and others (2023)</attrdefs>
+        <attrdomv>
+          <udom>Values (treated best as strings due to leading zeros in some) are defined from this static Watershed Boundary Dataset of the Hydrologic Unit Code-12</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>coolingType</attrlabl>
+        <attrdef>USGS model-assigned cooling-system technology category.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Complex</edomv>
+            <edomvd>Power plants that have more than one cooling system type.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Once-through fresh</edomv>
+            <edomvd>A cooling system in which fresh water is withdrawn from a surface-water source other than a recirculating pond to condense the steam used to generate electricity and that discharges the water back to surface water at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Recirculating Tower</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a wet cooling tower, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Recirculating pond</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a cooling pond, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Once-through saline</edomv>
+            <edomvd>A cooling system in which saline water is withdrawn from a surface-water source other than a recirculating pond to condense the steam used to generate electricity and that discharges the water back to surface
+water at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>ModelType</attrlabl>
+        <attrdef>USGS modeling approach for estimating withdrawal and consumption as described in Diehl and others (2013), and Diehl and Harris (2014).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>complex</edomv>
+            <edomvd>Power plants that have more than one cooling system type.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>river</edomv>
+            <edomvd>Cooling system in which fresh water is withdrawn from a river to condense the steam used to generate electricity and that discharges the water back to a river at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>tower</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a wet cooling tower, and then returned to the condenser.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>lake</edomv>
+            <edomvd>Cooling system in which fresh water is withdrawn from a lake to condense the steam used to generate electricity and that discharges the water back to a lake at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>pond</edomv>
+            <edomvd>A cooling system in which water is circulated through condensers, cooled in a cooling pond, and then returned to the condenser.  Recirculating cooling ponds are separate from the natural hydrology surrounding the power plant (e.g., levees), and have no inflow or outflow besides direct precipitation and evaporation.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>OS</edomv>
+            <edomvd>A cooling system in which saline water is withdrawn from a coastal, surface-water source to condense the steam used to generate electricity and that discharges the water back to a coastal, surface water source at a higher temperature.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Plant.level_dom_fuel</attrlabl>
+        <attrdef>The predominant type of energy (fuel) used to produce electricity reported at the plant level.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>multi-fuel</edomv>
+            <edomvd>A thermoelectric power plant that uses more than one fuel type and where less than 80 percent of the heat that generates its electricity comes from a single fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>coal</edomv>
+            <edomvd>A thermoelectric combustion-steam power plant where more than 80 percent of the heat that generates its electricity comes from a coal fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>nuclear</edomv>
+            <edomvd>A thermoelectric nuclear power plant where more than 80 percent of the heat that generates its electricity comes from nuclear fission.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>gas</edomv>
+            <edomvd>A thermoelectric combustion-steam or combined-cycle power plant where more than 80 percent of the heat that generates its electricity comes from a gas fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>oil</edomv>
+            <edomvd>A thermoelectric combustion-steam power plant where more than 80 percent of the heat that generates its electricity comes from an oil fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>biomass</edomv>
+            <edomvd>A thermoelectric combustion-steam power plant where more than 80 percent of the heat that generates its electricity comes from a biomass fuel source.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>general_mover</attrlabl>
+        <attrdef>Generalized version of the EIA Reported.Prime.Mover. EIA defines Reported.Prime.Mover as EIA assigned code for the prime mover (i.e. the engine, turbine, water wheel, or similar machine that drives an electric generator). All EIA Reported.Prime.Movers equal to CA, CT, or CS are replaced by the string NGCC for Natural Gas Combined Cycle where the heat that generates a plant’s electricity comes from a gas-fired (or, uncommonly, oil-fired) combustion turbine and a steam turbine combined cycle; most commonly powered by natural gas.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>multiple</edomv>
+            <edomvd>Both NGCC and ST units present at a given plant.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>ST</edomv>
+            <edomvd>Original EIA Reported.Prime.Mover defined as Steam Turbine, including nuclear, geothermal and solar steam (does not include combined cycle).</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>NGCC</edomv>
+            <edomvd>All EIA Reported.Prime.Movers equal to CA, CT, or CS are replaced by the string NGCC for Natural Gas Combined Cycle where the heat that generates a plant’s electricity comes from a gas-fired (or, uncommonly, oil-fired) combustion turbine and a steam turbine combined cycle; most commonly powered by natural gas.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Month</attrlabl>
+        <attrdef>Numeric representation of month of the year where 1 is January and 12 is December.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>1</rdommin>
+            <rdommax>12</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>YEAR</attrlabl>
+        <attrdef>The year for which water-use estimates were calculated.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>2008</rdommin>
+            <rdommax>2020</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cu_mgd</attrlabl>
+        <attrdef>USGS best estimate  (based on the result of an algorithm using thermodynamically plausible ranges) of consumption in million gallons per day (MGD), monthly mean (multiplying by the days in the month would result in the sum of consumption for a given month.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>90.7750228111224</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cu_lower_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible-  minimum monthly consumption in million gallons per day (MGD), monthly mean (multiplying by the days in the month would result in the sum of consumption for a given month.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>70.8045177926755</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>cu_upper_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible  -maximum monthly consumption in million gallons per day (MGD), monthly mean (multiplying by the days in the month would result in the sum of consumption for a given month.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>110.745527829569</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>wd_mgd</attrlabl>
+        <attrdef>USGS best estimate (based on the result of an algorithm using thermodynamically plausible ranges) of monthly water withdrawal in million gallons per day (MGD), monthly mean (multiplying by the days in the month would result in the sum of withdrawal for a given month.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>2966.0501531009</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>wd_lower_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible-minimum monthly withdrawal in million gallons per day (MGD),, monthly mean (multiplying by the days in the month would result in the sum of withdrawal for a given month.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>1195.59489572196</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>wd_upper_mgd</attrlabl>
+        <attrdef>USGS model-estimated thermodynamically plausible-maximum monthly withdrawal in million gallons per day (MGD), monthly mean (multiplying by the days in the month would result in the sum of withdrawal for a given month.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>26757.9172102953</rdommax>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>environment.yml</enttypl>
+        <enttypd>File detailing the required python packages to run the python scripts. Readable by Anaconda. See README(.txt or .html) for documentation.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>README(.txt or .html)</enttypl>
+        <enttypd>A markdown file with details of the workflow</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntorgp>
+          <cntorg>U.S. Geological Survey</cntorg>
+          <cntper>GS ScienceBase</cntper>
+        </cntorgp>
+        <cntaddr>
+          <addrtype>mailing address</addrtype>
+          <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+          <city>Denver</city>
+          <state>CO</state>
+          <postal>80225</postal>
+          <country>United States</country>
+        </cntaddr>
+        <cntvoice>1-888-275-8747</cntvoice>
+        <cntemail>sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>Unless otherwise stated, all data, metadata and related materials are considered to satisfy the quality standards relative to the purpose for which the data were collected. Although these data and associated metadata have been reviewed for accuracy and completeness and approved for release by the U.S. Geological Survey (USGS), no warranty expressed or implied is made regarding the display or utility of the data for other purposes, nor on all computer systems, nor shall the act of distribution constitute any such warranty.</distliab>
+    <stdorder>
+      <digform>
+        <digtinfo>
+          <formname>Digital Data</formname>
+        </digtinfo>
+        <digtopt>
+          <onlinopt>
+            <computer>
+              <networka>
+                <networkr>https://doi.org/10.5066/xxxxxxxx</networkr>
+              </networka>
+            </computer>
+          </onlinopt>
+        </digtopt>
+      </digform>
+      <fees>None</fees>
+    </stdorder>
+  </distinfo>
+  <metainfo>
+    <metd>20240719</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Melissa A Harris</cntper>
+          <cntorg>U.S. Geological Survey, Southeast Region</cntorg>
+        </cntperp>
+        <cntpos>Physical Scientist</cntpos>
+        <cntaddr>
+          <addrtype>mailing address</addrtype>
+          <address>640 Grassmere Park</address>
+          <city>Nashville</city>
+          <state>TN</state>
+          <postal>37211</postal>
+          <country>US</country>
+        </cntaddr>
+        <cntvoice>615-837-4792</cntvoice>
+        <cntfax>615-837-4799</cntfax>
+        <cntemail>mharris@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Biological Data Profile of the Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001.1-1999</metstdv>
+  </metainfo>
+</metadata>

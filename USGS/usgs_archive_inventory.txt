@@ -1,0 +1,23 @@
+Archive: galanter_and_others_2023.zip (25 members)
+FILE: 0_env_data_pullers/gridMET_puller.py
+FILE: 0_env_data_pullers/pull_env_data.py
+FILE: 0_env_data_pullers/water_temp_compiler.py
+FILE: 1_model_inputs/CTI_input.csv
+FILE: 1_model_inputs/missingWTdata.csv
+FILE: 1_model_inputs/NOAA_SST_glsea_saline_wtemp.csv
+FILE: 1_model_inputs/seg_tave_water_070722_subset.csv
+FILE: 1_model_inputs/te_plants.csv
+FILE: 1_model_inputs/TOWERmodelPlantChar.csv
+FILE: 2_intermediate_data/cd_env_2008-2020.csv
+FILE: 3_run_model/compileFEWSRtowerForRelease.R
+FILE: 3_run_model/fewsr.R
+FILE: 3_run_model/formatENV.R
+FILE: 3_run_model/Prep_FEWSR_loop.R
+FILE: 3_run_model/Prep_Tower_loop.R
+FILE: 3_run_model/run_fewsr_mult_years.R
+FILE: 3_run_model/Tower_model.R
+FILE: 3_run_model/wrapper_models.R
+FILE: 4_model_results/published_annual_thermoelectric_water_use_estimates_2008-2020.csv
+POSSIBLE: 4_model_results/published_annual_thermoelectric_water_use_estimates_2008-2020.csv | ['Plant.Code', 'huc_12', 'YEAR', 'Plant.Name', 'County', 'State', 'Name.of.Water.Source', 'coolingType', 'ModelType', 'Plant.level_dom_fuel', 'general_mover', 'Net.Generation.Year.To.Date', 'cu_mgd', 'cu_lower_mgd', 'cu_upper_mgd', 'wd_mgd', 'wd_lower_mgd', 'wd_upper_mgd']
+FILE: 4_model_results/published_monthly_thermoelectric_water_use_estimates_2008-2020.csv
+MATCH: 4_model_results/published_monthly_thermoelectric_water_use_estimates_2008-2020.csv | ['Plant.Code', 'huc_12', 'coolingType', 'ModelType', 'Plant.level_dom_fuel', 'general_mover', 'Month', 'YEAR', 'cu_mgd', 'cu_lower_mgd', 'cu_upper_mgd', 'wd_mgd', 'wd_lower_mgd', 'wd_upper_mgd']

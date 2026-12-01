@@ -1,0 +1,15 @@
+,hot-dry,hot-humid,mild,shoulder,cold,pass
+heat: Q_wet + Q_dry = Q_plant,1.312966825134994e-16,1.312966825134994e-16,1.3166507761822178e-16,1.3166507761822178e-16,1.3166507761822178e-16,True
+heat: Q_plant = IT elec. + hall fans + CHW pump work,0.0,0.0,0.0,0.0,0.0,True
+"heat: Q_rej = Q_wet + P_ch,wet + CW pump work",0.0,0.0,0.0,0.0,0.0,True
+heat: site = Q_plant + all cooling elec. to outdoors,3.7402806338336623e-16,4.1920199723912693e-16,2.484321554300179e-16,3.6639361593849817e-16,2.581177076452469e-16,True
+circulation: V_chw rho cp dT_chw = Q_plant,2.341439204771768e-16,2.214993701821354e-16,2.237058230650626e-16,2.237058230650626e-16,2.237058230650626e-16,True
+circulation: V_cw rho cp dT_cw = Q_rej,1.8693298206455006e-16,2.8994247372683035e-16,2.289974263223334e-16,0.0,2.0684279796633943e-16,True
+"circulation: dT <= design, flow >= min",0.0,0.0,0.0,0.0,0.0,True
+water: withdrawal = consumption + discharge,0.0,0.0,0.0,0.0,0.0,True
+water: discharge = consumption / (C - 1),0.0,0.0,0.0,0.0,0.0,True
+power: P_fac = P_IT + P_cool + P_other,2.0400989101520391e-16,2.0124867565192043e-16,1.2040699271665428e-16,1.837330489609706e-16,1.2387300906143958e-16,True
+power: P_cool = sum of components,0.0,0.0,0.0,0.0,0.0,True
+"convergence: pump flow, last-pass change < 1e-6",0.0,0.0,0.0,0.0,0.0,True
+"convergence: tower-chiller temps and HX share (x range), last-pass change < 0.05 K",0.0,0.0,0.0,0.0,0.0,True
+"range: tower water 0.5-2.5 L/kWh, leaving water > T_wb",0.0,0.0,0.0,0.0,0.0,True

@@ -1,0 +1,21 @@
+data,model,n,no_plan,infeasible,regret_med,regret_max
+NYC sweep,P1,900,8.9,0.0,0.43,11.42
+NYC sweep,P2,900,2.2,64.5,0.12,12.25
+NYC sweep,P3,900,2.2,0.0,0.03,12.59
+NYC sweep,W0,675,4.4,21.6,0.28,12.5
+NYC sweep,W1,675,4.4,22.5,0.29,12.59
+NYC sweep,W2,675,4.4,22.2,0.3,12.59
+NYC sweep,W3,675,4.4,21.9,0.28,12.53
+NYC sweep,C1,900,13.3,20.0,1.49,12.59
+NYC sweep,C2,900,0.0,26.6,0.19,1.26
+NYC sweep,C3,900,0.0,19.2,0.06,1.26
+synthetic,P1,36,0.0,0.0,0.8,3.2
+synthetic,P2,36,0.0,97.2,0.57,0.57
+synthetic,P3,36,0.0,0.0,0.38,2.5
+synthetic,W0,27,0.0,33.3,0.71,3.2
+synthetic,W1,27,0.0,33.3,0.78,2.24
+synthetic,W2,27,0.0,29.6,0.77,2.26
+synthetic,W3,27,0.0,33.3,0.73,3.05
+synthetic,C1,36,0.0,33.3,1.63,3.2
+synthetic,C2,36,0.0,30.6,0.57,1.48
+synthetic,C3,36,0.0,33.3,0.27,1.28

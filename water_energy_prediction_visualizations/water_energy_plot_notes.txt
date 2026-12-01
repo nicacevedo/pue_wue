@@ -1,0 +1,10 @@
+Data: Meta facility-year panel 2021-24 with city climate normals (NOT year-specific measured weather).
+2024 scatter: exact same 16 facilities and original fitted models/results as prior climate-proxy experiment.
+Annual plot: mean over the same 16 facilities for 2022-24; each prediction from fit using 2021..year-1 only.
+Caution: contemporaneous other variable measured (energy for water predictions, water for energy predictions).
+Time-series training counts 2022=11, 2023=27, 2024=43; 2022 estimates unstable/underpowered.
+In scatter panels all predictions use complete fitted inputs; x-axis is not the single input to the model.
+In PDP panels only chosen numerical input changes, all other covariates remain observed test values; lines are not causal.
+Linear stages: direct only, +lagged target, +all 11 numeric features, alongside RF and GB with 13 predictors.
+withdrawal_ml top five: lag_withdrawal_ml,climate_mean_rh_pct,climate_mean_wind_kmh,energy_mwh,lag_energy_mwh
+energy_mwh top five: lag_energy_mwh,lag_withdrawal_ml,withdrawal_ml,longitude_deg,climate_mean_dewpoint_c

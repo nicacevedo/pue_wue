@@ -1,0 +1,593 @@
+\documentclass[10pt,table]{beamer}
+\input{packages}
+\usetikzlibrary{arrows.meta,calc}
+
+\title{Recitation 10: Adaptive Optimization and Dynamic Programming}
+\subtitle{15.C57: Optimization Methods}
+\author{TA name}
+\institute{Massachusetts Institute of Technology}
+\date{}
+\titlegraphic[width=3cm]{figures/Sloan_SCC.png}{}
+
+\definecolor{myblue}{RGB}{0,51,140}
+\definecolor{mygreen}{RGB}{0,118,40}
+\definecolor{mypurple}{RGB}{112,48,160}
+
+% Student version: \solutionfalse. With \solutiontrue, each poll reveals its key after a \pause.
+\newif\ifsolution
+\solutiontrue
+% \soln{...}: content shown only in the solution version (safe around itemize and \pause)
+\makeatletter
+\newcommand{\soln}{\ifsolution\expandafter\@firstofone\else\expandafter\@gobble\fi}
+\makeatother
+
+% ---------- poll helpers (same look as previous recitations) ----------
+% \pollopt{y}{letter}{text}: one grey option box; \pollkey{y}: frame around the correct box
+\newcommand{\pollopt}[3]{%
+  \draw[draw=gray!10, fill=gray!10] (0,#1) rectangle ++(13,0.8);
+  \node[anchor=west] at (0.2,#1+0.4) {\large #2.\quad #3};}
+\newcommand{\pollkey}[1]{\draw[draw=black, ultra thick] (-0.15,#1-0.1) rectangle ++(13.3,1.0);}
+
+\begin{document}
+\maketitle
+
+% =====================================================================
+\begin{frame}{One idea, two lenses}
+  \begin{itemize}
+    \item Both lectures solve the same kind of problem: \textbf{decide now, learn something, adapt later}
+    \item Adaptive optimization (L15): few periods, rich decisions, solve one big MIP/LP (or Benders)
+    \item Dynamic programming (L16): many periods, small state, solve backward one period at a time
+  \end{itemize}
+  \vspace{8pt}
+  \textbf{Plan}
+  \begin{enumerate}
+    \item AO on a toy problem you can solve by hand: DET vs.\ AO vs.\ WS, then Benders by hand
+    \item DP: the modeling decision is the \emph{state} (knapsack, shortest paths)
+    \item Bridge: the same toy problem as a DP $\Rightarrow$ recourse function $=$ cost-to-go
+  \end{enumerate}
+\end{frame}
+
+% =====================================================================
+\section{Adaptive optimization}
+
+\begin{frame}{Two-stage adaptive optimization: model and benchmarks}
+  $\bx$: here-and-now, identical in all scenarios; \ $\by_s$: wait-and-see, one copy per scenario $s\in\calS$ (prob.\ $\pi_s$)
+  \begin{formulation}
+    \vspace{-10pt}
+    {\small
+    \begin{align*}
+      &\min_{\bx}\ \bc^\top\bx+Q(\bx)\quad \st\ \bA\bx=\bb,\qquad Q(\bx)=\textstyle\sum_{s\in\calS}\pi_s Q_s(\bx),\\
+      &Q_s(\bx)=\min_{\by_s\geq\bo}\big\{\bff_s^\top\by_s:\ \bV\by_s=\bw_s-\bU_s\bx\big\}
+    \end{align*}}
+    \vspace{-14pt}
+  \end{formulation}
+  $Q(\cdot)$ is the \textbf{recourse} function. Three ways to choose $\bx$:
+  \vspace{2pt}
+  \begin{center}
+    {\footnotesize
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabular}{llcc}
+      \toprule
+      Model & First stage & Own value & True expected cost \\
+      \midrule
+      Deterministic (DET) & $\bx^{\text{DET}}$ from mean data      & $Z_{\text{DET}}$ & $C_{\text{DET}}$ \\
+      Adaptive (AO)       & $\bx^{\text{AO}}$ (with $\by_s$) & $Z_{\text{AO}}$  & $C_{\text{AO}}$ \\
+      Wait-and-see (WS)   & $\bx_s$, one per scenario              & $Z_{\text{WS}}$  & $C_{\text{WS}}$ \\
+      \bottomrule
+    \end{tabular}}
+  \end{center}
+  \vspace{2pt}
+  \vspace{-4pt}
+  \[
+    C_{\text{DET}}=\bc^\top\bx^{\text{DET}}+Q(\bx^{\text{DET}}),\quad
+    \text{VSS}=C_{\text{DET}}-C_{\text{AO}},\quad \text{EVPI}=C_{\text{AO}}-C_{\text{WS}}
+  \]
+  \vspace{-6pt}
+  {\scriptsize Lecture also reports them as \% of $C_{\text{DET}}$ and $C_{\text{AO}}$. Textbooks: $C_{\text{DET}}=$ EEV, $C_{\text{AO}}=$ RP.}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 1: ranking the three costs}
+  \large For a minimization problem, which ordering always holds?
+  \vspace{4pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{3}{A}{$C_{\text{DET}}\geq C_{\text{AO}}\geq C_{\text{WS}}$}
+    \pollopt{2}{B}{$C_{\text{DET}}\geq C_{\text{WS}}\geq C_{\text{AO}}$}
+    \pollopt{1}{C}{$C_{\text{WS}}\geq C_{\text{DET}}\geq C_{\text{AO}}$}
+    \pollopt{0}{D}{$C_{\text{AO}}\geq C_{\text{WS}}\geq C_{\text{DET}}$}
+    \soln{\pause\pollkey{3}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \normalsize
+  \begin{itemize}
+    \item $\bx^{\text{DET}}$ is one feasible first-stage choice for AO $\Rightarrow C_{\text{AO}}\leq C_{\text{DET}}$
+    \item WS lets $\bx$ depend on $s$ (drops non-anticipativity): a relaxation of AO $\Rightarrow C_{\text{WS}}\leq C_{\text{AO}}$
+    \item[$\rightarrow$] Hence VSS $\geq0$ and EVPI $\geq0$
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{A toy problem: the bakery}
+  \begin{itemize}
+    \item Tonight: bake $x\in[0,6]$ loaves at \$2 each (here-and-now)
+    \item Tomorrow: demand $d_L=2$ or $d_H=6$, each with probability $1/2$
+    \item Morning: buy missing loaves from a supplier at \$3 each (wait-and-see); leftovers are wasted
+  \end{itemize}
+  \begin{formulation}[extensive form]
+    \vspace{-10pt}
+    \begin{align*}
+      \min\ & 2x+\tfrac12\cdot3y_L+\tfrac12\cdot3y_H\\
+      \st\ & y_L\geq 2-x,\quad y_H\geq 6-x,\quad 0\leq x\leq 6,\quad y_L,y_H\geq0
+    \end{align*}
+    \vspace{-16pt}
+  \end{formulation}
+  \begin{itemize}
+    \item Recourse: $Q_s(x)=3\max(d_s-x,0)$
+    \item \textbf{Your turn:} compute $Z_{\text{DET}}$, $C_{\text{DET}}$, $C_{\text{AO}}$, $C_{\text{WS}}$, VSS and EVPI
+    \item Hint: sketch the expected cost $2x+Q(x)$ on $[0,6]$
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{The bakery: solution}
+  \begin{itemize}
+    \item Expected cost: $2x+Q(x)=12-x$ on $[0,2]$ and $9+x/2$ on $[2,6]$ $\Rightarrow x^{\text{AO}}=2$
+  \end{itemize}
+  \begin{center}
+    {\footnotesize
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{lcccl}
+      \toprule
+      Model & $x$ & Cost if $d=2$ & Cost if $d=6$ & Expected cost \\
+      \midrule
+      DET (plans for $\bar d=4$) & 4 & 8 & 14 & $C_{\text{DET}}=11$ \\
+      AO                         & 2 & 4 & 16 & $C_{\text{AO}}=10$ \\
+      WS                         & 2 or 6 & 4 & 12 & $C_{\text{WS}}=8$ \\
+      \bottomrule
+    \end{tabular}}
+  \end{center}
+  \begin{itemize}
+    \item DET's own objective is $Z_{\text{DET}}=2\cdot4=8$: it never sees a shortage
+    \item VSS $=11-10=1$ \ (9.1\% of $C_{\text{DET}}$); \ EVPI $=10-8=2$ \ (20\% of $C_{\text{AO}}$)
+    \pause
+    \item \textbf{Marginal reasoning:} one more loaf tonight costs \$2 for sure, and saves \$3 only if demand is high: $\tfrac12\cdot3=1.5<2$
+    \item[$\rightarrow$] AO bakes \emph{below} the mean: it is not ``mean $+$ safety stock''
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 2: optimal values vs.\ true costs}
+  \large Which statements always hold? (multiple)
+  \vspace{4pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{4}{A}{$Z_{\text{DET}}=C_{\text{DET}}$}
+    \pollopt{3}{B}{$Z_{\text{AO}}=C_{\text{AO}}$}
+    \pollopt{2}{C}{$Z_{\text{WS}}=C_{\text{WS}}$}
+    \pollopt{1}{D}{$Z_{\text{DET}}\geq Z_{\text{AO}}\geq Z_{\text{WS}}$}
+    \pollopt{0}{E}{$Z_{\text{AO}}\geq Z_{\text{WS}}\geq Z_{\text{DET}}$}
+    \soln{\pause\pollkey{3}\pollkey{2}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \small
+  \begin{itemize}
+    \item A false: bakery $Z_{\text{DET}}=8\neq C_{\text{DET}}=11$ (the mean-value model never sees the shortage). D false: $Z_{\text{DET}}=8<Z_{\text{AO}}=10$
+    \item E holds in the bakery ($8\geq8$) but not always. Fixed demand 4, morning price \$1 or \$3: $Z_{\text{DET}}=8>Z_{\text{WS}}=6$
+    \item[$\rightarrow$] $Z_{\text{DET}}\leq Z_{\text{WS}}$ needs convexity: only $\bw_s$ random and $\bx$ continuous (Jensen)
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 3: what drives the hedge?}
+  \large Back to random demand. The morning price rises from \$3 to \$5. How many loaves does AO bake tonight?
+  \vspace{4pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{3}{A}{2}
+    \pollopt{2}{B}{4}
+    \pollopt{1}{C}{6}
+    \pollopt{0}{D}{Any $x\in[2,6]$}
+    \soln{\pause\pollkey{1}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \normalsize
+  \begin{itemize}
+    \item Expected saving of a loaf in $[2,6]$ is now $\tfrac12\cdot5=2.5>2$: bake up to $d_H$
+    \item $C_{\text{AO}}=12$ vs.\ $C_{\text{DET}}=13$; at a price of exactly \$4, D is correct
+    \item[$\rightarrow$] The hedge depends on costs \emph{and} probabilities, not on the mean alone
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Benders by hand: setup}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{0.48\textwidth}
+      \textbf{Master problem} (iteration $t$)
+      \vspace{-4pt}
+      \begin{align*}
+        \min_{x,\theta}\ & 2x+\theta\\
+        \st\ & 0\leq x\leq 6,\quad \theta\geq 0\\
+             & \text{cuts generated so far}
+      \end{align*}
+      \vspace{-12pt}
+      \begin{itemize}
+        \item $\theta\geq0$ is valid since $Q\geq0$
+        \item Without it, the first master (no cuts) is unbounded
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Subproblems} (dual, per scenario)
+      \vspace{-4pt}
+      \[
+        Q_s(x)=\max_{0\leq p_s\leq3}\ p_s(d_s-x)
+      \]
+      \vspace{-12pt}
+      \begin{itemize}
+        \item $p_s=3$ if $x<d_s$, \ $p_s=0$ if $x>d_s$ \\ (any $p_s\in[0,3]$ if $x=d_s$)
+        \item Optimality cut at $x^t$:
+        \[
+          \theta\geq\sum_s\tfrac12\,p_s^t\,(d_s-x)
+        \]
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \vspace{10pt}
+  \begin{itemize}
+    \item Bounds: LB $=2x^t+\theta^t$; \ UB $=\min_{\tau\leq t}\{2x^\tau+Q(x^\tau)\}$
+    \item Stop when $\theta^t=Q(x^t)$, i.e., LB $=$ UB
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Benders by hand: iterations}
+  \centering
+  {\small
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{cccccc}
+    \toprule
+    $t$ & $(x^t,\theta^t)$ & LB & $Q(x^t)$ & UB & New cut \\
+    \midrule
+    1 & $(0,0)$ & 0  & 12 & 12 & $\theta\geq12-3x$ \ (both scenarios short) \\
+    2 & $(4,0)$ & 8  & 3  & 11 & $\theta\geq9-1.5x$ \ (only $d_H$ short) \\
+    3 & $(2,6)$ & 10 & 6  & 10 & none: $\theta^3=Q(x^3)$, stop \\
+    \bottomrule
+  \end{tabular}}
+  \vspace{4pt}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.5\textwidth}
+      \begin{itemize}\small
+        \item $t=2$ lands on $x^{\text{DET}}=4$: with one cut, the master is optimistic where it has no cut
+        \item Two cuts already reproduce $2x+Q(x)$ on $[0,6]$
+        \item[$\rightarrow$] Cuts build a lower approximation of the recourse function, only where we visit
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \centering
+      \begin{tikzpicture}[x=0.62cm,y=0.24cm,>=Latex,font=\scriptsize]
+        \draw[->] (0,0) -- (6.8,0) node[right]{$x$};
+        \draw[->] (0,0) -- (0,14) node[above]{cost};
+        \foreach \t in {0,2,4,6} \draw (\t,0.25) -- (\t,-0.25) node[below]{$\t$};
+        \foreach \v in {4,8,12} \draw (0.1,\v) -- (-0.1,\v) node[left]{$\v$};
+        \draw[line width=3pt,black!20] (0,12) -- (2,10) -- (6,12);
+        \node[black!60] at (4.7,13.6) {$2x+Q(x)$};
+        \draw[mygreen,thick,dashed] (0,0) -- node[pos=0.3,below,sloped]{$\theta\geq0$} (6,12);
+        \draw[myblue,thick,dashed] (0,12) -- node[pos=0.9,above,sloped]{cut 1} (6,6);
+        \draw[mypurple,thick,dashed] (0,9) -- node[pos=0.12,below,sloped]{cut 2} (6,12);
+        \fill[myred] (0,0) circle (2.5pt) node[above right,text=black]{$t{=}1$};
+        \fill[myred] (4,8) circle (2.5pt) node[below right,text=black]{$t{=}2$};
+        \fill[myred] (2,10) circle (2.5pt) node[above,text=black]{$t{=}3$};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 4: Benders bounds}
+  \large Which statements hold at every iteration $t$? (multiple)
+  \vspace{4pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{4}{A}{$\bc^\top\bx^t+\theta^t\leq C_{\text{AO}}$}
+    \pollopt{3}{B}{$\bc^\top\bx^t+Q(\bx^t)\geq C_{\text{AO}}$}
+    \pollopt{2}{C}{The master value $\bc^\top\bx^t+\theta^t$ is nondecreasing in $t$}
+    \pollopt{1}{D}{$\bc^\top\bx^t+Q(\bx^t)$ is nonincreasing in $t$}
+    \pollopt{0}{E}{The master problem is bounded}
+    \soln{\pause\pollkey{4}\pollkey{3}\pollkey{2}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \small
+  \begin{itemize}
+    \item A: cuts under-estimate $Q$, so the master is a relaxation. \ B: every $\bx^t$ is feasible. \ C: cuts only accumulate
+    \item D fails in general (it happens to hold in the bakery): report the best UB so far
+    \item E fails at $t=1$ unless $\theta$ has a valid lower bound
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% =====================================================================
+\section{Dynamic programming}
+
+\begin{frame}{Dynamic programming: five ingredients}
+  \begin{itemize}
+    \item Stage $k$: time, but also item index, remaining capacity, number of edges, \dots
+    \item State $x_k$: the smallest summary of the past that the future depends on
+    \item Decision $u_k\in U_k(x_k)$; disturbance $w_k$ (absent if deterministic)
+    \item Transition $x_{k+1}=f_k(x_k,u_k,w_k)$; stage cost $g_k(x_k,u_k,w_k)$; terminal cost $g_N(x_N)$
+  \end{itemize}
+  \begin{formulation}[Bellman equation, backward induction]
+    \vspace{-10pt}
+    \begin{align*}
+      J_N(x_N)&=g_N(x_N)\\
+      J_k(x_k)&=\min_{u_k\in U_k(x_k)}\ \E_{w_k}\Big[g_k(x_k,u_k,w_k)+J_{k+1}(x_{k+1})\Big],\quad k<N
+    \end{align*}
+    \vspace{-14pt}
+  \end{formulation}
+  \begin{itemize}
+    \item Work $\approx$ (\# states) $\times$ (\# decisions) $\times$ (\# outcomes), per stage
+  \end{itemize}
+  \begin{takeaway}
+    Choosing the state is the modeling decision: too small and the recursion is wrong, too large and it is intractable.
+  \end{takeaway}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 5: binary knapsack states}
+  \large $C_i(\kappa)$: best value using items $1,\dots,i$ with capacity $\kappa$. With integer weights and capacity $K$, how many states?
+  \vspace{4pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{3}{A}{$\calO(2^n)$}
+    \pollopt{2}{B}{$\calO(n+K)$}
+    \pollopt{1}{C}{$\calO(nK)$}
+    \pollopt{0}{D}{$\calO(n^2)$}
+    \soln{\pause\pollkey{1}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \normalsize
+  \begin{itemize}
+    \item States $(i,\kappa)\in\{1,\dots,n\}\times\{0,\dots,K\}$: $n(K+1)$ states, $\calO(1)$ work each
+    \item[$\rightarrow$] $\calO(nK)$ is \emph{pseudo}-polynomial: $K$ is exponential in its number of bits (knapsack is NP-hard)
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 6: integer knapsack states}
+  \large Now each item can be selected any number of times. $C(\kappa)$: best value with capacity $\kappa$. How many states?
+  \vspace{4pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{3}{A}{$\calO(n)$}
+    \pollopt{2}{B}{$\calO(K)$}
+    \pollopt{1}{C}{$\calO(nK)$}
+    \pollopt{0}{D}{$\calO(n+K)$}
+    \soln{\pause\pollkey{2}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \normalsize
+  \begin{itemize}
+    \item Copies are unlimited, so the remaining capacity is all the future depends on: drop $i$
+    \item Running time is still $\calO(nK)$: $K+1$ states, $n$ choices per state
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Integer knapsack: recursion and table}
+  \centering
+  $\max\ 11y_1+7y_2+5y_3+y_4\quad\st\ \ 6y_1+4y_2+3y_3+y_4\leq25,\ \ y\in\Z_+^4$
+  \[
+    C(\kappa)=\max\Big\{0,\ \max_{j:\,w_j\leq\kappa}\big[c_j+C(\kappa-w_j)\big]\Big\},\qquad C(0)=0
+  \]
+  {\footnotesize The ``0'' means ``stop adding items'': no $-\infty$ conventions needed.}
+  \vspace{6pt}
+
+  {\scriptsize
+  \setlength{\tabcolsep}{3.4pt}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{l*{13}{c}}
+    \toprule
+    $\kappa$       & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\
+    $C(\kappa)$    & 0 & 1 & 2 & 5 & 7 & 8 & 11 & 12 & 14 & 16 & 18 & 19 & 22 \\
+    best $j$       & -- & 4 & 4 & 3 & 2 & 2,4 & 1 & all & 2 & 1,3 & 1,2 & all & 1 \\
+    \midrule
+    $\kappa$       & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20 & 21 & 22 & 23 & 24 & 25 \\
+    $C(\kappa)$    & 23 & 25 & 27 & 29 & 30 & 33 & 34 & 36 & 38 & 40 & 41 & 44 & 45 \\
+    best $j$       & all & 1,2 & 1,3 & 1,2 & all & 1 & all & 1,2 & 1,3 & 1,2 & all & 1 & all \\
+    \bottomrule
+  \end{tabular}}
+
+  \vspace{6pt}
+  \raggedright
+  \begin{itemize}\small
+    \item ``best $j$'' stores every argmax; from $\kappa=9$ on, $C(\kappa)=11+C(\kappa-6)$
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Integer knapsack: traceback, ties, and a graph view}
+  \begin{itemize}
+    \item Traceback with the stored argmax:
+    \[
+      25\xrightarrow{\ y_1\ }19\xrightarrow{\ y_1\ }13\xrightarrow{\ y_1\ }7\xrightarrow{\ y_1\ }1\xrightarrow{\ y_4\ }0
+    \]
+    so $y^*=(4,0,0,1)$ with value 45
+    \item Ties matter: at $\kappa=7$ take $y_2$ instead, $7\xrightarrow{\ y_2\ }3\xrightarrow{\ y_3\ }0$: a second optimum $(3,1,1,0)$
+    \item Sanity check: LP bound $25\cdot\tfrac{11}{6}\approx45.8$, so 45 is optimal
+    \pause
+    \item Graph view: nodes $\kappa=0,\dots,K$, arcs $\kappa\to\kappa-w_j$ of length $c_j$
+    \item[$\rightarrow$] $C(K)$ is a longest path from $K$ in a DAG: nodes come in a natural order (decreasing $\kappa$), so one pass suffices
+    \item[$\rightarrow$] What if the graph has cycles?
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Shortest paths with cycles: Bellman--Ford}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.42\textwidth}
+      \centering
+      \begin{tikzpicture}[>=Latex,font=\small,scale=0.85,
+          city/.style={circle,draw,fill=black!10,thick,minimum size=6mm}]
+        \node[city] (s) at (0,0) {$s$};
+        \node[city] (a) at (2.2,0) {$a$};
+        \node[city] (b) at (0,-2.2) {$b$};
+        \node[city] (t) at (4.2,0) {$t$};
+        \draw[->,thick] (s) -- node[above]{4} (a);
+        \draw[->,thick] (s) -- node[left]{2} (b);
+        \draw[->,thick] (b) to[bend left=20] node[above left=-2pt]{1} (a);
+        \draw[->,thick,myred] (a) to[bend left=20] node[pos=0.3,below right=-3pt]{2} (b);
+        \draw[->,thick] (a) -- node[above]{3} (t);
+        \draw[->,thick] (b) -- node[pos=0.7,below right=-2pt]{6} (t);
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.56\textwidth}
+      \begin{itemize}\small
+        \item The red arc $a\to b$ creates a cycle $a\to b\to a$
+        \item ``Natural'' recursion: $J(a)=\min\{J(s)+4,\,J(b)+1\}$ and $J(b)=\min\{J(s)+2,\,J(a)+2\}$ refer to each other: no order to compute them in
+      \end{itemize}
+    \end{column}
+  \end{columns}
+  \vspace{6pt}
+  \begin{itemize}
+    \item Fix: add a stage. Stage $k=$ max.\ number of edges, state $=$ node $i$:
+  \end{itemize}
+  \vspace{-4pt}
+  \[
+    J_k(i)=\min\Big\{J_{k-1}(i),\ \min_{j:(j,i)\in E}\big[J_{k-1}(j)+c(j,i)\big]\Big\}
+  \]
+  \vspace{-4pt}
+  \centerline{\small $J_0(s)=0$, \ $J_0(i)=\infty$ for $i\neq s$}
+  \begin{itemize}
+    \item Stage $k$ only uses stage $k-1$: the recursion is acyclic even if the graph is not
+    \item No negative cycle $\Rightarrow$ some shortest path is simple $\Rightarrow$ $N-1$ stages suffice
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Bellman--Ford: the table}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{0.45\textwidth}
+      \centering
+      {\small
+      \setlength{\tabcolsep}{4pt}
+      \renewcommand{\arraystretch}{1.35}
+      \begin{tabular}{ccccc}
+        \toprule
+        $k$ & $J_k(s)$ & $J_k(a)$ & $J_k(b)$ & $J_k(t)$ \\
+        \midrule
+        0 & 0 & $\infty$ & $\infty$ & $\infty$ \\
+        1 & 0 & 4 & 2 & $\infty$ \\
+        2 & 0 & 3 & 2 & 7 \\
+        3 & 0 & 3 & 2 & \textbf{6} \\
+        \bottomrule
+      \end{tabular}}
+    \end{column}
+    \begin{column}{0.52\textwidth}
+      \begin{itemize}\small
+        \item $k=2$: $J_2(a)=\min\{4,\ J_1(b)+1\}=3$; \ $J_2(t)=\min\{J_1(a)+3,\ J_1(b)+6\}=7$
+        \item $k=3$: $J_3(t)=\min\{7,\ J_2(a)+3,\ J_2(b)+6\}=6$
+        \item $N-1=3$ stages: done. Path $s\to b\to a\to t$, cost $2+1+3=6$
+        \item Stop earlier if two consecutive rows coincide
+        \item Work: $\calO(N\cdot|E|)$
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% =====================================================================
+\section{Bridge: the bakery as a dynamic program}
+
+\begin{frame}{The bakery as a two-stage DP}
+  \begin{itemize}\small
+    \item $k=0$ (tonight): state $x_0=0$, decision $u_0=x$, cost $2u_0$; then demand $w_0=d$ is revealed
+    \item $k=1$ (morning): state $x_1=x_0+u_0-d$ (negative $=$ shortage), decision $u_1\geq\max(0,-x_1)$, cost $3u_1$; $J_2\equiv0$
+  \end{itemize}
+  \vspace{-6pt}
+  \begin{align*}
+    J_1(x_1)&=3\max(0,-x_1),\qquad \pi_1^*(x_1)=\max(0,-x_1)\\
+    J_0(0)&=\min_{0\leq u_0\leq6}\Big\{2u_0+\underbrace{\E\big[J_1(u_0-d)\big]}_{=\,Q(u_0)}\Big\}
+  \end{align*}
+  \vspace{-8pt}
+  \begin{center}
+    {\small
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabular}{l*{7}{c}}
+      \toprule
+      $u_0$                 & 0 & 1 & 2 & 3 & 4 & 5 & 6 \\
+      \midrule
+      $2u_0$                & 0 & 2 & 4 & 6 & 8 & 10 & 12 \\
+      $\E[J_1(u_0-d)]$      & 12 & 9 & 6 & 4.5 & 3 & 1.5 & 0 \\
+      Total                 & 12 & 11 & \textbf{10} & 10.5 & 11 & 11.5 & 12 \\
+      \bottomrule
+    \end{tabular}}
+  \end{center}
+  \begin{itemize}\small
+    \item Same answer as AO: $u_0^*=2$, $J_0(0)=C_{\text{AO}}=10$
+    \item[$\rightarrow$] The recourse function \emph{is} the expected cost-to-go: $Q(x)=\E\big[J_1(f_0(x_0,x,d))\big]$
+  \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Dictionary: adaptive optimization $\leftrightarrow$ dynamic programming}
+  \begin{center}
+    {\small
+    \renewcommand{\arraystretch}{1.45}
+    \begin{tabular}{p{0.44\textwidth}p{0.47\textwidth}}
+      \toprule
+      \textbf{Adaptive optimization} & \textbf{Dynamic programming} \\
+      \midrule
+      First-stage decision $\bx$ & Decision $u_0$ in the initial state \\
+      Scenario $s$ with probability $\pi_s$ & Disturbance $w_0$ \\
+      Second-stage variables $\by_s$, one copy per scenario & Policy $\pi_1^*(x_1)$: one rule for every state \\
+      Recourse function $Q(\bx)$ & Expected cost-to-go $\E[J_1(x_1)]$ \\
+      Benders cuts: lower approximation of $Q$ at visited $\bx$ & Exact table of $J_1$ on every state \\
+      Extensive form: all scenarios in one MIP/LP & Backward induction: one stage at a time \\
+      \bottomrule
+    \end{tabular}}
+  \end{center}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Poll 7: more periods}
+  \small Bake for $T$ nights; unsold loaves are kept; demand is $2$ or $6$ each day, independently. Multistage AO indexes decisions by demand history (scenario tree); DP indexes them by stock level. With $T=10$ and stock in $\{0,\dots,12\}$, how many decision nodes (tree) vs.\ table entries (DP)?
+  \vspace{2pt}
+  \begin{figure}\centering
+  \begin{tikzpicture}[scale=0.75,transform shape]
+    \pollopt{3}{A}{Tree: 20; \quad DP: 130}
+    \pollopt{2}{B}{Tree: 1{,}023; \quad DP: 130}
+    \pollopt{1}{C}{Tree: 1{,}023; \quad DP: 1{,}023}
+    \pollopt{0}{D}{Tree: 130; \quad DP: 1{,}023}
+    \soln{\pause\pollkey{2}}
+  \end{tikzpicture}
+  \end{figure}
+  \soln{\begin{uncoverenv}<2->%
+  \begin{itemize}
+    \item Tree: $1+2+\dots+2^9=2^{10}-1$ nodes. DP: $13$ stock levels $\times$ $10$ stages
+    \item[$\rightarrow$] Many histories lead to the same stock: DP merges them (the tree ``recombines'' through the state)
+    \item[$\rightarrow$] Flip side: if $\bx\in\{0,1\}^n$ (facility location), the DP state space is $2^n$, while AO solves one MIP
+  \end{itemize}
+  \end{uncoverenv}}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Summary}
+  \begin{takeaway}
+    AO and DP solve the same ``decide, observe, adapt'' problem: the recourse function of AO is the expected cost-to-go of DP.
+  \end{takeaway}
+  \begin{takeaway}
+    AO: rich decisions, few stages, one big MIP/LP or Benders. DP: many stages, small state, backward induction. Benders approximates the cost-to-go with cuts where you visit; DP tabulates it everywhere (SDDP combines both over many stages).
+  \end{takeaway}
+  \begin{takeaway}
+    In DP, count states before you compute: the state must carry everything the future depends on (with correlated demand, add last demand to the stock level).
+  \end{takeaway}
+\end{frame}
+
+\end{document}

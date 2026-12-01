@@ -1,0 +1,9 @@
+Test,Model,plant_median_WAPE,plant_p90_WAPE
+Future years,Thermo: evaporation,29.51659766329862,42.44444516975546
+Future years,W1: heat only,13.52895130188627,49.38085341327215
+Future years,W2: additive weather,19.49770145619044,517.285736945391
+Future years,W3: weather interactions,1.7221361901398855,3.156688095369599
+Unseen plants,Thermo: evaporation,28.755544640328385,41.12028584534519
+Unseen plants,W1: heat only,14.0080617905203,59.46371708990892
+Unseen plants,W2: additive weather,56.613490865502364,633.3875925215009
+Unseen plants,W3: weather interactions,1.7528374267893607,3.199184165127489

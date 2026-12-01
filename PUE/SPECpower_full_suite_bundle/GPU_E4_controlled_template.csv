@@ -1,0 +1,1 @@
+gpu_id,workload_type,run_id,requested_pct,core_util_pct,board_power_W,gpu_temp_C,core_clock_MHz,throughput,memory_bandwidth_GBs,power_limit_W,fan_rpm,ambient_C

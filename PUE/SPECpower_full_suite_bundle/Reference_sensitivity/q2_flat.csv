@@ -1,0 +1,13 @@
+case,test,extra_cost,new_pauses
+baseline price,no pause at 17,36.38661544989645,"18,19,20,21"
+baseline price,no pause at 18,35.88907269542324,"17,19,20,21"
+baseline price,no pause at 19,35.20927520681653,"17,18,20,21"
+baseline price,no pause at 20,34.315065518883785,"17,18,19,21"
+baseline price,"no batch at 23 (busiest, 0.46 load-h)",inf,
+baseline price,pause sets within $1 of optimum,,
+flat price,no pause at 13,0.040744828245806275,"15,16,17,18"
+flat price,no pause at 16,0.318691767508426,"13,15,17,18"
+flat price,no pause at 17,0.4140556467418719,"13,15,16,18"
+flat price,no pause at 18,0.10926551363991166,"13,15,16,17"
+flat price,"no batch at 23 (busiest, 0.32 load-h)",inf,
+flat price,pause sets within $1 of optimum,,"13,14,15,16 | 13,14,15,17 | 13,14,15,18 | 13,14,16,17 | 13,14,16,18 | 13,14,17,18 | 13,15,16,17 | 13,15,16,18 | 13,15,17,18 | 14,15,16,17 | 14,15,16,18 | 14,15,17,18 | 14,16,17,18 | 15,16,17,18"

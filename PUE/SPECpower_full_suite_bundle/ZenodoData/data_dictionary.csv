@@ -1,0 +1,27 @@
+column,long_name,units,unit_symbol,standard_name,role,description
+date,Date of the measurement,,,,identifier,"Calendar date of the steady-state operating point as recorded on site. No time of day is available. Stored as ISO 8601 (YYYY-MM-DD) in the published CSV, with the original string kept in `date_source`."
+date_source,Date as written upstream,,,,identifier,The original `Date`/`date` string as written upstream (e.g. `09-Feb-2024`). Kept so the conversion to ISO 8601 can be audited.
+campaign,Experimental campaign identifier,,,,identifier,"Source campaign the row belongs to, as used in the SOLhycool file naming (`exp1`, `exp3`, `val`). The `val` label marks the validation campaign, whose upstream filenames carry `_out_`. Rows from different campaigns are never merged without this label."
+Tv,Vapour (condensation) temperature,degC,ºC,,both,"Steam condensation temperature, equal to the condensate temperature under the saturated-liquid assumption. An input to the combined-cooler model and a state in the condenser data."
+Tamb,Ambient dry-bulb temperature,degC,ºC,air_temperature,input,Ambient air dry-bulb temperature at the pilot plant.
+HR,Ambient relative humidity,percent,%,relative_humidity,input,Ambient air relative humidity.
+qc,Condenser cooling-water volumetric flow rate,m3 h-1,m³/h,,input,Total recirculating cooling-water flow through the condenser.
+Tc_in,Condenser coolant inlet temperature,degC,ºC,,state,Cooling-water temperature at the condenser inlet (tube side).
+Ce_cc,Combined cooler electrical consumption,kW,kWe,,output,"Electrical consumption of the combined cooler, `Ce_dc + Ce_wct`."
+Ce,Total electrical consumption of the cooling system,kW,kWe,,output,"Combined cooler plus recirculation pump consumption, `Ce_cc + Ce_c`."
+Tcond,Condensate temperature,degC,ºC,,state,"Measured condensate temperature. Differs slightly from `Tv`; the difference (`Tv - Tcond`, subcooling) is reported in the README."
+Tdc_in,Dry cooler inlet temperature,degC,ºC,,state,Water temperature entering the dry cooler branch.
+Twct_in,Wet cooling tower inlet temperature,degC,ºC,,state,Water temperature entering the wet cooling tower branch.
+Tc_out,Condenser coolant outlet temperature,degC,ºC,,state,Cooling-water temperature at the condenser outlet.
+Cw,Water consumption of the cooling system,l h-1,l/h,,output,"Total water consumption (evaporation, drift and blowdown)."
+mv,Steam mass flow rate into the condenser,kg h-1,kg/h,,input,Saturated-steam mass flow reaching the surface condenser; sets the cooling load. Allowed to be NaN in model-output tables where the condenser state is prescribed instead (see `Tv`).
+Tdc_out,Dry cooler outlet temperature,degC,ºC,,state,Water temperature leaving the dry cooler branch. Empty when the dry cooler was not in operation.
+Twct_out,Wet cooling tower outlet temperature,degC,ºC,,state,Water temperature leaving the wet cooling tower. Empty when the tower was not in operation.
+wdc,Dry cooler fan load,percent,%,,input,Dry cooler fan speed setpoint (0-100 % of max frequency).
+wwct,Wet cooling tower fan load,percent,%,,input,Wet cooling tower fan speed setpoint (0-100 % of max frequency).
+qdc,Dry cooler cooling flow rate,m3 h-1,m³/h,,state,Flow sent to the dry cooler branch (measured/estimated). Note: in the CC table `qdc + qwct` slightly exceeds `qc`; see the README limitation.
+qwct,Wet cooling tower cooling flow rate,m3 h-1,m³/h,,state,Total flow through the wet cooling tower (primary + series secondary).
+Rp,Parallel distribution ratio,1,-,,input,Fraction of condenser flow sent in parallel to the wet cooling tower.
+Rs,Series distribution ratio (dry cooler outlet -> wet cooling tower),1,-,,input,Fraction of the dry-cooler outlet flow routed in series to the tower.
+source_table,Provenance: source table,,,,identifier,Name of the upstream CSV the row came from.
+source_row,Provenance: source row,,,,identifier,"1-based row number inside `source_table`, so any published row can be traced back exactly."

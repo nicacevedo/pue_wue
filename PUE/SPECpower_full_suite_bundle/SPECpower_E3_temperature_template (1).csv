@@ -1,0 +1,1 @@
+run_id,hardware_group,target_pct,actual_pct,ops_s,power_W,temp_setpoint_C,inlet_mean_C,inlet_min_C,inlet_max_C,fan_rpm,device_temp_C,clock_MHz,run_order,source_url

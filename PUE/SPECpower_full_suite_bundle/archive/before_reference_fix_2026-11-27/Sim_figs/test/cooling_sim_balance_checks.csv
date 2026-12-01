@@ -1,0 +1,15 @@
+,2024-05-13,2024-05-14,2024-05-15,2024-05-16,2024-05-17,pass
+heat: Q_wet + Q_dry = Q_plant,1.5254043603205199e-16,1.2204322220944948e-16,1.2344105078228424e-16,1.2173456468620247e-16,1.272788743752671e-16,True
+heat: Q_plant = IT elec. + hall fans + CHW pump work,0.0,0.0,0.0,0.0,0.0,True
+"heat: Q_rej = Q_wet + P_ch,wet + CW pump work",0.0,0.0,0.0,0.0,0.0,True
+heat: site = Q_plant + all cooling elec. to outdoors,4.40021838382103e-16,2.1550746382480192e-16,2.2028903786982613e-16,2.1673163483908808e-16,4.2434583934993453e-16,True
+circulation: V_chw rho cp dT_chw = Q_plant,3.3382603948600694e-16,2.3008566475118794e-16,2.343586551269896e-16,2.4338444693291004e-16,1.272393750891407e-16,True
+circulation: V_cw rho cp dT_cw = Q_rej,3.942448991450581e-16,1.850827976377518e-16,1.8820862253416353e-16,1.8578134975130377e-16,0.0,True
+"circulation: dT <= design, flow >= min",0.0,0.0,0.0,0.0,0.0,True
+water: withdrawal = consumption + discharge,0.0,0.0,0.0,0.0,0.0,True
+water: discharge = consumption / (C - 1),0.0,0.0,0.0,0.0,0.0,True
+power: P_fac = P_IT + P_cool + P_other,1.3542151415174045e-16,1.9232561405996156e-16,1.376589652291202e-16,1.9495793314111664e-16,0.0,True
+power: P_cool = sum of components,0.0,0.0,0.0,0.0,0.0,True
+"convergence: pump flow, last-pass change < 1e-6",0.0,0.0,0.0,0.0,0.0,True
+"convergence: tower-chiller temps and HX share (x range), last-pass change < 0.05 K",0.0,0.0,0.0,0.0,0.0,True
+"range: tower water 0.5-2.5 L/kWh, leaving water > T_wb",0.0,0.0,0.0,0.0,0.0,True

@@ -1,0 +1,7 @@
+data,combo,no_plan,infeasible,regret_med,regret_max,infeasible_fixed,regret_fixed_med,regret_fixed_max
+NYC sweep (75 days-scenarios),P1-W0-C3,0/75,0/75,0.31,1.24,0/75,0.31,1.24
+NYC sweep (75 days-scenarios),P2-W0-C3,0/75,45/75,0.05,0.15,45/75,0.05,0.15
+NYC sweep (75 days-scenarios),P3-W1-C3,0/75,0/75,0.0,0.11,0/75,0.0,0.16
+NYC sweep (75 days-scenarios),P3-W3-C3,0/75,0/75,0.0,0.05,0/75,0.0,0.11
+NYC sweep (75 days-scenarios),P3-W0-C1,5/75,0/70,1.57,13.67,0/70,1.73,13.7
+NYC sweep (75 days-scenarios),P3-W0-C2,0/75,0/75,0.03,2.05,0/75,0.05,2.08

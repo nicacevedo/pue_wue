@@ -1,0 +1,481 @@
+target,year,site,model,actual,prediction,n_train
+withdrawal_ml,2022,Altoona IA,Linear: direct only,199.0,296.6418264439185,11
+withdrawal_ml,2022,Clonee Ireland,Linear: direct only,839.0,237.22132384343809,11
+withdrawal_ml,2022,DeKalb IL,Linear: direct only,30.0,134.09782020426874,11
+withdrawal_ml,2022,Eagle Mountain UT,Linear: direct only,89.0,211.2184815249505,11
+withdrawal_ml,2022,Forest City NC,Linear: direct only,63.0,209.4353091560954,11
+withdrawal_ml,2022,Fort Worth TX,Linear: direct only,346.0,283.31323439767834,11
+withdrawal_ml,2022,Gallatin TN,Linear: direct only,0.0,132.40853234351374,11
+withdrawal_ml,2022,Henrico VA,Linear: direct only,55.0,242.40048727257386,11
+withdrawal_ml,2022,Huntsville AL,Linear: direct only,104.0,189.81218039308894,11
+withdrawal_ml,2022,Los Lunas NM,Linear: direct only,161.0,278.57452071817903,11
+withdrawal_ml,2022,Lulea Sweden,Linear: direct only,25.0,173.76315410960865,11
+withdrawal_ml,2022,New Albany OH,Linear: direct only,87.0,242.6682085258575,11
+withdrawal_ml,2022,Odense Denmark,Linear: direct only,428.0,213.3825748490986,11
+withdrawal_ml,2022,Prineville OR,Linear: direct only,240.0,286.9163096680685,11
+withdrawal_ml,2022,Sarpy NE,Linear: direct only,101.0,290.94685234464777,11
+withdrawal_ml,2022,Stanton Springs GA,Linear: direct only,77.0,232.15124376351136,11
+withdrawal_ml,2022,Altoona IA,Linear: + target lag,199.0,56.09579833002947,11
+withdrawal_ml,2022,Clonee Ireland,Linear: + target lag,839.0,1181.9891419444941,11
+withdrawal_ml,2022,DeKalb IL,Linear: + target lag,30.0,116.10345087218337,11
+withdrawal_ml,2022,Eagle Mountain UT,Linear: + target lag,89.0,76.54970910406675,11
+withdrawal_ml,2022,Forest City NC,Linear: + target lag,63.0,87.12158216819864,11
+withdrawal_ml,2022,Fort Worth TX,Linear: + target lag,346.0,226.0877911633998,11
+withdrawal_ml,2022,Gallatin TN,Linear: + target lag,0.0,118.6411695591828,11
+withdrawal_ml,2022,Henrico VA,Linear: + target lag,55.0,58.64822898569382,11
+withdrawal_ml,2022,Huntsville AL,Linear: + target lag,104.0,83.71227656675453,11
+withdrawal_ml,2022,Los Lunas NM,Linear: + target lag,161.0,100.33901243549602,11
+withdrawal_ml,2022,Lulea Sweden,Linear: + target lag,25.0,107.82179327726364,11
+withdrawal_ml,2022,New Albany OH,Linear: + target lag,87.0,112.18234749754671,11
+withdrawal_ml,2022,Odense Denmark,Linear: + target lag,428.0,487.6873683781594,11
+withdrawal_ml,2022,Prineville OR,Linear: + target lag,240.0,352.2270537530416,11
+withdrawal_ml,2022,Sarpy NE,Linear: + target lag,101.0,19.923362100281082,11
+withdrawal_ml,2022,Stanton Springs GA,Linear: + target lag,77.0,106.93305823291358,11
+withdrawal_ml,2022,Altoona IA,Linear: + all inputs,199.0,72.80758829874799,11
+withdrawal_ml,2022,Clonee Ireland,Linear: + all inputs,839.0,1430.5835003744196,11
+withdrawal_ml,2022,DeKalb IL,Linear: + all inputs,30.0,302.45312900309887,11
+withdrawal_ml,2022,Eagle Mountain UT,Linear: + all inputs,89.0,15.533237696780361,11
+withdrawal_ml,2022,Forest City NC,Linear: + all inputs,63.0,101.56853696430926,11
+withdrawal_ml,2022,Fort Worth TX,Linear: + all inputs,346.0,211.5750347963326,11
+withdrawal_ml,2022,Gallatin TN,Linear: + all inputs,0.0,297.6885269593231,11
+withdrawal_ml,2022,Henrico VA,Linear: + all inputs,55.0,66.32640991816379,11
+withdrawal_ml,2022,Huntsville AL,Linear: + all inputs,104.0,229.83233680632975,11
+withdrawal_ml,2022,Los Lunas NM,Linear: + all inputs,161.0,75.22775389590151,11
+withdrawal_ml,2022,Lulea Sweden,Linear: + all inputs,25.0,38.5099407119269,11
+withdrawal_ml,2022,New Albany OH,Linear: + all inputs,87.0,178.50368770667228,11
+withdrawal_ml,2022,Odense Denmark,Linear: + all inputs,428.0,395.32745142315434,11
+withdrawal_ml,2022,Prineville OR,Linear: + all inputs,240.0,175.83904137009108,11
+withdrawal_ml,2022,Sarpy NE,Linear: + all inputs,101.0,-22.14524770927983,11
+withdrawal_ml,2022,Stanton Springs GA,Linear: + all inputs,77.0,117.79233670529948,11
+withdrawal_ml,2022,Altoona IA,RF: all inputs,199.0,177.17716558441555,11
+withdrawal_ml,2022,Clonee Ireland,RF: all inputs,839.0,401.4123798701296,11
+withdrawal_ml,2022,DeKalb IL,RF: all inputs,30.0,143.5098719336219,11
+withdrawal_ml,2022,Eagle Mountain UT,RF: all inputs,89.0,123.90376875901876,11
+withdrawal_ml,2022,Forest City NC,RF: all inputs,63.0,117.35711002885999,11
+withdrawal_ml,2022,Fort Worth TX,RF: all inputs,346.0,327.2558600288598,11
+withdrawal_ml,2022,Gallatin TN,RF: all inputs,0.0,120.50980844155843,11
+withdrawal_ml,2022,Henrico VA,RF: all inputs,55.0,124.84348701298703,11
+withdrawal_ml,2022,Huntsville AL,RF: all inputs,104.0,120.00414177489176,11
+withdrawal_ml,2022,Los Lunas NM,RF: all inputs,161.0,187.67813780663784,11
+withdrawal_ml,2022,Lulea Sweden,RF: all inputs,25.0,137.76191161616154,11
+withdrawal_ml,2022,New Albany OH,RF: all inputs,87.0,127.39401082251081,11
+withdrawal_ml,2022,Odense Denmark,RF: all inputs,428.0,395.1620782828281,11
+withdrawal_ml,2022,Prineville OR,RF: all inputs,240.0,368.28302272727257,11
+withdrawal_ml,2022,Sarpy NE,RF: all inputs,101.0,136.80816955266954,11
+withdrawal_ml,2022,Stanton Springs GA,RF: all inputs,77.0,133.5441179653679,11
+withdrawal_ml,2022,Altoona IA,GB: all inputs,199.0,158.66171573942506,11
+withdrawal_ml,2022,Clonee Ireland,GB: all inputs,839.0,537.0265730488363,11
+withdrawal_ml,2022,DeKalb IL,GB: all inputs,30.0,149.0850045093815,11
+withdrawal_ml,2022,Eagle Mountain UT,GB: all inputs,89.0,68.67927174898935,11
+withdrawal_ml,2022,Forest City NC,GB: all inputs,63.0,71.42118240149118,11
+withdrawal_ml,2022,Fort Worth TX,GB: all inputs,346.0,377.9264422787983,11
+withdrawal_ml,2022,Gallatin TN,GB: all inputs,0.0,103.49609874374097,11
+withdrawal_ml,2022,Henrico VA,GB: all inputs,55.0,188.54778670590716,11
+withdrawal_ml,2022,Huntsville AL,GB: all inputs,104.0,103.49609874374097,11
+withdrawal_ml,2022,Los Lunas NM,GB: all inputs,161.0,78.2559829790329,11
+withdrawal_ml,2022,Lulea Sweden,GB: all inputs,25.0,157.54685357772084,11
+withdrawal_ml,2022,New Albany OH,GB: all inputs,87.0,183.30535891509098,11
+withdrawal_ml,2022,Odense Denmark,GB: all inputs,428.0,422.40048588273476,11
+withdrawal_ml,2022,Prineville OR,GB: all inputs,240.0,365.0796511329353,11
+withdrawal_ml,2022,Sarpy NE,GB: all inputs,101.0,129.13902239717072,11
+withdrawal_ml,2022,Stanton Springs GA,GB: all inputs,77.0,215.3802752573408,11
+withdrawal_ml,2023,Altoona IA,Linear: direct only,173.0,324.542692878328,27
+withdrawal_ml,2023,Clonee Ireland,Linear: direct only,659.0,266.1685877537535,27
+withdrawal_ml,2023,DeKalb IL,Linear: direct only,55.0,101.84210101053645,27
+withdrawal_ml,2023,Eagle Mountain UT,Linear: direct only,87.0,232.67358919129447,27
+withdrawal_ml,2023,Forest City NC,Linear: direct only,55.0,176.0734806009978,27
+withdrawal_ml,2023,Fort Worth TX,Linear: direct only,404.0,281.44084869844676,27
+withdrawal_ml,2023,Gallatin TN,Linear: direct only,3.0,97.31585885845428,27
+withdrawal_ml,2023,Henrico VA,Linear: direct only,42.0,236.16652928112362,27
+withdrawal_ml,2023,Huntsville AL,Linear: direct only,152.0,197.67723741777496,27
+withdrawal_ml,2023,Los Lunas NM,Linear: direct only,283.0,297.68046912647867,27
+withdrawal_ml,2023,Lulea Sweden,Linear: direct only,50.0,144.78866755811197,27
+withdrawal_ml,2023,New Albany OH,Linear: direct only,72.0,233.7470214468317,27
+withdrawal_ml,2023,Odense Denmark,Linear: direct only,371.0,178.27902795752811,27
+withdrawal_ml,2023,Prineville OR,Linear: direct only,180.0,351.16474044826026,27
+withdrawal_ml,2023,Sarpy NE,Linear: direct only,123.0,305.3417061770358,27
+withdrawal_ml,2023,Stanton Springs GA,Linear: direct only,61.0,269.13862537531134,27
+withdrawal_ml,2023,Altoona IA,Linear: + target lag,173.0,181.3760805072255,27
+withdrawal_ml,2023,Clonee Ireland,Linear: + target lag,659.0,854.6682771221784,27
+withdrawal_ml,2023,DeKalb IL,Linear: + target lag,55.0,62.06718855527784,27
+withdrawal_ml,2023,Eagle Mountain UT,Linear: + target lag,87.0,90.68170237050198,27
+withdrawal_ml,2023,Forest City NC,Linear: + target lag,55.0,77.81293911614537,27
+withdrawal_ml,2023,Fort Worth TX,Linear: + target lag,404.0,343.3158986976248,27
+withdrawal_ml,2023,Gallatin TN,Linear: + target lag,3.0,32.290332950740556,27
+withdrawal_ml,2023,Henrico VA,Linear: + target lag,42.0,54.81682236351298,27
+withdrawal_ml,2023,Huntsville AL,Linear: + target lag,152.0,114.7212575791643,27
+withdrawal_ml,2023,Los Lunas NM,Linear: + target lag,283.0,148.8481223809987,27
+withdrawal_ml,2023,Lulea Sweden,Linear: + target lag,50.0,46.37119276301143,27
+withdrawal_ml,2023,New Albany OH,Linear: + target lag,72.0,88.35882661614276,27
+withdrawal_ml,2023,Odense Denmark,Linear: + target lag,371.0,453.08163325738394,27
+withdrawal_ml,2023,Prineville OR,Linear: + target lag,180.0,217.0518797064892,27
+withdrawal_ml,2023,Sarpy NE,Linear: + target lag,123.0,85.18943109961955,27
+withdrawal_ml,2023,Stanton Springs GA,Linear: + target lag,61.0,69.37028286051196,27
+withdrawal_ml,2023,Altoona IA,Linear: + all inputs,173.0,161.9546628721655,27
+withdrawal_ml,2023,Clonee Ireland,Linear: + all inputs,659.0,866.0678793587867,27
+withdrawal_ml,2023,DeKalb IL,Linear: + all inputs,55.0,60.114964082618826,27
+withdrawal_ml,2023,Eagle Mountain UT,Linear: + all inputs,87.0,49.84541668964084,27
+withdrawal_ml,2023,Forest City NC,Linear: + all inputs,55.0,1.634607469131879,27
+withdrawal_ml,2023,Fort Worth TX,Linear: + all inputs,404.0,350.2917153696617,27
+withdrawal_ml,2023,Gallatin TN,Linear: + all inputs,3.0,-10.741756379364233,27
+withdrawal_ml,2023,Henrico VA,Linear: + all inputs,42.0,18.629800537171832,27
+withdrawal_ml,2023,Huntsville AL,Linear: + all inputs,152.0,105.66003149792232,27
+withdrawal_ml,2023,Los Lunas NM,Linear: + all inputs,283.0,130.50239087270165,27
+withdrawal_ml,2023,Lulea Sweden,Linear: + all inputs,50.0,11.051919817669841,27
+withdrawal_ml,2023,New Albany OH,Linear: + all inputs,72.0,51.572157827118644,27
+withdrawal_ml,2023,Odense Denmark,Linear: + all inputs,371.0,422.2023212462009,27
+withdrawal_ml,2023,Prineville OR,Linear: + all inputs,180.0,106.62526245928893,27
+withdrawal_ml,2023,Sarpy NE,Linear: + all inputs,123.0,93.44564341301157,27
+withdrawal_ml,2023,Stanton Springs GA,Linear: + all inputs,61.0,28.55238782307424,27
+withdrawal_ml,2023,Altoona IA,RF: all inputs,173.0,190.9414537037037,27
+withdrawal_ml,2023,Clonee Ireland,RF: all inputs,659.0,565.9045436507935,27
+withdrawal_ml,2023,DeKalb IL,RF: all inputs,55.0,55.45466402116398,27
+withdrawal_ml,2023,Eagle Mountain UT,RF: all inputs,87.0,99.72323917748918,27
+withdrawal_ml,2023,Forest City NC,RF: all inputs,55.0,69.84484367484369,27
+withdrawal_ml,2023,Fort Worth TX,RF: all inputs,404.0,338.198727032227,27
+withdrawal_ml,2023,Gallatin TN,RF: all inputs,3.0,45.922867724867736,27
+withdrawal_ml,2023,Henrico VA,RF: all inputs,42.0,84.5529169071669,27
+withdrawal_ml,2023,Huntsville AL,RF: all inputs,152.0,91.50550420875423,27
+withdrawal_ml,2023,Los Lunas NM,RF: all inputs,283.0,181.96214814814815,27
+withdrawal_ml,2023,Lulea Sweden,RF: all inputs,50.0,84.36915860990855,27
+withdrawal_ml,2023,New Albany OH,RF: all inputs,72.0,101.68834812409818,27
+withdrawal_ml,2023,Odense Denmark,RF: all inputs,371.0,567.3533769841268,27
+withdrawal_ml,2023,Prineville OR,RF: all inputs,180.0,293.40326406926414,27
+withdrawal_ml,2023,Sarpy NE,RF: all inputs,123.0,121.61183573833574,27
+withdrawal_ml,2023,Stanton Springs GA,RF: all inputs,61.0,103.83558706108711,27
+withdrawal_ml,2023,Altoona IA,GB: all inputs,173.0,195.35116218875496,27
+withdrawal_ml,2023,Clonee Ireland,GB: all inputs,659.0,783.2187082591427,27
+withdrawal_ml,2023,DeKalb IL,GB: all inputs,55.0,40.56942458834275,27
+withdrawal_ml,2023,Eagle Mountain UT,GB: all inputs,87.0,73.4502920539847,27
+withdrawal_ml,2023,Forest City NC,GB: all inputs,55.0,88.45475950476717,27
+withdrawal_ml,2023,Fort Worth TX,GB: all inputs,404.0,314.3226736360214,27
+withdrawal_ml,2023,Gallatin TN,GB: all inputs,3.0,41.65569726066733,27
+withdrawal_ml,2023,Henrico VA,GB: all inputs,42.0,93.58908088589679,27
+withdrawal_ml,2023,Huntsville AL,GB: all inputs,152.0,115.2925277056533,27
+withdrawal_ml,2023,Los Lunas NM,GB: all inputs,283.0,170.77677864979745,27
+withdrawal_ml,2023,Lulea Sweden,GB: all inputs,50.0,51.769498841797244,27
+withdrawal_ml,2023,New Albany OH,GB: all inputs,72.0,87.66215471212777,27
+withdrawal_ml,2023,Odense Denmark,GB: all inputs,371.0,526.3749618149008,27
+withdrawal_ml,2023,Prineville OR,GB: all inputs,180.0,229.0689061835725,27
+withdrawal_ml,2023,Sarpy NE,GB: all inputs,123.0,142.32405030663463,27
+withdrawal_ml,2023,Stanton Springs GA,GB: all inputs,61.0,105.23038242698199,27
+withdrawal_ml,2024,Altoona IA,Linear: direct only,242.0,341.55464656036054,43
+withdrawal_ml,2024,Clonee Ireland,Linear: direct only,571.0,256.3178565850107,43
+withdrawal_ml,2024,DeKalb IL,Linear: direct only,105.0,138.19028878129512,43
+withdrawal_ml,2024,Eagle Mountain UT,Linear: direct only,133.0,262.79874352319325,43
+withdrawal_ml,2024,Forest City NC,Linear: direct only,16.0,165.55291598659278,43
+withdrawal_ml,2024,Fort Worth TX,Linear: direct only,311.0,261.68976046416077,43
+withdrawal_ml,2024,Gallatin TN,Linear: direct only,205.0,136.07643127693527,43
+withdrawal_ml,2024,Henrico VA,Linear: direct only,92.0,234.84197633887652,43
+withdrawal_ml,2024,Huntsville AL,Linear: direct only,209.0,220.91791028430345,43
+withdrawal_ml,2024,Los Lunas NM,Linear: direct only,252.0,267.40031071961397,43
+withdrawal_ml,2024,Lulea Sweden,Linear: direct only,29.0,154.36316795058653,43
+withdrawal_ml,2024,New Albany OH,Linear: direct only,86.0,163.14919730172392,43
+withdrawal_ml,2024,Odense Denmark,Linear: direct only,292.0,171.2225604421361,43
+withdrawal_ml,2024,Prineville OR,Linear: direct only,328.0,365.51119533627605,43
+withdrawal_ml,2024,Sarpy NE,Linear: direct only,142.0,286.7085188639659,43
+withdrawal_ml,2024,Stanton Springs GA,Linear: direct only,146.0,274.32629970189794,43
+withdrawal_ml,2024,Altoona IA,Linear: + target lag,242.0,159.25257255709127,43
+withdrawal_ml,2024,Clonee Ireland,Linear: + target lag,571.0,628.9794770778203,43
+withdrawal_ml,2024,DeKalb IL,Linear: + target lag,105.0,75.60422178308664,43
+withdrawal_ml,2024,Eagle Mountain UT,Linear: + target lag,133.0,88.8643049717848,43
+withdrawal_ml,2024,Forest City NC,Linear: + target lag,16.0,71.89164257592805,43
+withdrawal_ml,2024,Fort Worth TX,Linear: + target lag,311.0,387.8570131387213,43
+withdrawal_ml,2024,Gallatin TN,Linear: + target lag,205.0,26.869591254431537,43
+withdrawal_ml,2024,Henrico VA,Linear: + target lag,92.0,50.23509739327138,43
+withdrawal_ml,2024,Huntsville AL,Linear: + target lag,209.0,155.82352402322937,43
+withdrawal_ml,2024,Los Lunas NM,Linear: + target lag,252.0,273.01308169842474,43
+withdrawal_ml,2024,Lulea Sweden,Linear: + target lag,29.0,68.6962749193861,43
+withdrawal_ml,2024,New Albany OH,Linear: + target lag,86.0,88.24402073690597,43
+withdrawal_ml,2024,Odense Denmark,Linear: + target lag,292.0,369.02190211343805,43
+withdrawal_ml,2024,Prineville OR,Linear: + target lag,328.0,162.60117231902552,43
+withdrawal_ml,2024,Sarpy NE,Linear: + target lag,142.0,119.55813104062221,43
+withdrawal_ml,2024,Stanton Springs GA,Linear: + target lag,146.0,62.78951853750476,43
+withdrawal_ml,2024,Altoona IA,Linear: + all inputs,242.0,138.5924782257025,43
+withdrawal_ml,2024,Clonee Ireland,Linear: + all inputs,571.0,640.8322889097508,43
+withdrawal_ml,2024,DeKalb IL,Linear: + all inputs,105.0,61.56334152582713,43
+withdrawal_ml,2024,Eagle Mountain UT,Linear: + all inputs,133.0,74.06095360404652,43
+withdrawal_ml,2024,Forest City NC,Linear: + all inputs,16.0,13.461987689501257,43
+withdrawal_ml,2024,Fort Worth TX,Linear: + all inputs,311.0,399.28168491632096,43
+withdrawal_ml,2024,Gallatin TN,Linear: + all inputs,205.0,-10.832850118516944,43
+withdrawal_ml,2024,Henrico VA,Linear: + all inputs,92.0,20.5880950770661,43
+withdrawal_ml,2024,Huntsville AL,Linear: + all inputs,209.0,137.60138745728545,43
+withdrawal_ml,2024,Los Lunas NM,Linear: + all inputs,252.0,267.6245291137493,43
+withdrawal_ml,2024,Lulea Sweden,Linear: + all inputs,29.0,35.3957516953451,43
+withdrawal_ml,2024,New Albany OH,Linear: + all inputs,86.0,38.56316018902362,43
+withdrawal_ml,2024,Odense Denmark,Linear: + all inputs,292.0,350.7628501917934,43
+withdrawal_ml,2024,Prineville OR,Linear: + all inputs,328.0,77.66523772343498,43
+withdrawal_ml,2024,Sarpy NE,Linear: + all inputs,142.0,128.59779532049288,43
+withdrawal_ml,2024,Stanton Springs GA,Linear: + all inputs,146.0,26.9700750016018,43
+withdrawal_ml,2024,Altoona IA,RF: all inputs,242.0,209.46548665223656,43
+withdrawal_ml,2024,Clonee Ireland,RF: all inputs,571.0,605.0123385040887,43
+withdrawal_ml,2024,DeKalb IL,RF: all inputs,105.0,79.05873652273652,43
+withdrawal_ml,2024,Eagle Mountain UT,RF: all inputs,133.0,93.22492748917752,43
+withdrawal_ml,2024,Forest City NC,RF: all inputs,16.0,64.55044526769524,43
+withdrawal_ml,2024,Fort Worth TX,RF: all inputs,311.0,418.36970220057725,43
+withdrawal_ml,2024,Gallatin TN,RF: all inputs,205.0,53.29829155104156,43
+withdrawal_ml,2024,Henrico VA,RF: all inputs,92.0,66.26141366041367,43
+withdrawal_ml,2024,Huntsville AL,RF: all inputs,209.0,163.40700144300143,43
+withdrawal_ml,2024,Los Lunas NM,RF: all inputs,252.0,282.96777374939865,43
+withdrawal_ml,2024,Lulea Sweden,RF: all inputs,29.0,73.68243637843638,43
+withdrawal_ml,2024,New Albany OH,RF: all inputs,86.0,82.15750120250124,43
+withdrawal_ml,2024,Odense Denmark,RF: all inputs,292.0,470.3609899591148,43
+withdrawal_ml,2024,Prineville OR,RF: all inputs,328.0,210.63358982683977,43
+withdrawal_ml,2024,Sarpy NE,RF: all inputs,142.0,120.61082720057723,43
+withdrawal_ml,2024,Stanton Springs GA,RF: all inputs,146.0,79.39181046731049,43
+withdrawal_ml,2024,Altoona IA,GB: all inputs,242.0,211.1936632251545,43
+withdrawal_ml,2024,Clonee Ireland,GB: all inputs,571.0,767.0790705700163,43
+withdrawal_ml,2024,DeKalb IL,GB: all inputs,105.0,63.21063387038563,43
+withdrawal_ml,2024,Eagle Mountain UT,GB: all inputs,133.0,91.16482048190079,43
+withdrawal_ml,2024,Forest City NC,GB: all inputs,16.0,63.97555448898733,43
+withdrawal_ml,2024,Fort Worth TX,GB: all inputs,311.0,362.9669689087384,43
+withdrawal_ml,2024,Gallatin TN,GB: all inputs,205.0,51.63942865214747,43
+withdrawal_ml,2024,Henrico VA,GB: all inputs,92.0,74.2314390184871,43
+withdrawal_ml,2024,Huntsville AL,GB: all inputs,209.0,150.29307952264014,43
+withdrawal_ml,2024,Los Lunas NM,GB: all inputs,252.0,270.63891037860384,43
+withdrawal_ml,2024,Lulea Sweden,GB: all inputs,29.0,64.92722477922105,43
+withdrawal_ml,2024,New Albany OH,GB: all inputs,86.0,74.19451143076076,43
+withdrawal_ml,2024,Odense Denmark,GB: all inputs,292.0,410.0479198121782,43
+withdrawal_ml,2024,Prineville OR,GB: all inputs,328.0,195.197705543929,43
+withdrawal_ml,2024,Sarpy NE,GB: all inputs,142.0,130.03472771331408,43
+withdrawal_ml,2024,Stanton Springs GA,GB: all inputs,146.0,111.61486117492106,43
+energy_mwh,2022,Altoona IA,Linear: direct only,1043606.0,665312.852855517,11
+energy_mwh,2022,Clonee Ireland,Linear: direct only,668290.0,739378.2805083795,11
+energy_mwh,2022,DeKalb IL,Linear: direct only,16934.0,645754.950865933,11
+energy_mwh,2022,Eagle Mountain UT,Linear: direct only,504049.0,652582.8574776812,11
+energy_mwh,2022,Forest City NC,Linear: direct only,492786.0,649573.9494792836,11
+energy_mwh,2022,Fort Worth TX,Linear: direct only,959419.0,682324.7557695338,11
+energy_mwh,2022,Gallatin TN,Linear: direct only,6264.0,642283.133944705,11
+energy_mwh,2022,Henrico VA,Linear: direct only,701003.0,648648.1316336229,11
+energy_mwh,2022,Huntsville AL,Linear: direct only,368841.0,654318.7659382952,11
+energy_mwh,2022,Los Lunas NM,Linear: direct only,929488.0,660915.2180886283,11
+energy_mwh,2022,Lulea Sweden,Linear: direct only,267471.0,645176.314712395,11
+energy_mwh,2022,New Albany OH,Linear: direct only,702694.0,652351.4030162661,11
+energy_mwh,2022,Odense Denmark,Linear: direct only,517718.0,691814.3886875568,11
+energy_mwh,2022,Prineville OR,Linear: direct only,982177.0,670057.6693145285,11
+energy_mwh,2022,Sarpy NE,Linear: direct only,1007635.0,653971.5842461723,11
+energy_mwh,2022,Stanton Springs GA,Linear: direct only,636266.0,651194.13070919,11
+energy_mwh,2022,Altoona IA,Linear: + target lag,1043606.0,974479.3086571312,11
+energy_mwh,2022,Clonee Ireland,Linear: + target lag,668290.0,790667.9457751578,11
+energy_mwh,2022,DeKalb IL,Linear: + target lag,16934.0,246733.03914354145,11
+energy_mwh,2022,Eagle Mountain UT,Linear: + target lag,504049.0,421595.57669419155,11
+energy_mwh,2022,Forest City NC,Linear: + target lag,492786.0,683985.6317392729,11
+energy_mwh,2022,Fort Worth TX,Linear: + target lag,959419.0,1035069.1738470881,11
+energy_mwh,2022,Gallatin TN,Linear: + target lag,6264.0,240615.02228212002,11
+energy_mwh,2022,Henrico VA,Linear: + target lag,701003.0,633857.3171380758,11
+energy_mwh,2022,Huntsville AL,Linear: + target lag,368841.0,313787.66524289094,11
+energy_mwh,2022,Los Lunas NM,Linear: + target lag,929488.0,795711.6909810919,11
+energy_mwh,2022,Lulea Sweden,Linear: + target lag,267471.0,473535.17993743805,11
+energy_mwh,2022,New Albany OH,Linear: + target lag,702694.0,633675.6759694802,11
+energy_mwh,2022,Odense Denmark,Linear: + target lag,517718.0,654769.4068527267,11
+energy_mwh,2022,Prineville OR,Linear: + target lag,982177.0,938536.561834678,11
+energy_mwh,2022,Sarpy NE,Linear: + target lag,1007635.0,804835.837180831,11
+energy_mwh,2022,Stanton Springs GA,Linear: + target lag,636266.0,409513.1386094126,11
+energy_mwh,2022,Altoona IA,Linear: + all inputs,1043606.0,796490.4514589198,11
+energy_mwh,2022,Clonee Ireland,Linear: + all inputs,668290.0,1826754.9126848248,11
+energy_mwh,2022,DeKalb IL,Linear: + all inputs,16934.0,550463.7385769566,11
+energy_mwh,2022,Eagle Mountain UT,Linear: + all inputs,504049.0,360183.1445070598,11
+energy_mwh,2022,Forest City NC,Linear: + all inputs,492786.0,568312.6108308472,11
+energy_mwh,2022,Fort Worth TX,Linear: + all inputs,959419.0,696182.1019481854,11
+energy_mwh,2022,Gallatin TN,Linear: + all inputs,6264.0,589210.8083082531,11
+energy_mwh,2022,Henrico VA,Linear: + all inputs,701003.0,723182.8756533084,11
+energy_mwh,2022,Huntsville AL,Linear: + all inputs,368841.0,615251.4339943752,11
+energy_mwh,2022,Los Lunas NM,Linear: + all inputs,929488.0,761525.0031773164,11
+energy_mwh,2022,Lulea Sweden,Linear: + all inputs,267471.0,293926.76199675445,11
+energy_mwh,2022,New Albany OH,Linear: + all inputs,702694.0,881880.5586554473,11
+energy_mwh,2022,Odense Denmark,Linear: + all inputs,517718.0,453737.1737762252,11
+energy_mwh,2022,Prineville OR,Linear: + all inputs,982177.0,856534.17985741,11
+energy_mwh,2022,Sarpy NE,Linear: + all inputs,1007635.0,766486.5424370053,11
+energy_mwh,2022,Stanton Springs GA,Linear: + all inputs,636266.0,716147.3536035176,11
+energy_mwh,2022,Altoona IA,RF: all inputs,1043606.0,829670.2725519481,11
+energy_mwh,2022,Clonee Ireland,RF: all inputs,668290.0,633769.6252225831,11
+energy_mwh,2022,DeKalb IL,RF: all inputs,16934.0,648055.1607821069,11
+energy_mwh,2022,Eagle Mountain UT,RF: all inputs,504049.0,690232.2632305194,11
+energy_mwh,2022,Forest City NC,RF: all inputs,492786.0,594799.7139487736,11
+energy_mwh,2022,Fort Worth TX,RF: all inputs,959419.0,836076.4829209958,11
+energy_mwh,2022,Gallatin TN,RF: all inputs,6264.0,525908.827190837,11
+energy_mwh,2022,Henrico VA,RF: all inputs,701003.0,579788.2225598845,11
+energy_mwh,2022,Huntsville AL,RF: all inputs,368841.0,524479.621222583,11
+energy_mwh,2022,Los Lunas NM,RF: all inputs,929488.0,834565.067924964,11
+energy_mwh,2022,Lulea Sweden,RF: all inputs,267471.0,516229.05066305905,11
+energy_mwh,2022,New Albany OH,RF: all inputs,702694.0,601618.0963932179,11
+energy_mwh,2022,Odense Denmark,RF: all inputs,517718.0,594939.7946789322,11
+energy_mwh,2022,Prineville OR,RF: all inputs,982177.0,836792.4884329005,11
+energy_mwh,2022,Sarpy NE,RF: all inputs,1007635.0,819032.6860678212,11
+energy_mwh,2022,Stanton Springs GA,RF: all inputs,636266.0,539856.8438575034,11
+energy_mwh,2022,Altoona IA,GB: all inputs,1043606.0,845893.3799152704,11
+energy_mwh,2022,Clonee Ireland,GB: all inputs,668290.0,689807.9345740108,11
+energy_mwh,2022,DeKalb IL,GB: all inputs,16934.0,709193.4745186366,11
+energy_mwh,2022,Eagle Mountain UT,GB: all inputs,504049.0,650448.5476204922,11
+energy_mwh,2022,Forest City NC,GB: all inputs,492786.0,537050.093158587,11
+energy_mwh,2022,Fort Worth TX,GB: all inputs,959419.0,942355.3961159692,11
+energy_mwh,2022,Gallatin TN,GB: all inputs,6264.0,505100.84187404363,11
+energy_mwh,2022,Henrico VA,GB: all inputs,701003.0,537050.093158587,11
+energy_mwh,2022,Huntsville AL,GB: all inputs,368841.0,505100.84187404363,11
+energy_mwh,2022,Los Lunas NM,GB: all inputs,929488.0,883610.4692178247,11
+energy_mwh,2022,Lulea Sweden,GB: all inputs,267471.0,397901.08607853396,11
+energy_mwh,2022,New Albany OH,GB: all inputs,702694.0,566553.6098797832,11
+energy_mwh,2022,Odense Denmark,GB: all inputs,517718.0,563462.0309517678,11
+energy_mwh,2022,Prineville OR,GB: all inputs,982177.0,883610.4692178247,11
+energy_mwh,2022,Sarpy NE,GB: all inputs,1007635.0,806578.2796141504,11
+energy_mwh,2022,Stanton Springs GA,GB: all inputs,636266.0,517818.4693321999,11
+energy_mwh,2023,Altoona IA,Linear: direct only,1243306.0,626652.4265670665,27
+energy_mwh,2023,Clonee Ireland,Linear: direct only,953837.0,782927.4183975806,27
+energy_mwh,2023,DeKalb IL,Linear: direct only,138965.0,588709.1157934025,27
+energy_mwh,2023,Eagle Mountain UT,Linear: direct only,787740.0,598998.8271896504,27
+energy_mwh,2023,Forest City NC,Linear: direct only,507068.0,588709.1157934025,27
+energy_mwh,2023,Fort Worth TX,Linear: direct only,1029570.0,700931.2807087306,27
+energy_mwh,2023,Gallatin TN,Linear: direct only,116520.0,571988.3347744999,27
+energy_mwh,2023,Henrico VA,Linear: direct only,805061.0,584528.9205386769,27
+energy_mwh,2023,Huntsville AL,Linear: direct only,614198.0,619899.8034632788,27
+energy_mwh,2023,Los Lunas NM,Linear: direct only,1110100.0,662023.3094916685,27
+energy_mwh,2023,Lulea Sweden,Linear: direct only,351931.0,587101.3483877388,27
+energy_mwh,2023,New Albany OH,Linear: direct only,793063.0,594175.5249726592,27
+energy_mwh,2023,Odense Denmark,Linear: direct only,518005.0,690320.01583135,27
+energy_mwh,2023,Prineville OR,Linear: direct only,1375321.0,628903.3009349958,27
+energy_mwh,2023,Sarpy NE,Linear: direct only,1148091.0,610574.7525104292,27
+energy_mwh,2023,Stanton Springs GA,Linear: direct only,968565.0,590638.436680199,27
+energy_mwh,2023,Altoona IA,Linear: + target lag,1243306.0,1097072.3908749898,27
+energy_mwh,2023,Clonee Ireland,Linear: + target lag,953837.0,771299.8918623473,27
+energy_mwh,2023,DeKalb IL,Linear: + target lag,138965.0,203630.64280391487,27
+energy_mwh,2023,Eagle Mountain UT,Linear: + target lag,787740.0,627495.153915703,27
+energy_mwh,2023,Forest City NC,Linear: + target lag,507068.0,617645.0502941371,27
+energy_mwh,2023,Fort Worth TX,Linear: + target lag,1029570.0,1024191.9195172486,27
+energy_mwh,2023,Gallatin TN,Linear: + target lag,116520.0,194264.76226124188,27
+energy_mwh,2023,Henrico VA,Linear: + target lag,805061.0,798783.3623520327,27
+energy_mwh,2023,Huntsville AL,Linear: + target lag,614198.0,509960.68745796237,27
+energy_mwh,2023,Los Lunas NM,Linear: + target lag,1110100.0,997958.611744304,27
+energy_mwh,2023,Lulea Sweden,Linear: + target lag,351931.0,421602.10158437956,27
+energy_mwh,2023,New Albany OH,Linear: + target lag,793063.0,800302.1883687826,27
+energy_mwh,2023,Odense Denmark,Linear: + target lag,518005.0,639838.2136571056,27
+energy_mwh,2023,Prineville OR,Linear: + target lag,1375321.0,1043637.2706493097,27
+energy_mwh,2023,Sarpy NE,Linear: + target lag,1148091.0,1065696.5800985475,27
+energy_mwh,2023,Stanton Springs GA,Linear: + target lag,968565.0,742489.1505472165,27
+energy_mwh,2023,Altoona IA,Linear: + all inputs,1243306.0,1019651.6021506116,27
+energy_mwh,2023,Clonee Ireland,Linear: + all inputs,953837.0,699629.8867921829,27
+energy_mwh,2023,DeKalb IL,Linear: + all inputs,138965.0,131222.7628764212,27
+energy_mwh,2023,Eagle Mountain UT,Linear: + all inputs,787740.0,643915.2868183777,27
+energy_mwh,2023,Forest City NC,Linear: + all inputs,507068.0,599713.2292507961,27
+energy_mwh,2023,Fort Worth TX,Linear: + all inputs,1029570.0,926841.9423842281,27
+energy_mwh,2023,Gallatin TN,Linear: + all inputs,116520.0,123464.0360468924,27
+energy_mwh,2023,Henrico VA,Linear: + all inputs,805061.0,665062.3022834361,27
+energy_mwh,2023,Huntsville AL,Linear: + all inputs,614198.0,550460.5193886459,27
+energy_mwh,2023,Los Lunas NM,Linear: + all inputs,1110100.0,1023554.9955013916,27
+energy_mwh,2023,Lulea Sweden,Linear: + all inputs,351931.0,190237.8767473027,27
+energy_mwh,2023,New Albany OH,Linear: + all inputs,793063.0,767610.6016328484,27
+energy_mwh,2023,Odense Denmark,Linear: + all inputs,518005.0,541176.7088526413,27
+energy_mwh,2023,Prineville OR,Linear: + all inputs,1375321.0,1043676.4259110615,27
+energy_mwh,2023,Sarpy NE,Linear: + all inputs,1148091.0,1149133.3958178684,27
+energy_mwh,2023,Stanton Springs GA,Linear: + all inputs,968565.0,830055.4256908596,27
+energy_mwh,2023,Altoona IA,RF: all inputs,1243306.0,973778.227316785,27
+energy_mwh,2023,Clonee Ireland,RF: all inputs,953837.0,863459.3846999024,27
+energy_mwh,2023,DeKalb IL,RF: all inputs,138965.0,353172.95861555106,27
+energy_mwh,2023,Eagle Mountain UT,RF: all inputs,787740.0,650446.0475729364,27
+energy_mwh,2023,Forest City NC,RF: all inputs,507068.0,496517.69155241974,27
+energy_mwh,2023,Fort Worth TX,RF: all inputs,1029570.0,975315.3842294838,27
+energy_mwh,2023,Gallatin TN,RF: all inputs,116520.0,241332.19728883146,27
+energy_mwh,2023,Henrico VA,RF: all inputs,805061.0,662628.1141309247,27
+energy_mwh,2023,Huntsville AL,RF: all inputs,614198.0,585723.5415658413,27
+energy_mwh,2023,Los Lunas NM,RF: all inputs,1110100.0,966368.6926633465,27
+energy_mwh,2023,Lulea Sweden,RF: all inputs,351931.0,325551.43554304016,27
+energy_mwh,2023,New Albany OH,RF: all inputs,793063.0,921314.503694611,27
+energy_mwh,2023,Odense Denmark,RF: all inputs,518005.0,641679.407367244,27
+energy_mwh,2023,Prineville OR,RF: all inputs,1375321.0,964226.1314847748,27
+energy_mwh,2023,Sarpy NE,RF: all inputs,1148091.0,972876.392586626,27
+energy_mwh,2023,Stanton Springs GA,RF: all inputs,968565.0,648057.1957616644,27
+energy_mwh,2023,Altoona IA,GB: all inputs,1243306.0,984265.8145460944,27
+energy_mwh,2023,Clonee Ireland,GB: all inputs,953837.0,849764.7034024961,27
+energy_mwh,2023,DeKalb IL,GB: all inputs,138965.0,242943.57312956027,27
+energy_mwh,2023,Eagle Mountain UT,GB: all inputs,787740.0,630784.0577421754,27
+energy_mwh,2023,Forest City NC,GB: all inputs,507068.0,442307.20040860365,27
+energy_mwh,2023,Fort Worth TX,GB: all inputs,1029570.0,969582.761784644,27
+energy_mwh,2023,Gallatin TN,GB: all inputs,116520.0,57683.15884717746,27
+energy_mwh,2023,Henrico VA,GB: all inputs,805061.0,527604.675447784,27
+energy_mwh,2023,Huntsville AL,GB: all inputs,614198.0,612564.1059359424,27
+energy_mwh,2023,Los Lunas NM,GB: all inputs,1110100.0,975843.6167138735,27
+energy_mwh,2023,Lulea Sweden,GB: all inputs,351931.0,325908.51890051935,27
+energy_mwh,2023,New Albany OH,GB: all inputs,793063.0,930766.1588846827,27
+energy_mwh,2023,Odense Denmark,GB: all inputs,518005.0,615854.788174605,27
+energy_mwh,2023,Prineville OR,GB: all inputs,1375321.0,963178.8377975962,27
+energy_mwh,2023,Sarpy NE,GB: all inputs,1148091.0,990480.3011540696,27
+energy_mwh,2023,Stanton Springs GA,GB: all inputs,968565.0,680860.9509076044,27
+energy_mwh,2024,Altoona IA,Linear: direct only,1585392.0,710171.9792586765,43
+energy_mwh,2024,Clonee Ireland,Linear: direct only,1076961.0,846604.2208056932,43
+energy_mwh,2024,DeKalb IL,Linear: direct only,372339.0,653359.7692527759,43
+energy_mwh,2024,Eagle Mountain UT,Linear: direct only,1115619.0,664971.023852522,43
+energy_mwh,2024,Forest City NC,Linear: direct only,535555.0,616452.5671321544,43
+energy_mwh,2024,Fort Worth TX,Linear: direct only,1109004.0,738785.428093765,43
+energy_mwh,2024,Gallatin TN,Linear: direct only,359730.0,694828.5356804406,43
+energy_mwh,2024,Henrico VA,Linear: direct only,948859.0,647968.8296171796,43
+energy_mwh,2024,Huntsville AL,Linear: direct only,865803.0,696487.2863375471,43
+energy_mwh,2024,Los Lunas NM,Linear: direct only,1143067.0,714318.8559014429,43
+energy_mwh,2024,Lulea Sweden,Linear: direct only,468809.0,621843.5067677508,43
+energy_mwh,2024,New Albany OH,Linear: direct only,521217.0,645480.7036315197,43
+energy_mwh,2024,Odense Denmark,Linear: direct only,569374.0,730906.3624725088,43
+energy_mwh,2024,Prineville OR,Linear: direct only,1728291.0,745835.118386468,43
+energy_mwh,2024,Sarpy NE,Linear: direct only,1258239.0,668703.2128310119,43
+energy_mwh,2024,Stanton Springs GA,Linear: direct only,1184380.0,670361.9634881185,43
+energy_mwh,2024,Altoona IA,Linear: + target lag,1585392.0,1365333.9708915288,43
+energy_mwh,2024,Clonee Ireland,Linear: + target lag,1076961.0,1078739.9722663155,43
+energy_mwh,2024,DeKalb IL,Linear: + target lag,372339.0,288109.8103871321,43
+energy_mwh,2024,Eagle Mountain UT,Linear: + target lag,1115619.0,921563.0911282507,43
+energy_mwh,2024,Forest City NC,Linear: + target lag,535555.0,648736.2008126322,43
+energy_mwh,2024,Fort Worth TX,Linear: + target lag,1109004.0,1155738.2633212013,43
+energy_mwh,2024,Gallatin TN,Linear: + target lag,359730.0,265023.6755688822,43
+energy_mwh,2024,Henrico VA,Linear: + target lag,948859.0,938959.2899378618,43
+energy_mwh,2024,Huntsville AL,Linear: + target lag,865803.0,751151.0708724561,43
+energy_mwh,2024,Los Lunas NM,Linear: + target lag,1143067.0,1235091.132214961,43
+energy_mwh,2024,Lulea Sweden,Linear: + target lag,468809.0,497034.51485987246,43
+energy_mwh,2024,New Albany OH,Linear: + target lag,521217.0,927308.2309300139,43
+energy_mwh,2024,Odense Denmark,Linear: + target lag,569374.0,656218.87181108,43
+energy_mwh,2024,Prineville OR,Linear: + target lag,1728291.0,1493299.7710774639,43
+energy_mwh,2024,Sarpy NE,Linear: + target lag,1258239.0,1273479.9062128775,43
+energy_mwh,2024,Stanton Springs GA,Linear: + target lag,1184380.0,1098057.387696126,43
+energy_mwh,2024,Altoona IA,Linear: + all inputs,1585392.0,1332797.1284041554,43
+energy_mwh,2024,Clonee Ireland,Linear: + all inputs,1076961.0,1079434.8029958531,43
+energy_mwh,2024,DeKalb IL,Linear: + all inputs,372339.0,300293.99796918035,43
+energy_mwh,2024,Eagle Mountain UT,Linear: + all inputs,1115619.0,1003890.540555872,43
+energy_mwh,2024,Forest City NC,Linear: + all inputs,535555.0,690562.5156014413,43
+energy_mwh,2024,Fort Worth TX,Linear: + all inputs,1109004.0,1104517.2338392213,43
+energy_mwh,2024,Gallatin TN,Linear: + all inputs,359730.0,295064.2691930458,43
+energy_mwh,2024,Henrico VA,Linear: + all inputs,948859.0,856156.8070701212,43
+energy_mwh,2024,Huntsville AL,Linear: + all inputs,865803.0,852170.4732295498,43
+energy_mwh,2024,Los Lunas NM,Linear: + all inputs,1143067.0,1304116.3871546462,43
+energy_mwh,2024,Lulea Sweden,Linear: + all inputs,468809.0,391621.49438108504,43
+energy_mwh,2024,New Albany OH,Linear: + all inputs,521217.0,954515.7278783396,43
+energy_mwh,2024,Odense Denmark,Linear: + all inputs,569374.0,614110.9255927056,43
+energy_mwh,2024,Prineville OR,Linear: + all inputs,1728291.0,1549741.6712396368,43
+energy_mwh,2024,Sarpy NE,Linear: + all inputs,1258239.0,1389769.6671525687,43
+energy_mwh,2024,Stanton Springs GA,Linear: + all inputs,1184380.0,1196221.6045440882,43
+energy_mwh,2024,Altoona IA,RF: all inputs,1585392.0,1142996.5763932648,43
+energy_mwh,2024,Clonee Ireland,RF: all inputs,1076961.0,1061119.8852330917,43
+energy_mwh,2024,DeKalb IL,RF: all inputs,372339.0,491990.5521441337,43
+energy_mwh,2024,Eagle Mountain UT,RF: all inputs,1115619.0,1002268.2653695291,43
+energy_mwh,2024,Forest City NC,RF: all inputs,535555.0,436488.9828997114,43
+energy_mwh,2024,Fort Worth TX,RF: all inputs,1109004.0,1130045.5869924712,43
+energy_mwh,2024,Gallatin TN,RF: all inputs,359730.0,348551.49076803756,43
+energy_mwh,2024,Henrico VA,RF: all inputs,948859.0,926684.667178812,43
+energy_mwh,2024,Huntsville AL,RF: all inputs,865803.0,691847.7276562051,43
+energy_mwh,2024,Los Lunas NM,RF: all inputs,1143067.0,1136812.9670427362,43
+energy_mwh,2024,Lulea Sweden,RF: all inputs,468809.0,344016.8409483662,43
+energy_mwh,2024,New Albany OH,RF: all inputs,521217.0,960177.7942080329,43
+energy_mwh,2024,Odense Denmark,RF: all inputs,569374.0,600116.2215216452,43
+energy_mwh,2024,Prineville OR,RF: all inputs,1728291.0,1144778.7517490853,43
+energy_mwh,2024,Sarpy NE,RF: all inputs,1258239.0,1148202.3119832121,43
+energy_mwh,2024,Stanton Springs GA,RF: all inputs,1184380.0,1031892.2574128655,43
+energy_mwh,2024,Altoona IA,GB: all inputs,1585392.0,1185134.349260901,43
+energy_mwh,2024,Clonee Ireland,GB: all inputs,1076961.0,1011040.9890781398,43
+energy_mwh,2024,DeKalb IL,GB: all inputs,372339.0,434935.99009420804,43
+energy_mwh,2024,Eagle Mountain UT,GB: all inputs,1115619.0,1066080.3572664943,43
+energy_mwh,2024,Forest City NC,GB: all inputs,535555.0,483154.72502203693,43
+energy_mwh,2024,Fort Worth TX,GB: all inputs,1109004.0,1153011.0206466892,43
+energy_mwh,2024,Gallatin TN,GB: all inputs,359730.0,390786.55722387927,43
+energy_mwh,2024,Henrico VA,GB: all inputs,948859.0,853309.2106894945,43
+energy_mwh,2024,Huntsville AL,GB: all inputs,865803.0,711105.8559691624,43
+energy_mwh,2024,Los Lunas NM,GB: all inputs,1143067.0,1203506.8172743544,43
+energy_mwh,2024,Lulea Sweden,GB: all inputs,468809.0,306802.6055611368,43
+energy_mwh,2024,New Albany OH,GB: all inputs,521217.0,862820.2766590794,43
+energy_mwh,2024,Odense Denmark,GB: all inputs,569374.0,607567.4919649384,43
+energy_mwh,2024,Prineville OR,GB: all inputs,1728291.0,1199244.072758848,43
+energy_mwh,2024,Sarpy NE,GB: all inputs,1258239.0,1170225.86850036,43
+energy_mwh,2024,Stanton Springs GA,GB: all inputs,1184380.0,922893.5414216084,43
