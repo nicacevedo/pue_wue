@@ -45,3 +45,17 @@ Preserve exact legacy equations and calibration in [merged power/water models](.
 | IW-Siddik | electricity sourcing, regional water factors | attribution reference |
 
 Notes: W1–W3 intercepts scale with rated capacity; legacy clips nonnegative/zero at zero heat. Candidate through-origin heat×weather avoids additive nonphysical behavior near zero. QZ Eq.10 (published units): W[L/h]=36 Q[kW]/(cp[kJ/kg/K]*(7-(DB-WB)^1.1/(Twin-WB))). Domain and measured inputs required; do not treat as universally valid. Poppe and Braun solve heat/mass transfer with explicit thermodynamic boundaries. W model output rate must be distinguished from site makeup and withdrawal. Author-named models should be reproduced without tuning before locally calibrated variants, with modified equations labeled. Never compare conditional models supplied measured heat and flow as if they had the same predictive information as a forward coupled plant model.
+
+## LB01 additions
+
+| ID | Inputs / relation | Status |
+|---|---|---|
+| C-WaterSplit | wet bulb, IT power, wet/dry heat share; wet/dry COP polynomials, auxiliary equations | equation replay; dry COP temperature driver/domain unresolved |
+| W-WaterSplit-m1/m2 | distinct WB-dependent correlations multiplied by rejected heat in code | equation replay; source water units/boundary under investigation |
+| C-Sanchez | weather, warm liquid, approach/range, native exclusive dry-free/wet-free/wet-chiller modes | native execution verified on common inputs; annual inputs missing |
+| C-LeiMasanet | detailed facility/air humidity, WSE, Gaussian-process COP, pressure and flow | approximate demo; PUE mismatch |
+| C-SOLhycool | series/parallel wet/dry condenser network | measured topology and stored output diagnostics; native model not rerun |
+| C-FlexCoolDC | shared condenser, flow-dependent chiller, pumps/fans | component replay only |
+| C-Karimi | airside/waterside cooling modes, humidity and refrigeration | component replay only |
+
+See [LB01](LITERATURE_BENCHMARK_LB01.md). These are independent literature comparators, not replacements for numbered P/C/W models. The benchmark adapter is a distinct implementation configuration; its C3 domain flags remain a critical limitation.

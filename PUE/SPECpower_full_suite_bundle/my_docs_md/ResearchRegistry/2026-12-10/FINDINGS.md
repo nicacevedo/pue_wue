@@ -28,3 +28,7 @@ Status: baseline slides and repository equations inspected; December numerical a
 ## Claims policy
 
 Keep existing simulation findings as historical case results. Reject universal claims that dry cooling always uses more electricity, higher accuracy guarantees feasible decisions, all latent is an upper bound, or binary job state equals GPU utilization. Separate estimation accuracy, out-of-sample generalization, physical/decision sensitivities and actual feasibility. For every future claim record dataset hash, split, model ID, exact inputs, units, code SHA, solver/tolerance, residuals, metric aggregation and evidence class. Include failed/excluded runs.
+
+## New integrated benchmark
+
+See [LB01 findings LB-F01–LB-F10](LITERATURE_BENCHMARK_LB01.md). Unlike earlier transcribed F01–F20 observations, the LB01 registry update checked the saved numerical outputs and SHA-256 manifest. It did not independently rerun the simulations; exact executable package upload pending.

@@ -49,3 +49,9 @@ The December reviews used two supplied collections (DC Modeling.zip and Archive.
 | DOE tower management | https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management | COC and water balance |
 
 Also retain Braun (1988 thesis/1989 cooling-tower model), Kloppers dissertation, Gordon–Ng 1995, original RP1043 report, original project Prineville meters. Missing priority inputs: real matched facility power/heat/water, GPU wall power and throughput, wet equipment maps at warm CHWS, original supplemental/raw data from An/Karimi, verified raw RP1043 metadata. Original review identified duplicates in both archives; deduplicate by SHA before redistribution.
+
+## LB01 source pins
+
+- Jiang et al., WaterSplit, IPDPS 2026: https://github.com/LukeJYK/IPDPS26_WaterSplit (504dd4b179de5f9f58345486487518ad56bc9480); https://doi.org/10.5281/zenodo.21711036. Original complete artifact not recovered; source equation replay and 48-hour excerpt only.
+- Lei–Masanet code: https://github.com/nuoaleon/Data-Center-Water-footprint (2cc53bee89b0a61bdad10c02b4d170d7f673e2dc).
+- Source archive identities: Archive.zip, 389652356 bytes, SHA-256 47dedc36c5b4546f98d8a2adb3e6e6dee8f93e8ff885812023aaf4b735ef7fe1; DC Modeling.zip, 174770933 bytes, SHA-256 bdc41ae15d9c00c87bdf1eb7a34828d7791745fd7cfc3fb139810aa57aa3b4fc. Local archival package and precise source pins in [LB01](LITERATURE_BENCHMARK_LB01.md).

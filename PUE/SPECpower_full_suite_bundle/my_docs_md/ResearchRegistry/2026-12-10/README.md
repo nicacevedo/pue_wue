@@ -14,3 +14,7 @@ This dated supplement records the December literature, validation and presentati
 Use evidence classes: measured-data fit/test; conditional prediction; numerical verification/reproduction; catalog-curve calculation; assumed sensitivity scenario; proposed model. Do not equate reference-model predictions with measured truth. Results recorded from earlier December review sessions are marked as reported where raw artifacts are not present; re-run and retain executable provenance before citing in a paper.
 
 No raw third-party archives redistributed. No numerical results or existing slides overwritten. The enriched original presentation is the intended master; the standalone framework is an alternate explanatory deck, not a replacement. The binary files are registered but not yet present in this commit; see presentation manifest and upload instructions.
+
+## LB01 — integrated literature comparison (subsequent update)
+
+See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new executed model replays, measured topology checks, common-price and cap tests, explicit domain limitations, missing inputs, and the local artifact checksum. This is a separate evidence record from prior F01–F20; the full local executable bundle still needs upload.

@@ -16,3 +16,10 @@
 | D12 | Keep existing branch, model code, results, figures and data unchanged. Add dated registry and presentation iteration folder rather than restructure destructively. | repository change |
 
 Latest slide index and checksums: presentation registry. No production simulation modifications or numerical reruns in this commit. Prior audit outputs are not included as original files because unavailable in current container. Future changes should link to D/E/F IDs, add evidence/run artifacts and update status, never overwrite historical findings.
+
+## Subsequent update: LB01
+
+- D13: Record executed literature benchmark and source pins; distinguish code/archived-output verification, approximate replay, conditional measurements and controlled simulations. See [LB01](LITERATURE_BENCHMARK_LB01.md).
+- D14: Prioritize native chiller domain/flow calibration, WaterSplit WUE/COP input audit, and series/parallel hydraulic balances before claiming decision validity. 164/192 selected C3 hours flagged outside native domains.
+- D15: Preserve fixed-command hard-cap cross-scoring separately from low price regret; retain source-specific architectures and explicit capacity scenario. No production model or historical result changed.
+- D16: Register checksum-verified local executable package; upload of exact files pending. No new rerun in this documentation commit.

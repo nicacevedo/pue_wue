@@ -26,3 +26,7 @@ Use config/data/experiment IDs and immutable results directories. Each manifest:
 ## Critical outstanding evidence
 
 Synchronized data-center wall power, IT throughput, cooling states, water makeup; GPU wall power and useful progress; verified raw RP-1043 calibration; wet chiller maps at warm CHWS; complete SOLhycool/Poppe and Modelica executions; site-specific water chemistry and returns; dispatch and groundwater coupling. Neither new slide equations nor cross-model agreement substitutes for empirical tests.
+
+## LB01 update
+
+[Integrated comparison report and priorities](LITERATURE_BENCHMARK_LB01.md) now records initial progress on E03/E05/E07/E08. Native replay coverage remains incomplete. Before expanding scenarios, address WaterSplit input/calibration provenance, C3 native-domain constraints (164/192 flagged hours), SOLhycool hydraulic graph and native execution, Sánchez annual weather, Lei native PUE mismatch, then FlexCoolDC/Karimi/Modelica. Retain comparable information sets and original results. E01 useful work/throughput, E04 independent chiller calibration, E09 network coupling remain open.
