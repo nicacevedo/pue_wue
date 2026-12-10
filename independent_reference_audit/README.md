@@ -1,0 +1,32 @@
+# Independent PUE–WUE reference audit
+
+Archived 2026-12-10. The original audit phases were conducted before repository access was available. Access via the GitHub connector was established on 2026-12-10; baseline main commit: 277f756b81953ce8e701ebf18251286f16d98861. This directory is separate from the project's existing implementation, experiment register and slides. No claim is made that those have been validated by these reference tests.
+
+| Phase | Experiments | Scope |
+|---|---|---|
+| [I](phase1/README.md) | A01–A07 | SPECpower interpolation, heat and water balance, grid factors, water regressions, scheduling and ratio accounting |
+| [II](phase2/README.md) | A08–A10 | Chiller curves, 250 synthetic scheduling scenarios with 84 feasible schedules each, cooling-specific grid factors |
+| [III](phase3/README.md) | A11–A14 | Integrated economizer, psychrometric evaporation, grid-factor and average/marginal ranking sensitivity |
+
+The [combined source register](phase3/source_register_combined.tsv) has 109 entries (papers, manuals, datasets and other documentation, not necessarily distinct peer-reviewed papers). Each row records review depth. The [verification checklist](phase1/audit_checklist.md) contains 20 proposed implementation gates. Most tests use synthetic scenarios or manufacturer-derived curves rather than raw facility measurements. Scope 2 strictly refers to purchased-energy GHG emissions; indirect operational water is an analogous separately labeled footprint.
+
+## Reproduce
+
+From the repository root, use Python 3:
+```sh
+python independent_reference_audit/phase1/reference_checks.py
+python -m pip install numpy
+python independent_reference_audit/phase2/checks.py
+python independent_reference_audit/phase3/checks.py
+```
+These scripts write results next to themselves. Numerical reproducibility may vary slightly by Python/NumPy/BLAS version, including tie-breaking in phase II.
+
+## Current priorities
+
+1. Map the checklist to the current repository's equations, code, slides and data; distinguish existing features from actual gaps.
+2. Validate air-cooled chiller, dry cooler, pump, CRAH and GPU/CPU power models using equipment-specific curves and telemetry.
+3. Replay aligned historical weather, prices, electricity mix and production job traces; compare absolute and incremental objectives and enforce fixed installed capacity.
+4. Test model ablations, forecast uncertainty and Pareto trade-offs; add complexity only if it materially improves feasibility, prediction or decision regret.
+5. Preserve water consumption/withdrawal distinctions, upstream heat and electrical boundaries, feasible mixed cooling modes, and attributional versus marginal water accounting.
+
+Future updates should record baseline commit, source provenance and review depth, explicit assumptions, code, exact results, validation status and limitations. Do not overwrite the project's canonical models or experiments based only on synthetic sensitivity checks.

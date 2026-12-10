@@ -1,0 +1,332 @@
+{
+  "A11_partial_economizer": [
+    {
+      "wetbulb_C": 2,
+      "economizer_fraction": 1,
+      "binary_compressor_kW": 0,
+      "integrated_compressor_kW": 0.0
+    },
+    {
+      "wetbulb_C": 3,
+      "economizer_fraction": 1,
+      "binary_compressor_kW": 0,
+      "integrated_compressor_kW": 0.0
+    },
+    {
+      "wetbulb_C": 4,
+      "economizer_fraction": 1,
+      "binary_compressor_kW": 0,
+      "integrated_compressor_kW": 0.0
+    },
+    {
+      "wetbulb_C": 5,
+      "economizer_fraction": 1,
+      "binary_compressor_kW": 0,
+      "integrated_compressor_kW": 0.0
+    },
+    {
+      "wetbulb_C": 6,
+      "economizer_fraction": 1,
+      "binary_compressor_kW": 0,
+      "integrated_compressor_kW": 0.0
+    },
+    {
+      "wetbulb_C": 7,
+      "economizer_fraction": 1,
+      "binary_compressor_kW": 0,
+      "integrated_compressor_kW": 0.0
+    },
+    {
+      "wetbulb_C": 8,
+      "economizer_fraction": 0.8333333333333334,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 33.33333333333333
+    },
+    {
+      "wetbulb_C": 9,
+      "economizer_fraction": 0.6666666666666666,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 66.66666666666667
+    },
+    {
+      "wetbulb_C": 10,
+      "economizer_fraction": 0.5,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 100.0
+    },
+    {
+      "wetbulb_C": 11,
+      "economizer_fraction": 0.3333333333333333,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 133.33333333333334
+    },
+    {
+      "wetbulb_C": 12,
+      "economizer_fraction": 0.16666666666666666,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 166.66666666666669
+    },
+    {
+      "wetbulb_C": 13,
+      "economizer_fraction": 0,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 200.0
+    },
+    {
+      "wetbulb_C": 14,
+      "economizer_fraction": 0,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 200.0
+    },
+    {
+      "wetbulb_C": 15,
+      "economizer_fraction": 0,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 200.0
+    },
+    {
+      "wetbulb_C": 16,
+      "economizer_fraction": 0,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 200.0
+    },
+    {
+      "wetbulb_C": 17,
+      "economizer_fraction": 0,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 200.0
+    },
+    {
+      "wetbulb_C": 18,
+      "economizer_fraction": 0,
+      "binary_compressor_kW": 200.0,
+      "integrated_compressor_kW": 200.0
+    }
+  ],
+  "A12_tower_psychrometrics": [
+    {
+      "drybulb_C": 15,
+      "RH_pct": 80.0,
+      "wetbulb_C": 12.98501846622188,
+      "dry_air_kg_s": 50,
+      "exhaust_C": 19.75732897133561,
+      "hot_water_C": 21.98501846622188,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.0738058116674543,
+      "regression_L_per_kWh_th": 1.5766490139564635
+    },
+    {
+      "drybulb_C": 15,
+      "RH_pct": 80.0,
+      "wetbulb_C": 12.98501846622188,
+      "dry_air_kg_s": 80,
+      "exhaust_C": 17.416993477503226,
+      "hot_water_C": 21.98501846622188,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.1402721497214479,
+      "regression_L_per_kWh_th": 1.5766490139564635
+    },
+    {
+      "drybulb_C": 15,
+      "RH_pct": 80.0,
+      "wetbulb_C": 12.98501846622188,
+      "dry_air_kg_s": 110,
+      "exhaust_C": 16.27686917239513,
+      "hot_water_C": 21.98501846622188,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.2181048117123516,
+      "regression_L_per_kWh_th": 1.5766490139564635
+    },
+    {
+      "drybulb_C": 25,
+      "RH_pct": 70.0,
+      "wetbulb_C": 20.967717187834594,
+      "dry_air_kg_s": 50,
+      "exhaust_C": 26.016405123885043,
+      "hot_water_C": 29.967717187834594,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.3380543228401913,
+      "regression_L_per_kWh_th": 1.680510140266705
+    },
+    {
+      "drybulb_C": 25,
+      "RH_pct": 70.0,
+      "wetbulb_C": 20.967717187834594,
+      "dry_air_kg_s": 80,
+      "exhaust_C": 24.23410058105712,
+      "hot_water_C": 29.967717187834594,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.5033336613633388,
+      "regression_L_per_kWh_th": 1.680510140266705
+    },
+    {
+      "drybulb_C": 25,
+      "RH_pct": 70.0,
+      "wetbulb_C": 20.967717187834594,
+      "dry_air_kg_s": 110,
+      "exhaust_C": 23.376561610287318,
+      "hot_water_C": 29.967717187834594,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.6755275210339526,
+      "regression_L_per_kWh_th": 1.680510140266705
+    },
+    {
+      "drybulb_C": 30,
+      "RH_pct": 30.0,
+      "wetbulb_C": 17.98053651886316,
+      "dry_air_kg_s": 50,
+      "exhaust_C": 23.569959144830463,
+      "hot_water_C": 26.98053651886316,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.8788453530768052,
+      "regression_L_per_kWh_th": 1.6508115543441635
+    },
+    {
+      "drybulb_C": 30,
+      "RH_pct": 30.0,
+      "wetbulb_C": 17.98053651886316,
+      "dry_air_kg_s": 80,
+      "exhaust_C": 21.583227915876236,
+      "hot_water_C": 26.98053651886316,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 2.3903392090569273,
+      "regression_L_per_kWh_th": 1.6508115543441635
+    },
+    {
+      "drybulb_C": 30,
+      "RH_pct": 30.0,
+      "wetbulb_C": 17.98053651886316,
+      "dry_air_kg_s": 110,
+      "exhaust_C": 20.62264951510162,
+      "hot_water_C": 26.98053651886316,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 2.910296041003792,
+      "regression_L_per_kWh_th": 1.6508115543441635
+    },
+    {
+      "drybulb_C": 35,
+      "RH_pct": 25.0,
+      "wetbulb_C": 20.24356954402805,
+      "dry_air_kg_s": 50,
+      "exhaust_C": 25.34584423598472,
+      "hot_water_C": 29.24356954402805,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 2.10994040838512,
+      "regression_L_per_kWh_th": 1.674317358721194
+    },
+    {
+      "drybulb_C": 35,
+      "RH_pct": 25.0,
+      "wetbulb_C": 20.24356954402805,
+      "dry_air_kg_s": 80,
+      "exhaust_C": 23.509239443669543,
+      "hot_water_C": 29.24356954402805,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 2.744107596545249,
+      "regression_L_per_kWh_th": 1.674317358721194
+    },
+    {
+      "drybulb_C": 35,
+      "RH_pct": 25.0,
+      "wetbulb_C": 20.24356954402805,
+      "dry_air_kg_s": 110,
+      "exhaust_C": 22.624396191244898,
+      "hot_water_C": 29.24356954402805,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 3.385589640820446,
+      "regression_L_per_kWh_th": 1.674317358721194
+    },
+    {
+      "drybulb_C": 35,
+      "RH_pct": 70.0,
+      "wetbulb_C": 30.066205606355517,
+      "dry_air_kg_s": 50,
+      "exhaust_C": 33.545205136682824,
+      "hot_water_C": 39.06620560635552,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.5119274456196146,
+      "regression_L_per_kWh_th": 1.7034177420376722
+    },
+    {
+      "drybulb_C": 35,
+      "RH_pct": 70.0,
+      "wetbulb_C": 30.066205606355517,
+      "dry_air_kg_s": 80,
+      "exhaust_C": 32.28733637664476,
+      "hot_water_C": 39.06620560635552,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.7267991433459728,
+      "regression_L_per_kWh_th": 1.7034177420376722
+    },
+    {
+      "drybulb_C": 35,
+      "RH_pct": 70.0,
+      "wetbulb_C": 30.066205606355517,
+      "dry_air_kg_s": 110,
+      "exhaust_C": 31.690552074362536,
+      "hot_water_C": 39.06620560635552,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 1.9452062712810712,
+      "regression_L_per_kWh_th": 1.7034177420376722
+    },
+    {
+      "drybulb_C": 40,
+      "RH_pct": 20.0,
+      "wetbulb_C": 22.05162692354743,
+      "dry_air_kg_s": 50,
+      "exhaust_C": 26.774277374135096,
+      "hot_water_C": 31.05162692354743,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 2.3661580864983605,
+      "regression_L_per_kWh_th": 1.6885756479200178
+    },
+    {
+      "drybulb_C": 40,
+      "RH_pct": 20.0,
+      "wetbulb_C": 22.05162692354743,
+      "dry_air_kg_s": 80,
+      "exhaust_C": 25.051787160310646,
+      "hot_water_C": 31.05162692354743,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 3.141975552521314,
+      "regression_L_per_kWh_th": 1.6885756479200178
+    },
+    {
+      "drybulb_C": 40,
+      "RH_pct": 20.0,
+      "wetbulb_C": 22.05162692354743,
+      "dry_air_kg_s": 110,
+      "exhaust_C": 24.22426600714531,
+      "hot_water_C": 31.05162692354743,
+      "temperature_screen_pass": true,
+      "evap_L_per_kWh_th": 3.9242764216667636,
+      "regression_L_per_kWh_th": 1.6885756479200178
+    }
+  ],
+  "A13_grid_factor": [
+    {
+      "hour": "A",
+      "gas_share": 0.6,
+      "baseline_L": 620.1,
+      "technology_specific_L": 605.2873442616
+    },
+    {
+      "hour": "B",
+      "gas_share": 0.9,
+      "baseline_L": 930.1500000000001,
+      "technology_specific_L": 8.85786357456
+    }
+  ],
+  "A14_average_vs_marginal": [
+    {
+      "hour": "A",
+      "average_L": 159.00000000000003,
+      "marginal_L": 776.0
+    },
+    {
+      "hour": "B",
+      "average_L": 636.0000000000001,
+      "marginal_L": 7.57
+    }
+  ]
+}

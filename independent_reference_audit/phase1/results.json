@@ -1,0 +1,167 @@
+{
+  "A01_SPEC_measured": [
+    {
+      "server": "NEC GT110b-S 2010",
+      "idle_fraction": 0.4236453201970444,
+      "half_measured_W": 44.9,
+      "half_linear_W": 43.349999999999994,
+      "linear_holdout": {
+        "rmse_W": 1.5501612819316584,
+        "mape_pct": 3.445961106346509,
+        "max_abs_W": 2.270000000000003
+      },
+      "three_point_holdout": {
+        "rmse_W": 0.9109061422561612,
+        "mape_pct": 1.905076072544093,
+        "max_abs_W": 1.5600000000000023
+      }
+    },
+    {
+      "server": "IEIT NF5180M7 2024",
+      "idle_fraction": 0.17261219792865362,
+      "half_measured_W": 466,
+      "half_linear_W": 509.5,
+      "linear_holdout": {
+        "rmse_W": 48.263858113499374,
+        "mape_pct": 8.672436447136596,
+        "max_abs_W": 77.29999999999995
+      },
+      "three_point_holdout": {
+        "rmse_W": 33.04277530716814,
+        "mape_pct": 6.584950605509654,
+        "max_abs_W": 51.19999999999993
+      }
+    },
+    {
+      "server": "Dell R6725 2025",
+      "idle_fraction": 0.189873417721519,
+      "half_measured_W": 466,
+      "half_linear_W": 423.0,
+      "linear_holdout": {
+        "rmse_W": 42.574640339056316,
+        "mape_pct": 10.555974208740398,
+        "max_abs_W": 63.400000000000006
+      },
+      "three_point_holdout": {
+        "rmse_W": 25.819566224086728,
+        "mape_pct": 5.748214607193536,
+        "max_abs_W": 54.80000000000001
+      }
+    },
+    {
+      "server": "Dell R9815 2026",
+      "idle_fraction": 0.2218700475435816,
+      "half_measured_W": 391,
+      "half_linear_W": 385.5,
+      "linear_holdout": {
+        "rmse_W": 26.867266329122515,
+        "mape_pct": 7.664895013962269,
+        "max_abs_W": 39.900000000000006
+      },
+      "three_point_holdout": {
+        "rmse_W": 26.52734438273081,
+        "mape_pct": 7.520248092222139,
+        "max_abs_W": 38.80000000000001
+      }
+    }
+  ],
+  "A02_wet_plant_illustrative": {
+    "IT_kW": 1000,
+    "evaporator_kW": 1055,
+    "compressor_kW": 211.0,
+    "tower_kW": 1278.0,
+    "facility_kW": 1328.0,
+    "PUE": 1.328,
+    "evap_L_h": 1602.7377049180327,
+    "makeup_L_h": 2003.4221311475408,
+    "site_consumptive_WUE": 1.6027377049180327,
+    "makeup_WUE": 2.003422131147541,
+    "tower_IT_only_underestimate_pct": 21.752738654147105
+  },
+  "A03_grid_illustrative": {
+    "gas_wind": {
+      "factor_L_kWh": 0.477,
+      "water_1000kWh_IT_at_PUE_1_3_L": 620.1,
+      "incorrect_IT_only_L": 477.0
+    },
+    "hydro_nuclear": {
+      "factor_L_kWh": 7.8132,
+      "water_1000kWh_IT_at_PUE_1_3_L": 10157.16,
+      "incorrect_IT_only_L": 7813.2
+    }
+  },
+  "A04_polynomial": [
+    {
+      "wetbulb_F": 45,
+      "fixed_approach_L_kWh_thermal": 1.45301,
+      "fixed_cold_L_kWh_thermal": 1.1802799999999996
+    },
+    {
+      "wetbulb_F": 55,
+      "fixed_approach_L_kWh_thermal": 1.5729099999999998,
+      "fixed_cold_L_kWh_thermal": 1.19328
+    },
+    {
+      "wetbulb_F": 65,
+      "fixed_approach_L_kWh_thermal": 1.6548899999999995,
+      "fixed_cold_L_kWh_thermal": 1.3085199999999997
+    },
+    {
+      "wetbulb_F": 75,
+      "fixed_approach_L_kWh_thermal": 1.69895,
+      "fixed_cold_L_kWh_thermal": 1.5259999999999994
+    },
+    {
+      "wetbulb_F": 80,
+      "fixed_approach_L_kWh_thermal": 1.7067599999999998,
+      "fixed_cold_L_kWh_thermal": 1.6730799999999992
+    }
+  ],
+  "A05_wet_dry_illustrative": [
+    {
+      "grid_L_kWh": 0,
+      "wet_total_L_kWh_IT": 1.4,
+      "dry_total_L_kWh_IT": 0.0
+    },
+    {
+      "grid_L_kWh": 1,
+      "wet_total_L_kWh_IT": 2.5999999999999996,
+      "dry_total_L_kWh_IT": 1.45
+    },
+    {
+      "grid_L_kWh": 5.6,
+      "wet_total_L_kWh_IT": 8.12,
+      "dry_total_L_kWh_IT": 8.12
+    },
+    {
+      "grid_L_kWh": 8,
+      "wet_total_L_kWh_IT": 11.0,
+      "dry_total_L_kWh_IT": 11.6
+    }
+  ],
+  "A06_temporal_illustrative": [
+    {
+      "hour": "now",
+      "job_facility_kWh": 1.2,
+      "price_USD_kWh": 0.06,
+      "grid_water_L_kWh": 3.0,
+      "direct_job_water_L": 0.8,
+      "cost_USD": 0.072,
+      "total_water_L": 4.3999999999999995
+    },
+    {
+      "hour": "later",
+      "job_facility_kWh": 1.2,
+      "price_USD_kWh": 0.12,
+      "grid_water_L_kWh": 0.3,
+      "direct_job_water_L": 0.4,
+      "cost_USD": 0.144,
+      "total_water_L": 0.76
+    }
+  ],
+  "A07_ratio_aggregation": {
+    "energy_weighted_PUE": 1.14,
+    "arithmetic_mean": 1.3
+  },
+  "assertions": "passed; reference calculations only"
+}
