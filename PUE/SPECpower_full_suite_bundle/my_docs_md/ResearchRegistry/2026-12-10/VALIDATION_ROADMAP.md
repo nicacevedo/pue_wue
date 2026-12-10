@@ -26,3 +26,19 @@ Use config/data/experiment IDs and immutable results directories. Each manifest:
 ## Critical outstanding evidence
 
 Synchronized data-center wall power, IT throughput, cooling states, water makeup; GPU wall power and useful progress; verified raw RP-1043 calibration; wet chiller maps at warm CHWS; complete SOLhycool/Poppe and Modelica executions; site-specific water chemistry and returns; dispatch and groundwater coupling. Neither new slide equations nor cross-model agreement substitutes for empirical tests.
+
+## LB01 update
+
+[Integrated comparison report and priorities](LITERATURE_BENCHMARK_LB01.md) now records initial progress on E03/E05/E07/E08. Native replay coverage remains incomplete. Before expanding scenarios, address WaterSplit input/calibration provenance, C3 native-domain constraints (164/192 flagged hours), SOLhycool hydraulic graph and native execution, Sánchez annual weather, Lei native PUE mismatch, then FlexCoolDC/Karimi/Modelica. Retain comparable information sets and original results. E01 useful work/throughput, E04 independent chiller calibration, E09 network coupling remain open.
+
+## LB02 — decision recoverability (extend E08)
+
+Adopt directed evaluation, original violations, minimum-distance feasible projection, evaluator-cost tie-break, signed repair delta, projected regret and repair frontier. Preserve useful work, design and supported commands; track undefined actions, no source optimum, evaluator infeasibility, timeout, numerical domain and repair restrictions distinctly. Do not conflate unrestricted reoptimization with repair. Full-hindsight pilot only; next causal/limited recourse, implementation cost and uncertainty, equal useful work, and independent equipment domains. See [LB02 report](LB02_recoverability/LB02/REPORT.md). All old runs retain original metrics until rerun.
+
+## LB03 agreed scope
+
+[LB03](LB03_equipment_joint_repair/REPORT.md) adds equipment diagnostics and joint projection. Next priority: equipment-specific warm capacity/flow calibration and low-ambient dry curve; obtain complete WaterSplit artifact/job profiles and MATLAB runtime for SOLhycool. Count interruptions/restarts/staging only; no costs or constraints yet. Keep hindsight; discuss causal remaining-horizon and infrastructure correction separately, not implemented. Uncertain/multiple evaluators explicitly pending. Coarse joint pilot not all historical runs.
+
+### LB03 follow-up
+
+The actual-state catalog audit provides a targeted equipment acquisition specification: warm wet temperature coverage is available but missing capacity/flow and low-PLR support; low-ambient dry coverage missing (167/279 active dry branch-hours outside the new catalog domain). Obtain per-chiller flow and operating maps before replacing C3. Keep count-only events (no costs); extend joint repair after validation. Causal suffix/forecast and structural design correction discussed, not implemented. Multi-evaluator uncertainty deferred. Full original WaterSplit scheduler and SOLhycool thermal solver remain blocked; no invented native reproduction.

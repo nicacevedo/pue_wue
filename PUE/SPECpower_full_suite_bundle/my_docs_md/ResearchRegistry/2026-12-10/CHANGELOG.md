@@ -16,3 +16,24 @@
 | D12 | Keep existing branch, model code, results, figures and data unchanged. Add dated registry and presentation iteration folder rather than restructure destructively. | repository change |
 
 Latest slide index and checksums: presentation registry. No production simulation modifications or numerical reruns in this commit. Prior audit outputs are not included as original files because unavailable in current container. Future changes should link to D/E/F IDs, add evidence/run artifacts and update status, never overwrite historical findings.
+
+## Subsequent update: LB01
+
+- D13: Record executed literature benchmark and source pins; distinguish code/archived-output verification, approximate replay, conditional measurements and controlled simulations. See [LB01](LITERATURE_BENCHMARK_LB01.md).
+- D14: Prioritize native chiller domain/flow calibration, WaterSplit WUE/COP input audit, and series/parallel hydraulic balances before claiming decision validity. 164/192 selected C3 hours flagged outside native domains.
+- D15: Preserve fixed-command hard-cap cross-scoring separately from low price regret; retain source-specific architectures and explicit capacity scenario. No production model or historical result changed.
+- D16: Register checksum-verified local executable package; upload of exact files pending. No new rerun in this documentation commit.
+
+## LB02 / PROJ01 update
+
+- D17: Add lexicographic feasible-plan projection and projected economic regret to evaluation methodology, without replacing original feasibility and regret. Explicit undefined-action/empty-set outcomes and normalized decision-space metric.
+- D18: Register PROJ01 (30 baseline reproductions, 128 solves), LB02 (150 ordered day-pairs, 154 solves) and independent QZ8/9/10 + An85 conditional component checks; preserve raw outputs.
+- D19: Keep mechanical-only common share interface separate from native full architectures; note no certified C3 domains or causal recourse. Register exact code, inputs, outputs, licenses and archive checksums. No production simulator, legacy numerical results or slides altered.
+
+## LB03
+
+D20 equipment conditional validation and actual temperature-domain maps; D21 native WaterSplit cooling/allocator and partial SOLhycool replay; D22 extend projection to workload decisions and count-only transitions; D23 preserve operational vs structural correction and causal recourse as separate proposed experiments; defer uncertain multiple evaluators. No changes to legacy simulator or slides. [Results](LB03_equipment_joint_repair/REPORT.md).
+
+### LB03 follow-up
+
+- Add actual-state domain audit, original-plan constraint decomposition, full joint and count-only event schedules, expanded report and exact core archive. Preserve first LB03 commit, historical model definitions and simulator. No new infrastructure designs or causal recourse executed. The core archive intentionally excludes the large RP1043 individual screened records and full pointwise WaterSplit verification output; reproducible using source inputs. SHA-256 `68f27604002bdb3c70e5cc68986a01fb0bf7329d075d63b167780b0f5d56c030`.

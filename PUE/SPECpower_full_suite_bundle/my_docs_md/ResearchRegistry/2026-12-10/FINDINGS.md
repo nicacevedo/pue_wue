@@ -28,3 +28,21 @@ Status: baseline slides and repository equations inspected; December numerical a
 ## Claims policy
 
 Keep existing simulation findings as historical case results. Reject universal claims that dry cooling always uses more electricity, higher accuracy guarantees feasible decisions, all latent is an upper bound, or binary job state equals GPU utilization. Separate estimation accuracy, out-of-sample generalization, physical/decision sensitivities and actual feasibility. For every future claim record dataset hash, split, model ID, exact inputs, units, code SHA, solver/tolerance, residuals, metric aggregation and evidence class. Include failed/excluded runs.
+
+## New integrated benchmark
+
+See [LB01 findings LB-F01–LB-F10](LITERATURE_BENCHMARK_LB01.md). Unlike earlier transcribed F01–F20 observations, the LB01 registry update checked the saved numerical outputs and SHA-256 manifest. It did not independently rerun the simulations; exact executable package upload pending.
+
+## LB02 findings
+
+[LB-F11–LB-F15 and results](LB02_recoverability/LB02/REPORT.md): 21/21 original violations numerically repaired; 62/120 new directed cross-pairs required repair (60 cap exceedances, two unsupported raw evaluations), all repaired numerically. QZ10→Braun 0/6 repairs, An85→Braun 5/6; conservative WaterSplit m1→Braun 0/6 but max 2.673% cost regret. Similar WAPE can hide opposite signed bias. No physical certification: current C3 curve domains invalid for selected states. No historical results replaced.
+
+## LB03 findings
+
+[LB03 report](LB03_equipment_joint_repair/REPORT.md): F16 RP1043 run-holdout WAPE constant/load-temperature/flow 19.96/2.73/2.34%; healthy-only flexible flow fails transfer; physically constrained effective lift more stable. F17 Zhang warm wet COP and native dry map cover some intended temperatures but not all flow/capacity domains. F18 exact WaterSplit cooling module 8064 states and 480 source policy rows match adapter; full job profiles absent. F19 SOLhycool component replay reproduces stored electrical outputs, native mixer double-counts series flow in archived version; full MATLAB runtime blocked. F20 joint projection 7/8 cooling-only and 8/8 joint repairs; max .415% numerical regret, no training hours changed. All C3 states still domain-flagged. F21 count-only disruption, 1 interrupt/restart, 4 pause hours, 8–18 cooling-change periods per joint plan; starts/stops lower bounds. No physical certification.
+
+### LB03 follow-up: LB-F21–LB-F23
+
+- LB-F21: New catalog audit on 12 selected joint plans, threshold 0.01 kW for non-negligible refrigeration: York temperature domain supports 263/263 active wet branch-hours, temperature+PLR supports 250/263; Carrier supports 112/279 dry branch-hours and none of 95 mild dry states. Same-capacity power model differences on supported subsets 1.76–2.65% WAPE, not measured error; per-unit flow/capacity support still missing.
+- LB-F22: Mild P2 plan predicted 15.3418 m3 and peak 2475.46 kW; C3-W0 evaluates 17.5161 m3 and 2594.85 kW (one power and one plant violation hour). Fixed-workload repair infeasible, joint repair changes two batch periods (0.1 fleet-load-h shifted), not training; final 15.3342 m3, peak 2499.13 kW, regret 0.4148%. All numerical only.
+- LB-F23: All 12 selected joint plans have one training interruption/restart, four paused hours. With load-gated modes and 0.01 kW count threshold, cooling changes 8–16 hourly boundaries; minimum active-unit starts 7–17, stops 5–16. Mild P2 original -> joint: 12->15 cooling changes, 15->17 min starts, 14->16 min stops. No cost or dwell constraint assigned. See [expanded report](LB03_equipment_joint_repair/REPORT_EXPANDED.md).

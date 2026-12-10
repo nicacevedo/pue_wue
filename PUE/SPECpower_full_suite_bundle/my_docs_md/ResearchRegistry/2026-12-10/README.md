@@ -14,3 +14,19 @@ This dated supplement records the December literature, validation and presentati
 Use evidence classes: measured-data fit/test; conditional prediction; numerical verification/reproduction; catalog-curve calculation; assumed sensitivity scenario; proposed model. Do not equate reference-model predictions with measured truth. Results recorded from earlier December review sessions are marked as reported where raw artifacts are not present; re-run and retain executable provenance before citing in a paper.
 
 No raw third-party archives redistributed. No numerical results or existing slides overwritten. The enriched original presentation is the intended master; the standalone framework is an alternate explanatory deck, not a replacement. The binary files are registered but not yet present in this commit; see presentation manifest and upload instructions.
+
+## LB01 — integrated literature comparison (subsequent update)
+
+See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new executed model replays, measured topology checks, common-price and cap tests, explicit domain limitations, missing inputs, and the local artifact checksum. This is a separate evidence record from prior F01–F20; the full local executable bundle still needs upload.
+
+## LB02 — recoverability and literature cross-evaluation
+
+[Report and reproducibility bundle](LB02_recoverability/LB02/REPORT.md) · [Archive layout and SHA-256](LB02_recoverability/ARCHIVE_NOTE.md). Includes PROJ01 and LB02 raw results, exact inputs, scripts, solver logs, independent water closures, and a directed cross-evaluator matrix. Projection is a standard proposed evaluation dimension; older historical runs have not all been retrofitted.
+
+## LB03 — equipment evidence and joint repair
+
+[Report](LB03_equipment_joint_repair/REPORT.md) · [Archive status](LB03_equipment_joint_repair/ARCHIVE_NOTE.md). RP1043 grouped tests, warm-temperature maps, exact WaterSplit native module replay, SOLhycool component replay, three-day workload–power–cooling–water projection and count-only switching. Native full scheduling/plant reproduction and warm-flow/capacity validation remain incomplete.
+
+### LB03 expanded reproducibility record
+
+[Expanded LB03 report](LB03_equipment_joint_repair/REPORT_EXPANDED.md) and [verified core bundle](LB03_equipment_joint_repair/LB03_core_repository.zip) supplement the first LB03 commit. Full hourly joint and equipment event outputs, per-branch temperature/PLR domain audit, source-plan cross-scoring and exact source hashes are now committed. The previous report remains historical, including its original WaterSplit allocation check. No production changes.

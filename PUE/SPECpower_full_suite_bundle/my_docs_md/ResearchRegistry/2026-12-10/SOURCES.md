@@ -49,3 +49,17 @@ The December reviews used two supplied collections (DC Modeling.zip and Archive.
 | DOE tower management | https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management | COC and water balance |
 
 Also retain Braun (1988 thesis/1989 cooling-tower model), Kloppers dissertation, Gordon–Ng 1995, original RP1043 report, original project Prineville meters. Missing priority inputs: real matched facility power/heat/water, GPU wall power and throughput, wet equipment maps at warm CHWS, original supplemental/raw data from An/Karimi, verified raw RP1043 metadata. Original review identified duplicates in both archives; deduplicate by SHA before redistribution.
+
+## LB01 source pins
+
+- Jiang et al., WaterSplit, IPDPS 2026: https://github.com/LukeJYK/IPDPS26_WaterSplit (504dd4b179de5f9f58345486487518ad56bc9480); https://doi.org/10.5281/zenodo.21711036. Original complete artifact not recovered; source equation replay and 48-hour excerpt only.
+- Lei–Masanet code: https://github.com/nuoaleon/Data-Center-Water-footprint (2cc53bee89b0a61bdad10c02b4d170d7f673e2dc).
+- Source archive identities: Archive.zip, 389652356 bytes, SHA-256 47dedc36c5b4546f98d8a2adb3e6e6dee8f93e8ff885812023aaf4b735ef7fe1; DC Modeling.zip, 174770933 bytes, SHA-256 bdc41ae15d9c00c87bdf1eb7a34828d7791745fd7cfc3fb139810aa57aa3b4fc. Local archival package and precise source pins in [LB01](LITERATURE_BENCHMARK_LB01.md).
+
+## LB02
+
+Qureshi–Zubair (2006), https://doi.org/10.1080/01457630600846372 (Eqs.8–10); An et al. (2026), https://doi.org/10.1016/j.energy.2026.143205 (Eqs.6–8, site-specific 0.85); Hu, Lee & Lee (2022), https://arxiv.org/abs/2209.03668; Mandi et al. (2025), https://papers.nips.cc/paper_files/paper/2025/hash/ef158a0d4f5364741a571b8d1d44fb1b-Abstract-Conference.html. Original equations checked from archived copies. SOLhycool and WaterSplit pins/notice and dependency versions in [archive](LB02_recoverability/ARCHIVE_NOTE.md).
+
+## LB03 sources
+
+Zhang, Li and Wang (2024) https://doi.org/10.1007/s12273-024-1167-9 Tables 4–5 (CC BY 4.0); RP1043 workbooks from project DC Modeling.zip; EnergyPlus v25.1.0 native IDFs; WaterSplit pinned 504dd4b179de5f9f58345486487518ad56bc9480, Zenodo 21711036 v2 (artifact unavailable); SOLhycool archived baaff50, native runtime unavailable. Exact hashes and limitations in [LB03](LB03_equipment_joint_repair/REPORT.md).
