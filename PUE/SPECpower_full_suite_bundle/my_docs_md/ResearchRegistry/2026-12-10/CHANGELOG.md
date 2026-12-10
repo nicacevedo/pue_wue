@@ -29,3 +29,7 @@ Latest slide index and checksums: presentation registry. No production simulatio
 - D17: Add lexicographic feasible-plan projection and projected economic regret to evaluation methodology, without replacing original feasibility and regret. Explicit undefined-action/empty-set outcomes and normalized decision-space metric.
 - D18: Register PROJ01 (30 baseline reproductions, 128 solves), LB02 (150 ordered day-pairs, 154 solves) and independent QZ8/9/10 + An85 conditional component checks; preserve raw outputs.
 - D19: Keep mechanical-only common share interface separate from native full architectures; note no certified C3 domains or causal recourse. Register exact code, inputs, outputs, licenses and archive checksums. No production simulator, legacy numerical results or slides altered.
+
+## LB03
+
+D20 equipment conditional validation and actual temperature-domain maps; D21 native WaterSplit cooling/allocator and partial SOLhycool replay; D22 extend projection to workload decisions and count-only transitions; D23 preserve operational vs structural correction and causal recourse as separate proposed experiments; defer uncertain multiple evaluators. No changes to legacy simulator or slides. [Results](LB03_equipment_joint_repair/REPORT.md).

@@ -22,3 +22,7 @@ See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new execute
 ## LB02 — recoverability and literature cross-evaluation
 
 [Report and reproducibility bundle](LB02_recoverability/LB02/REPORT.md) · [Archive layout and SHA-256](LB02_recoverability/ARCHIVE_NOTE.md). Includes PROJ01 and LB02 raw results, exact inputs, scripts, solver logs, independent water closures, and a directed cross-evaluator matrix. Projection is a standard proposed evaluation dimension; older historical runs have not all been retrofitted.
+
+## LB03 — equipment evidence and joint repair
+
+[Report](LB03_equipment_joint_repair/REPORT.md) · [Archive status](LB03_equipment_joint_repair/ARCHIVE_NOTE.md). RP1043 grouped tests, warm-temperature maps, exact WaterSplit native module replay, SOLhycool component replay, three-day workload–power–cooling–water projection and count-only switching. Native full scheduling/plant reproduction and warm-flow/capacity validation remain incomplete.

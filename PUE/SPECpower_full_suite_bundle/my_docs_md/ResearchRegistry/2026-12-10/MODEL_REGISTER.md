@@ -70,3 +70,7 @@ See [LB01](LITERATURE_BENCHMARK_LB01.md). These are independent literature compa
 | W-An85 | An et al. Eqs.6–8 with site-calibrated latent fraction 0.85, temperature-dependent hfg; C3 bridge and conditional test, not native annual reproduction |
 
 See [LB02](LB02_recoverability/LB02/REPORT.md). Preserve W-An and W-QZ names as family aliases. QZ8/9/10 and An85 not universal fitted models. No native full-facility reproduction implied.
+
+## LB03 equipment candidates
+
+Zhang York 2024 warm wet COP/PLR map; native Carrier 30RB90 dry CAPFT/EIRFT; RP1043 conditional load/temperature/flow regressions and reduced effective-lift proxy (not published Gordon model). No replacement of C3; missing same-equipment warm capacity/flow and low-temperature dry coverage. Native WaterSplit cooling source verified; SOLhycool archived component replay only. [Details](LB03_equipment_joint_repair/REPORT.md).

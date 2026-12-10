@@ -36,3 +36,7 @@ See [LB01 findings LB-F01–LB-F10](LITERATURE_BENCHMARK_LB01.md). Unlike earlie
 ## LB02 findings
 
 [LB-F11–LB-F15 and results](LB02_recoverability/LB02/REPORT.md): 21/21 original violations numerically repaired; 62/120 new directed cross-pairs required repair (60 cap exceedances, two unsupported raw evaluations), all repaired numerically. QZ10→Braun 0/6 repairs, An85→Braun 5/6; conservative WaterSplit m1→Braun 0/6 but max 2.673% cost regret. Similar WAPE can hide opposite signed bias. No physical certification: current C3 curve domains invalid for selected states. No historical results replaced.
+
+## LB03 findings
+
+[LB03 report](LB03_equipment_joint_repair/REPORT.md): F16 RP1043 run-holdout WAPE constant/load-temperature/flow 19.96/2.73/2.34%; healthy-only flexible flow fails transfer; physically constrained effective lift more stable. F17 Zhang warm wet COP and native dry map cover some intended temperatures but not all flow/capacity domains. F18 exact WaterSplit cooling module 8064 states and 480 source policy rows match adapter; full job profiles absent. F19 SOLhycool component replay reproduces stored electrical outputs, native mixer double-counts series flow in archived version; full MATLAB runtime blocked. F20 joint projection 7/8 cooling-only and 8/8 joint repairs; max .415% numerical regret, no training hours changed. All C3 states still domain-flagged. F21 count-only disruption, 1 interrupt/restart, 4 pause hours, 8–18 cooling-change periods per joint plan; starts/stops lower bounds. No physical certification.

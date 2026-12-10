@@ -59,3 +59,7 @@ Also retain Braun (1988 thesis/1989 cooling-tower model), Kloppers dissertation,
 ## LB02
 
 Qureshi–Zubair (2006), https://doi.org/10.1080/01457630600846372 (Eqs.8–10); An et al. (2026), https://doi.org/10.1016/j.energy.2026.143205 (Eqs.6–8, site-specific 0.85); Hu, Lee & Lee (2022), https://arxiv.org/abs/2209.03668; Mandi et al. (2025), https://papers.nips.cc/paper_files/paper/2025/hash/ef158a0d4f5364741a571b8d1d44fb1b-Abstract-Conference.html. Original equations checked from archived copies. SOLhycool and WaterSplit pins/notice and dependency versions in [archive](LB02_recoverability/ARCHIVE_NOTE.md).
+
+## LB03 sources
+
+Zhang, Li and Wang (2024) https://doi.org/10.1007/s12273-024-1167-9 Tables 4–5 (CC BY 4.0); RP1043 workbooks from project DC Modeling.zip; EnergyPlus v25.1.0 native IDFs; WaterSplit pinned 504dd4b179de5f9f58345486487518ad56bc9480, Zenodo 21711036 v2 (artifact unavailable); SOLhycool archived baaff50, native runtime unavailable. Exact hashes and limitations in [LB03](LB03_equipment_joint_repair/REPORT.md).

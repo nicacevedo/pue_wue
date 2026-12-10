@@ -34,3 +34,7 @@ Synchronized data-center wall power, IT throughput, cooling states, water makeup
 ## LB02 — decision recoverability (extend E08)
 
 Adopt directed evaluation, original violations, minimum-distance feasible projection, evaluator-cost tie-break, signed repair delta, projected regret and repair frontier. Preserve useful work, design and supported commands; track undefined actions, no source optimum, evaluator infeasibility, timeout, numerical domain and repair restrictions distinctly. Do not conflate unrestricted reoptimization with repair. Full-hindsight pilot only; next causal/limited recourse, implementation cost and uncertainty, equal useful work, and independent equipment domains. See [LB02 report](LB02_recoverability/LB02/REPORT.md). All old runs retain original metrics until rerun.
+
+## LB03 agreed scope
+
+[LB03](LB03_equipment_joint_repair/REPORT.md) adds equipment diagnostics and joint projection. Next priority: equipment-specific warm capacity/flow calibration and low-ambient dry curve; obtain complete WaterSplit artifact/job profiles and MATLAB runtime for SOLhycool. Count interruptions/restarts/staging only; no costs or constraints yet. Keep hindsight; discuss causal remaining-horizon and infrastructure correction separately, not implemented. Uncertain/multiple evaluators explicitly pending. Coarse joint pilot not all historical runs.

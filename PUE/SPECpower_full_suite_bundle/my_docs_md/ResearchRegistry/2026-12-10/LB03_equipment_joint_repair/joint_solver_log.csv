@@ -1,0 +1,53 @@
+case,label,status,gap,seconds
+hot-dry,minimum water,0,0.0,0.20362877000025037
+hot-dry,unconstrained cost,0,0.0,0.14236677400003828
+hot-dry,P1-C1-W1 optimum,2,,0.0845608670006186
+hot-dry,P2-C2-W2 optimum,0,0.0,0.20107462600026338
+hot-dry,P3-C3-W3 optimum,0,0.0,0.21470325099926413
+hot-dry,P3-C3-W4 optimum,0,6.983185464804839e-07,0.22875625100004982
+hot-dry,P3-C3-W0 optimum,0,0.0,0.28219675499985897
+hot-dry,P2-C2-W2 cooling_only distance,0,0.0,0.06494599899997411
+hot-dry,P2-C2-W2 cooling_only cost,0,4.4360803002321266e-07,0.08625007800037565
+hot-dry,P2-C2-W2 joint distance,0,0.0,0.1782854100001714
+hot-dry,P2-C2-W2 joint cost,0,0.0,0.2486428270003671
+hot-dry,P3-C3-W3 cooling_only distance,0,0.0,0.05081538800004637
+hot-dry,P3-C3-W3 cooling_only cost,0,0.0,0.06318747899968002
+hot-dry,P3-C3-W3 joint distance,0,0.0,0.08639043099992705
+hot-dry,P3-C3-W3 joint cost,0,0.0,0.10709455800042633
+hot-dry,P3-C3-W4 cooling_only distance,0,0.0,0.054901798000173585
+hot-dry,P3-C3-W4 cooling_only cost,0,0.0,0.055925304999618675
+hot-dry,P3-C3-W4 joint distance,0,0.0,0.09208536699952674
+hot-dry,P3-C3-W4 joint cost,0,0.0,0.11604674099999102
+hot-humid,minimum water,0,0.0,0.08306751700001769
+hot-humid,unconstrained cost,0,0.0,0.0977446790002432
+hot-humid,P1-C1-W1 optimum,2,,0.08750804699957371
+hot-humid,P2-C2-W2 optimum,0,0.0,0.6586656700001186
+hot-humid,P3-C3-W3 optimum,0,0.0,0.3078390140008196
+hot-humid,P3-C3-W4 optimum,0,0.0,0.4389218570004232
+hot-humid,P3-C3-W0 optimum,0,0.0,0.661082656999497
+hot-humid,P2-C2-W2 cooling_only distance,0,0.0,0.052693755000291276
+hot-humid,P2-C2-W2 cooling_only cost,0,0.0,0.07565706100012903
+hot-humid,P2-C2-W2 joint distance,0,0.0,0.0970806020004602
+hot-humid,P2-C2-W2 joint cost,0,0.0,0.08691060399996786
+hot-humid,P3-C3-W4 cooling_only distance,0,0.0,0.0589218590002929
+hot-humid,P3-C3-W4 cooling_only cost,0,0.0,0.08655199100030586
+hot-humid,P3-C3-W4 joint distance,0,0.0,0.1368521280001005
+hot-humid,P3-C3-W4 joint cost,0,0.0,0.28992952500084357
+mild,minimum water,0,0.0,0.12697332800053118
+mild,unconstrained cost,0,0.0,0.08591200000046229
+mild,P1-C1-W1 optimum,2,,0.06914469499952247
+mild,P2-C2-W2 optimum,0,0.0,0.5171440860003713
+mild,P3-C3-W3 optimum,0,0.0,0.3500276439999652
+mild,P3-C3-W4 optimum,0,0.0,0.3654546269999628
+mild,P3-C3-W0 optimum,0,0.0,0.29617176600004314
+mild,P2-C2-W2 cooling_only distance,2,,0.023052128000017547
+mild,P2-C2-W2 joint distance,0,0.0,0.09438353199948324
+mild,P2-C2-W2 joint cost,0,0.0,0.2942901440001151
+mild,P3-C3-W3 cooling_only distance,0,0.0,0.08170802099994035
+mild,P3-C3-W3 cooling_only cost,0,0.0,0.08432369399997697
+mild,P3-C3-W3 joint distance,0,0.0,0.11033061300076952
+mild,P3-C3-W3 joint cost,0,0.0,0.1145000059996164
+mild,P3-C3-W4 cooling_only distance,0,0.0,0.06597748700005468
+mild,P3-C3-W4 cooling_only cost,0,0.0,0.14341778899961355
+mild,P3-C3-W4 joint distance,0,0.0,0.1452301230001467
+mild,P3-C3-W4 joint cost,0,0.0,1.2705937410000843

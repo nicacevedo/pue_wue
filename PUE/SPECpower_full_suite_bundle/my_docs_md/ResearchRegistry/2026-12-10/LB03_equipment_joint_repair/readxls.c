@@ -1,0 +1,4 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <freexl.h>
+int main(int argc,char**argv){const void *h;unsigned int nr;unsigned short nc;FreeXL_CellValue v;if(freexl_open(argv[1],&h))return 1;int sheet=argc>2?atoi(argv[2]):0;if(freexl_select_active_worksheet(h,sheet))return 2;freexl_worksheet_dimensions(h,&nr,&nc);unsigned int limit=argc>3?atoi(argv[3]):nr;if(limit>nr)limit=nr;for(unsigned int i=0;i<limit;i++){for(unsigned short j=0;j<nc;j++){if(j)putchar('\t');if(freexl_get_cell_value(h,i,j,&v))continue;switch(v.type){case FREEXL_CELL_INT:printf("%d",v.value.int_value);break;case FREEXL_CELL_DOUBLE:printf("%.12g",v.value.double_value);break;case FREEXL_CELL_TEXT:case FREEXL_CELL_SST_TEXT:case FREEXL_CELL_DATE:case FREEXL_CELL_DATETIME:case FREEXL_CELL_TIME:printf("%s",v.value.text_value);break;}}putchar('\n');}freexl_close(h);}
