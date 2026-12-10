@@ -18,3 +18,7 @@ No raw third-party archives redistributed. No numerical results or existing slid
 ## LB01 — integrated literature comparison (subsequent update)
 
 See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new executed model replays, measured topology checks, common-price and cap tests, explicit domain limitations, missing inputs, and the local artifact checksum. This is a separate evidence record from prior F01–F20; the full local executable bundle still needs upload.
+
+## LB02 — recoverability and literature cross-evaluation
+
+[Report and reproducibility bundle](LB02_recoverability/LB02/REPORT.md) · [Archive layout and SHA-256](LB02_recoverability/ARCHIVE_NOTE.md). Includes PROJ01 and LB02 raw results, exact inputs, scripts, solver logs, independent water closures, and a directed cross-evaluator matrix. Projection is a standard proposed evaluation dimension; older historical runs have not all been retrofitted.

@@ -23,3 +23,9 @@ Latest slide index and checksums: presentation registry. No production simulatio
 - D14: Prioritize native chiller domain/flow calibration, WaterSplit WUE/COP input audit, and series/parallel hydraulic balances before claiming decision validity. 164/192 selected C3 hours flagged outside native domains.
 - D15: Preserve fixed-command hard-cap cross-scoring separately from low price regret; retain source-specific architectures and explicit capacity scenario. No production model or historical result changed.
 - D16: Register checksum-verified local executable package; upload of exact files pending. No new rerun in this documentation commit.
+
+## LB02 / PROJ01 update
+
+- D17: Add lexicographic feasible-plan projection and projected economic regret to evaluation methodology, without replacing original feasibility and regret. Explicit undefined-action/empty-set outcomes and normalized decision-space metric.
+- D18: Register PROJ01 (30 baseline reproductions, 128 solves), LB02 (150 ordered day-pairs, 154 solves) and independent QZ8/9/10 + An85 conditional component checks; preserve raw outputs.
+- D19: Keep mechanical-only common share interface separate from native full architectures; note no certified C3 domains or causal recourse. Register exact code, inputs, outputs, licenses and archive checksums. No production simulator, legacy numerical results or slides altered.

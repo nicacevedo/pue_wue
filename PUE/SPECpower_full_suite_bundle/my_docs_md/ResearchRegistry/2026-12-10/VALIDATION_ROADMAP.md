@@ -30,3 +30,7 @@ Synchronized data-center wall power, IT throughput, cooling states, water makeup
 ## LB01 update
 
 [Integrated comparison report and priorities](LITERATURE_BENCHMARK_LB01.md) now records initial progress on E03/E05/E07/E08. Native replay coverage remains incomplete. Before expanding scenarios, address WaterSplit input/calibration provenance, C3 native-domain constraints (164/192 flagged hours), SOLhycool hydraulic graph and native execution, Sánchez annual weather, Lei native PUE mismatch, then FlexCoolDC/Karimi/Modelica. Retain comparable information sets and original results. E01 useful work/throughput, E04 independent chiller calibration, E09 network coupling remain open.
+
+## LB02 — decision recoverability (extend E08)
+
+Adopt directed evaluation, original violations, minimum-distance feasible projection, evaluator-cost tie-break, signed repair delta, projected regret and repair frontier. Preserve useful work, design and supported commands; track undefined actions, no source optimum, evaluator infeasibility, timeout, numerical domain and repair restrictions distinctly. Do not conflate unrestricted reoptimization with repair. Full-hindsight pilot only; next causal/limited recourse, implementation cost and uncertainty, equal useful work, and independent equipment domains. See [LB02 report](LB02_recoverability/LB02/REPORT.md). All old runs retain original metrics until rerun.

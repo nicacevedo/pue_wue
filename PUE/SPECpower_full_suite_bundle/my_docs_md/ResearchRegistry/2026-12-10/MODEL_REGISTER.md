@@ -59,3 +59,14 @@ Notes: W1–W3 intercepts scale with rated capacity; legacy clips nonnegative/ze
 | C-Karimi | airside/waterside cooling modes, humidity and refrigeration | component replay only |
 
 See [LB01](LITERATURE_BENCHMARK_LB01.md). These are independent literature comparators, not replacements for numbered P/C/W models. The benchmark adapter is a distinct implementation configuration; its C3 domain flags remain a critical limitation.
+
+## LB02 independent closures
+
+| ID | Formulation / status |
+|---|---|
+| W-QZ8 | Published Qureshi–Zubair Eq.8 percent loss regression, conditional SOLhycool test |
+| W-QZ9 | Published Eq.9 range-only percentage loss regression, conditional SOLhycool test |
+| W-QZ10 | Published Eq.10 denominator, computed C3 flow and tower temperatures in projection; undefined/negative positive-load states excluded |
+| W-An85 | An et al. Eqs.6–8 with site-calibrated latent fraction 0.85, temperature-dependent hfg; C3 bridge and conditional test, not native annual reproduction |
+
+See [LB02](LB02_recoverability/LB02/REPORT.md). Preserve W-An and W-QZ names as family aliases. QZ8/9/10 and An85 not universal fitted models. No native full-facility reproduction implied.

@@ -32,3 +32,7 @@ Keep existing simulation findings as historical case results. Reject universal c
 ## New integrated benchmark
 
 See [LB01 findings LB-F01–LB-F10](LITERATURE_BENCHMARK_LB01.md). Unlike earlier transcribed F01–F20 observations, the LB01 registry update checked the saved numerical outputs and SHA-256 manifest. It did not independently rerun the simulations; exact executable package upload pending.
+
+## LB02 findings
+
+[LB-F11–LB-F15 and results](LB02_recoverability/LB02/REPORT.md): 21/21 original violations numerically repaired; 62/120 new directed cross-pairs required repair (60 cap exceedances, two unsupported raw evaluations), all repaired numerically. QZ10→Braun 0/6 repairs, An85→Braun 5/6; conservative WaterSplit m1→Braun 0/6 but max 2.673% cost regret. Similar WAPE can hide opposite signed bias. No physical certification: current C3 curve domains invalid for selected states. No historical results replaced.
