@@ -1,0 +1,45 @@
+{
+  "baseline": "e94f185cdafe574c561882b83073db3e9a679718",
+  "inputs": {
+    "weather": {
+      "path": "PUE/SPECpower_full_suite_bundle/Real Traces for Simulation/historical_inputs_2024.csv",
+      "blob": "a67cce7e037c10de14f7a1d84186939983ce2e63"
+    },
+    "mix": {
+      "path": "PUE/SPECpower_full_suite_bundle/Real Traces for Simulation/nyiso_fuel_mix_2024-05-13_17.csv",
+      "blob": "71551d6fad79d3ee3b2482966451d8b6220d46bf"
+    },
+    "cpu": {
+      "path": "PUE/SPECpower_full_suite_bundle/SPECpower_cohort.csv",
+      "blob": "0b476f1465d2946eb2e145206d2fd160443f1cd3"
+    },
+    "gpu": {
+      "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_A100.csv",
+      "blob": "f3233f70580056363e4cb9cba89115614d6345f9"
+    },
+    "cool": {
+      "path": "PUE/SPECpower_full_suite_bundle/ZenodoData/cc_out_measurements.csv",
+      "blob": "b8d9bef9d8348bd5fd5a0c75296cceee49ebc10f"
+    },
+    "catalog": {
+      "path": "PUE/SPECpower_full_suite_bundle/equipment_curves/chillers_idf_summary.csv",
+      "blob": "0d51a2a52ce9e97331857359cc60c0b17f2a94d7"
+    },
+    "domain": {
+      "path": "PUE/SPECpower_full_suite_bundle/my_docs_md/ResearchRegistry/2026-12-10/LB03_equipment_joint_repair/domain_demand.csv",
+      "blob": "2fc65b7f043fd825d6db2947dccc185675cab224"
+    },
+    "offsite": {
+      "path": "PUE/SPECpower_full_suite_bundle/Offsite_figs/datacenter_days.csv",
+      "blob": "54916c64fb291ef29b7ba087d1836e2467a43c98"
+    },
+    "balance": {
+      "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/test/cooling_sim_balance_checks.csv",
+      "blob": "81c25dbc76ee7fe74e43d73a9fa23a9f7ec35f61"
+    },
+    "abl": {
+      "path": "PUE/SPECpower_full_suite_bundle/Tradeoff_figs/ablation_summary.csv",
+      "blob": "4abc70dbcef872dcb54b146fc3771a1ea9ccef97"
+    }
+  }
+}

@@ -30,3 +30,7 @@ These scripts write results next to themselves. Numerical reproducibility may va
 5. Preserve water consumption/withdrawal distinctions, upstream heat and electrical boundaries, feasible mixed cooling modes, and attributional versus marginal water accounting.
 
 Future updates should record baseline commit, source provenance and review depth, explicit assumptions, code, exact results, validation status and limitations. Do not overwrite the project's canonical models or experiments based only on synthetic sensitivity checks.
+
+## Phase IV — repository-specific tests
+
+[Report](phase4/README.md) · [Experiment status A15–A28](phase4/experiment_status.tsv) · [Source review](phase4/source_review.tsv) · [Results](phase4/results.json) · [Balance recheck](phase4/balance_results.json) · [DP oracle](phase4/dp_results.json). The audit now uses actual repository inputs and stored results; canonical simulation execution and complete empirical validation remain open. The 109 prior source entries are retained, and this phase tracks reviewed sources separately rather than counting duplicates as new papers.

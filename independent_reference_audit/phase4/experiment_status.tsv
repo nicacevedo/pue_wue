@@ -1,0 +1,15 @@
+ID	Status	Evidence	Remaining gate
+A15	Partial executed	160 water catalog domain screen + 576 existing branch states	Native same-equipment air/wet full map and flow; replay canonical solver
+A16	Partial executed	18 measured conditional dry points; date holdout	Resolve out-of-physics record; independent forward validation
+A17	Partial executed	24 measured differential pump power; theoretical system-curve sensitivity	Manufacturer head-speed-efficiency curve and matched operating conditions
+A18	Partial executed	9 manufacturer ratings with visual source verification	Part-load/warm CHWS/pressure-dependent measured fit
+A19	Partial executed	330 SPEC and 505 A100 measured aggregate points	More hardware, disjoint sessions, whole-node power, forecast features, useful work
+A20	Proxy executed	20-of-24 preemptible historical signal enumeration	Actual production job trace and fixed-capacity scheduling feasibility
+A21	Partial executed	120 joined weather hours, necessary temperature screen	Annual multi-climate feasible equipment replay
+A22	Partial executed	NYISO price and scenario tariff; exact historical proxy	Actual retail tariff, demand charges, causal price availability
+A23	Partial executed	Historical NYISO generation proxy and hydro/dual fuel sensitivity	UTC import-adjusted plant water data and actual marginal dispatch
+A24	Stored output rechecked	240 real repository simulation rows; 10 identities	Native end-to-end rerun and facility measured validation
+A25	Partial executed	160 recurrence oracle cases; existing 12 ablations inspected	Execute canonical Python solver and model ablation under same boundaries
+A26	Proxy executed	4 previous-day forecast decisions evaluated on actual signal	Rolling causal forecast/repair full model, multiple years
+A27	Proxy executed	53130 feasible schedules; exact per-day Pareto	Full coupled hard caps, useful work, repair, dual bounds
+A28	Open	Different component and historical sources identified	Matched independent measured cross-facility validation

@@ -1,0 +1,171 @@
+{
+  "baseline": "e94f185cdafe574c561882b83073db3e9a679718",
+  "inputs": {
+    "test": {
+      "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/test/cooling_sim_hourly.csv",
+      "blob": "9cd068615d230b4c2ebac83ecea3c872b4b8d13d",
+      "ranges": [
+        [
+          626,
+          649
+        ],
+        [
+          1562,
+          1585
+        ],
+        [
+          2498,
+          2521
+        ],
+        [
+          3434,
+          3457
+        ],
+        [
+          4370,
+          4393
+        ]
+      ],
+      "totals_blob": "417ce2fcea336c3d0a2ddad6cfa2b889cd91b1b0"
+    },
+    "test/tower_only": {
+      "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/test/tower_only/cooling_sim_hourly.csv",
+      "blob": "5d88961a5c7ccf345ca8fe5fc61a45aad12ceaab",
+      "ranges": [
+        [
+          626,
+          649
+        ],
+        [
+          1562,
+          1585
+        ],
+        [
+          2498,
+          2521
+        ],
+        [
+          3434,
+          3457
+        ],
+        [
+          4370,
+          4393
+        ]
+      ],
+      "totals_blob": "f55a481f0ffd636d7ea2b81ba41102aa1c1cd9c9"
+    }
+  },
+  "results": {
+    "test": {
+      "n": 120,
+      "max_absolute_residual": {
+        "electrical": 4.547473508864641e-13,
+        "IT": 2.2737367544323206e-13,
+        "plant": 0,
+        "wet_rejection": 5.684341886080802e-14,
+        "wet_dry": 2.2737367544323206e-13,
+        "cooling_power": 2.842170943040401e-14,
+        "CHW_flow": 4.547473508864641e-13,
+        "CW_flow": 2.2737367544323206e-13,
+        "water": 0,
+        "water_cycles": 2.220446049250313e-16
+      },
+      "max_convergence_T_K": 3.830041617192137e-9,
+      "over_power": 0,
+      "reported_infeasible": 0,
+      "daily": [
+        {
+          "day": "2024-05-13",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.2819310163866657,
+          "WUE_L_per_IT_kWh": 0.3048637490296216
+        },
+        {
+          "day": "2024-05-14",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.3239919277796746,
+          "WUE_L_per_IT_kWh": 0.34317012933808316
+        },
+        {
+          "day": "2024-05-15",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.3394658058638935,
+          "WUE_L_per_IT_kWh": 0.32080898929461926
+        },
+        {
+          "day": "2024-05-16",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.3399741240960226,
+          "WUE_L_per_IT_kWh": 0.3398922976815352
+        },
+        {
+          "day": "2024-05-17",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.3433302319325897,
+          "WUE_L_per_IT_kWh": 0.32635740729513607
+        }
+      ]
+    },
+    "test/tower_only": {
+      "n": 120,
+      "max_absolute_residual": {
+        "electrical": 0,
+        "IT": 2.2737367544323206e-13,
+        "plant": 0,
+        "wet_rejection": 1.4921397450962104e-13,
+        "wet_dry": 0,
+        "cooling_power": 0,
+        "CHW_flow": 4.547473508864641e-13,
+        "CW_flow": 4.547473508864641e-13,
+        "water": 0,
+        "water_cycles": 4.440892098500626e-16
+      },
+      "max_convergence_T_K": 0.000053355919538700114,
+      "over_power": 0,
+      "reported_infeasible": 0,
+      "daily": [
+        {
+          "day": "2024-05-13",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.0907395305076883,
+          "WUE_L_per_IT_kWh": 1.1203610725422801
+        },
+        {
+          "day": "2024-05-14",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.111414182482754,
+          "WUE_L_per_IT_kWh": 1.1992166285499872
+        },
+        {
+          "day": "2024-05-15",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.1165699647000744,
+          "WUE_L_per_IT_kWh": 1.1469702577266971
+        },
+        {
+          "day": "2024-05-16",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.1188849755322408,
+          "WUE_L_per_IT_kWh": 1.1748754486796695
+        },
+        {
+          "day": "2024-05-17",
+          "hours": 24,
+          "training_hours": 20,
+          "PUE": 1.1149494247196228,
+          "WUE_L_per_IT_kWh": 1.2590125744848946
+        }
+      ]
+    }
+  }
+}

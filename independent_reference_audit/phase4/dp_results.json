@@ -1,0 +1,14 @@
+{
+  "canonical_source_blob": "c2dfb04b5bc52be1da418ed8eb09b2fea862093d",
+  "source_lines": "421-444",
+  "results": {
+    "runs": 160,
+    "feasible": 95,
+    "infeasible": 65,
+    "disagree": 0,
+    "maxGap": 0,
+    "planViolation": 0,
+    "seed": 20261210,
+    "qualification": "JS port of the recurrence, independent exhaustive oracle; NOT execution of Python solver or cooling action-grid generation."
+  }
+}
