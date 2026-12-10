@@ -33,3 +33,7 @@ Latest slide index and checksums: presentation registry. No production simulatio
 ## LB03
 
 D20 equipment conditional validation and actual temperature-domain maps; D21 native WaterSplit cooling/allocator and partial SOLhycool replay; D22 extend projection to workload decisions and count-only transitions; D23 preserve operational vs structural correction and causal recourse as separate proposed experiments; defer uncertain multiple evaluators. No changes to legacy simulator or slides. [Results](LB03_equipment_joint_repair/REPORT.md).
+
+### LB03 follow-up
+
+- Add actual-state domain audit, original-plan constraint decomposition, full joint and count-only event schedules, expanded report and exact core archive. Preserve first LB03 commit, historical model definitions and simulator. No new infrastructure designs or causal recourse executed. The core archive intentionally excludes the large RP1043 individual screened records and full pointwise WaterSplit verification output; reproducible using source inputs. SHA-256 `68f27604002bdb3c70e5cc68986a01fb0bf7329d075d63b167780b0f5d56c030`.

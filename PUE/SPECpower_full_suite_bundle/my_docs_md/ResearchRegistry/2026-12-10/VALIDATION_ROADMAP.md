@@ -38,3 +38,7 @@ Adopt directed evaluation, original violations, minimum-distance feasible projec
 ## LB03 agreed scope
 
 [LB03](LB03_equipment_joint_repair/REPORT.md) adds equipment diagnostics and joint projection. Next priority: equipment-specific warm capacity/flow calibration and low-ambient dry curve; obtain complete WaterSplit artifact/job profiles and MATLAB runtime for SOLhycool. Count interruptions/restarts/staging only; no costs or constraints yet. Keep hindsight; discuss causal remaining-horizon and infrastructure correction separately, not implemented. Uncertain/multiple evaluators explicitly pending. Coarse joint pilot not all historical runs.
+
+### LB03 follow-up
+
+The actual-state catalog audit provides a targeted equipment acquisition specification: warm wet temperature coverage is available but missing capacity/flow and low-PLR support; low-ambient dry coverage missing (167/279 active dry branch-hours outside the new catalog domain). Obtain per-chiller flow and operating maps before replacing C3. Keep count-only events (no costs); extend joint repair after validation. Causal suffix/forecast and structural design correction discussed, not implemented. Multi-evaluator uncertainty deferred. Full original WaterSplit scheduler and SOLhycool thermal solver remain blocked; no invented native reproduction.

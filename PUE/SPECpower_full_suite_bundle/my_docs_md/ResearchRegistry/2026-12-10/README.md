@@ -26,3 +26,7 @@ See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new execute
 ## LB03 — equipment evidence and joint repair
 
 [Report](LB03_equipment_joint_repair/REPORT.md) · [Archive status](LB03_equipment_joint_repair/ARCHIVE_NOTE.md). RP1043 grouped tests, warm-temperature maps, exact WaterSplit native module replay, SOLhycool component replay, three-day workload–power–cooling–water projection and count-only switching. Native full scheduling/plant reproduction and warm-flow/capacity validation remain incomplete.
+
+### LB03 expanded reproducibility record
+
+[Expanded LB03 report](LB03_equipment_joint_repair/REPORT_EXPANDED.md) and [verified core bundle](LB03_equipment_joint_repair/LB03_core_repository.zip) supplement the first LB03 commit. Full hourly joint and equipment event outputs, per-branch temperature/PLR domain audit, source-plan cross-scoring and exact source hashes are now committed. The previous report remains historical, including its original WaterSplit allocation check. No production changes.
