@@ -1,0 +1,8 @@
+{
+  "cases": 1000,
+  "feasible": 548,
+  "infeasible": 452,
+  "mismatches": 0,
+  "maxgap": 0,
+  "numpy": "2.3.5"
+}

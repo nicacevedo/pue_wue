@@ -1,0 +1,11 @@
+source	status	url
+NREL ESIF monthly air/liquid heat measurements	New executed 12 monthly pairs; raw minute series not fetched; exact hashes in manifest	https://github.com/M-D-Murphy/Data-Centre-Waste-Heat
+LBNL 6007E 2012 CRAH control	New field report; pp16/23 screenshot verified; fan measures and calculated cooling effect	https://datacenters.lbl.gov/sites/default/files/Final-Report-lbnl-6007e.pdf
+Alibaba 2026 spot job trace	New 1000-row contiguous sample, 12 homogeneous jobs replayed; deadline and pricing scenario assumptions	https://github.com/alibaba/clusterdata/tree/master/cluster-trace-v2026-spot-gpu
+Almeria pilot WCT data	Existing source; exact campaign overlap audited, grouped holdouts executed	https://zenodo.org/records/10806201
+H100 node empirical calibration	New source abstract excerpt; no raw reproduction	https://doi.org/10.1088/2753-3751/ae2486
+H100 B200 high resolution data	Existing source; abstract rechecked, 32 node sessions and 40 consumer sessions described; raw not acquired	https://doi.org/10.1038/s41597-026-07496-6
+Frontier waste heat recovery	Existing source; abstract and data descriptions rechecked; raw figshare files not acquired	https://doi.org/10.1038/s41597-024-03913-w
+LLM PowerTrace	Existing source; preprint abstract rechecked; raw not acquired	https://arxiv.org/abs/2610.38315
+Holistic thermal architectures	Existing candidate; equipment-specific data identified, not retrieved	https://www.sciencedirect.com/science/article/pii/S0017931026006472
+Google facility data secondary analysis	New repository discovery; not independently validated or replayed; primary reports required	https://github.com/DumitruAndriuta/data-centre-water-energy

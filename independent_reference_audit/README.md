@@ -34,3 +34,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Phase IV — repository-specific tests
 
 [Report](phase4/README.md) · [Experiment status A15–A28](phase4/experiment_status.tsv) · [Source review](phase4/source_review.tsv) · [Results](phase4/results.json) · [Balance recheck](phase4/balance_results.json) · [DP oracle](phase4/dp_results.json). The audit now uses actual repository inputs and stored results; canonical simulation execution and complete empirical validation remain open. The 109 prior source entries are retained, and this phase tracks reviewed sources separately rather than counting duplicates as new papers.
+
+## Phase V — empirical gap closure
+
+[Report](phase5/README.md) · [Empirical results](phase5/empirical_results.json) · [GPU meter results](phase5/wall_and_config_results.json) · [Canonical DP test](phase5/dp_results.json) · [Production trace pilot](phase5/trace_results.json) · [Source review](phase5/source_review.tsv). Direct canonical DP tested; GPU/tower/cooling measurement boundaries and remaining evidence gaps explicitly recorded. No canonical changes.

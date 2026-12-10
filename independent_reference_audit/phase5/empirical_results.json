@@ -1,0 +1,854 @@
+{
+  "counts": {
+    "gpu_4070": 505,
+    "gpu_A100": 505,
+    "gpu_GPU06": 337,
+    "gpu_L4": 393,
+    "gpu_L40": 505,
+    "gpu_MI210": 505,
+    "tower_Exp1": 33,
+    "tower_Exp2": 115,
+    "tower_Exp3": 17,
+    "tower_Complete": 165,
+    "nrel_Air": 12,
+    "nrel_Liquid": 12,
+    "sol": 24
+  },
+  "tower": {
+    "raw": 165,
+    "within_campaign_unique": 165,
+    "cross_campaign_duplicate_keys": 17,
+    "complete_unique": 147,
+    "folds": [
+      {
+        "campaign": "tower_Exp1",
+        "train": 114,
+        "test": 33,
+        "results": {
+          "W1": {
+            "n": 33,
+            "MAE": 27.39010093487182,
+            "WAPE": 12.26684567584881,
+            "bias": -19.181404743512406,
+            "negative": 0,
+            "coefs": [
+              -2.072634108208433,
+              1.3989290265430827
+            ]
+          },
+          "W2": {
+            "n": 33,
+            "MAE": 16.91664506539833,
+            "WAPE": 7.576236205327505,
+            "bias": -12.970188820668861,
+            "negative": 0,
+            "coefs": [
+              0.37161474551381346,
+              1.370609738651298,
+              -0.7648192215774339,
+              2.3880730724113097
+            ]
+          },
+          "W3": {
+            "n": 33,
+            "MAE": 14.439256416191029,
+            "WAPE": 6.466720606564789,
+            "bias": -10.39811185785598,
+            "negative": 0,
+            "coefs": [
+              1.699408530678119,
+              1.3571149112400416,
+              -0.16414675828694847,
+              0.6729616721386373,
+              -0.0034009004143717887,
+              0.01493374317136602
+            ]
+          },
+          "origin_weather": {
+            "n": 33,
+            "MAE": 13.99558049609917,
+            "WAPE": 6.268017284704156,
+            "bias": -8.89412868208918,
+            "negative": 0,
+            "coefs": [
+              1.3713173052361447,
+              -0.003988970598994716,
+              0.020382311329683774
+            ]
+          },
+          "origin_fan_flow": {
+            "n": 33,
+            "MAE": 21.51019061211268,
+            "WAPE": 9.633487270612457,
+            "bias": 17.552484437207163,
+            "negative": 0,
+            "coefs": [
+              1.5706183350166263,
+              -0.013477746532971636,
+              0.020280585610316655,
+              0.47314873317117356,
+              -0.17355245635406286
+            ]
+          },
+          "origin_fan_flow_Tin": {
+            "n": 33,
+            "MAE": 24.00543646774731,
+            "WAPE": 10.751000342475644,
+            "bias": 16.218302436610763,
+            "negative": 0,
+            "coefs": [
+              1.6043004637989917,
+              -0.014561617865961787,
+              0.02008330306296615,
+              0.5008395292352796,
+              -0.1823317810639025,
+              -0.01731225513011055
+            ]
+          },
+          "latent": {
+            "n": 33,
+            "MAE": 26.44411236988517,
+            "WAPE": 11.843178170372957,
+            "bias": -3.9691984138277765
+          }
+        }
+      },
+      {
+        "campaign": "tower_Exp2",
+        "train": 48,
+        "test": 115,
+        "results": {
+          "W1": {
+            "n": 115,
+            "MAE": 15.920875807603254,
+            "WAPE": 11.031209799795754,
+            "bias": -0.3773153345609434,
+            "negative": 0,
+            "coefs": [
+              -36.14514515602144,
+              1.7209241850135641
+            ]
+          },
+          "W2": {
+            "n": 115,
+            "MAE": 14.372437585852454,
+            "WAPE": 9.958332459844494,
+            "bias": 4.055684099854475,
+            "negative": 0,
+            "coefs": [
+              -2.670671011684931,
+              1.4303294371804078,
+              -2.2050205373528042,
+              4.696447887550145
+            ]
+          },
+          "W3": {
+            "n": 115,
+            "MAE": 11.546587382869468,
+            "WAPE": 8.000365647678683,
+            "bias": -2.32665729010493,
+            "negative": 0,
+            "coefs": [
+              -15.60710040239674,
+              1.491669778735398,
+              1.998708572477014,
+              -6.7940612742567685,
+              -0.02609990086577299,
+              0.0762768499459074
+            ]
+          },
+          "origin_weather": {
+            "n": 115,
+            "MAE": 9.731021625711426,
+            "WAPE": 6.742401763369582,
+            "bias": 3.439701944830452,
+            "negative": 0,
+            "coefs": [
+              1.3988404441836169,
+              -0.014399130664874481,
+              0.03274887983943274
+            ]
+          },
+          "origin_fan_flow": {
+            "n": 115,
+            "MAE": 6.048496782244353,
+            "WAPE": 4.190864735372333,
+            "bias": -4.133866424591974,
+            "negative": 0,
+            "coefs": [
+              1.4492356532508643,
+              -0.012841823532648946,
+              0.019810265126400696,
+              0.27254050586990564,
+              -0.07116669636596125
+            ]
+          },
+          "origin_fan_flow_Tin": {
+            "n": 115,
+            "MAE": 5.803356665352485,
+            "WAPE": 4.021012769157684,
+            "bias": -3.862195485890421,
+            "negative": 0,
+            "coefs": [
+              1.4511942395392443,
+              -0.012119915000329504,
+              0.019648262451284176,
+              0.2658462045387867,
+              -0.07690847222621823,
+              -0.0013895807641562065
+            ]
+          },
+          "latent": {
+            "n": 115,
+            "MAE": 16.97995039470588,
+            "WAPE": 11.765018297842186,
+            "bias": 11.445562985679665
+          }
+        }
+      },
+      {
+        "campaign": "tower_Exp3",
+        "train": 130,
+        "test": 17,
+        "results": {
+          "W1": {
+            "n": 17,
+            "MAE": 18.80245962046263,
+            "WAPE": 10.258147149463886,
+            "bias": 16.622610870177784,
+            "negative": 0,
+            "coefs": [
+              -21.400065643149162,
+              1.624004901064618
+            ]
+          },
+          "W2": {
+            "n": 17,
+            "MAE": 7.605482514909875,
+            "WAPE": 4.149359198501528,
+            "bias": 4.94952688340787,
+            "negative": 0,
+            "coefs": [
+              -10.13913281120462,
+              1.4912481004880636,
+              -0.6676305291578517,
+              2.717761997502261
+            ]
+          },
+          "W3": {
+            "n": 17,
+            "MAE": 6.126525955157809,
+            "WAPE": 3.3424778476653496,
+            "bias": -0.40729375003449275,
+            "negative": 0,
+            "coefs": [
+              -1.939021125789921,
+              1.397434973696371,
+              -0.7132550724247348,
+              -0.9260214528365345,
+              0.004142074868471672,
+              0.030207670538301444
+            ]
+          },
+          "origin_weather": {
+            "n": 17,
+            "MAE": 5.36834014006811,
+            "WAPE": 2.9288308134570142,
+            "bias": 0.18903529729028137,
+            "negative": 0,
+            "coefs": [
+              1.3886888776495288,
+              -0.002430486721669338,
+              0.0232767382582579
+            ]
+          },
+          "origin_fan_flow": {
+            "n": 17,
+            "MAE": 5.336553518956769,
+            "WAPE": 2.9114888356878117,
+            "bias": 3.208012131644191,
+            "negative": 0,
+            "coefs": [
+              1.481668967616277,
+              -0.012781611910377539,
+              0.019993316076032323,
+              0.28550521824601344,
+              -0.12065705730486004
+            ]
+          },
+          "origin_fan_flow_Tin": {
+            "n": 17,
+            "MAE": 5.3959343214126605,
+            "WAPE": 2.9438855019613492,
+            "bias": 2.878606846517072,
+            "negative": 0,
+            "coefs": [
+              1.489178103752299,
+              -0.009666712316866364,
+              0.019460530901728938,
+              0.26047896866488196,
+              -0.14560090139168358,
+              -0.008263743857364633
+            ]
+          },
+          "latent": {
+            "n": 17,
+            "MAE": 20.242351157491527,
+            "WAPE": 11.043715610413287,
+            "bias": 19.47940410066737
+          }
+        }
+      }
+    ],
+    "loss_boundary": "measured water lost L/h, not independently separated evaporation/drift/blowdown; Q conditional from water flow and temperatures; no same-site forward or cross-site claim"
+  },
+  "gpu": [
+    {
+      "hardware": "4070",
+      "active": 504,
+      "excluded": 1,
+      "groups": [
+        "Qwen/Qwen2.5-0.5B",
+        "gpt2",
+        "microsoft/DialoGPT-medium"
+      ],
+      "results": {
+        "mean": {
+          "n": 504,
+          "MAE": 30.28141920573451,
+          "WAPE": 24.19679785700102,
+          "bias": 5.221925185030577e-14,
+          "worst_group_WAPE": 26.49389781908535,
+          "failed": []
+        },
+        "config": {
+          "n": 0,
+          "MAE": null,
+          "WAPE": null,
+          "bias": null,
+          "worst_group_WAPE": null,
+          "failed": [
+            "Qwen/Qwen2.5-0.5B",
+            "gpt2",
+            "microsoft/DialoGPT-medium"
+          ]
+        },
+        "MFU": {
+          "n": 504,
+          "MAE": 17.720196323335657,
+          "WAPE": 14.159574407956656,
+          "bias": 1.0848765210672402,
+          "worst_group_WAPE": 14.584721889747016,
+          "failed": []
+        },
+        "util": {
+          "n": 504,
+          "MAE": 13.81818638127801,
+          "WAPE": 11.04161797525098,
+          "bias": -0.20385256252401376,
+          "worst_group_WAPE": 12.260392180180547,
+          "failed": []
+        },
+        "activity": {
+          "n": 504,
+          "MAE": 10.430821110520789,
+          "WAPE": 8.33489567245956,
+          "bias": 0.12370793585545095,
+          "worst_group_WAPE": 10.824901993934317,
+          "failed": []
+        }
+      },
+      "wall_meter_pairs": 0,
+      "wall_board_ratio": null
+    },
+    {
+      "hardware": "A100",
+      "active": 504,
+      "excluded": 1,
+      "groups": [
+        "Qwen/Qwen2.5-3B",
+        "gpt2-xl",
+        "microsoft/DialoGPT-large"
+      ],
+      "results": {
+        "mean": {
+          "n": 504,
+          "MAE": 52.73901918177514,
+          "WAPE": 22.674698542187063,
+          "bias": 1.1752151280349595e-13,
+          "worst_group_WAPE": 28.60064906155277,
+          "failed": []
+        },
+        "config": {
+          "n": 0,
+          "MAE": null,
+          "WAPE": null,
+          "bias": null,
+          "worst_group_WAPE": null,
+          "failed": [
+            "Qwen/Qwen2.5-3B",
+            "gpt2-xl",
+            "microsoft/DialoGPT-large"
+          ]
+        },
+        "MFU": {
+          "n": 504,
+          "MAE": 28.58726095320138,
+          "WAPE": 12.290852850837158,
+          "bias": 0.5956759111879041,
+          "worst_group_WAPE": 14.28864455363607,
+          "failed": []
+        },
+        "util": {
+          "n": 504,
+          "MAE": 15.127205053383987,
+          "WAPE": 6.503814816674895,
+          "bias": 0.14524834879933163,
+          "worst_group_WAPE": 7.618131514998239,
+          "failed": []
+        },
+        "activity": {
+          "n": 504,
+          "MAE": 18.563708608430705,
+          "WAPE": 7.981310670006306,
+          "bias": 6.230212456716328,
+          "worst_group_WAPE": 9.373195576107477,
+          "failed": []
+        }
+      },
+      "wall_meter_pairs": 0,
+      "wall_board_ratio": null
+    },
+    {
+      "hardware": "GPU06",
+      "active": 336,
+      "excluded": 1,
+      "groups": [
+        "Qwen/Qwen2.5-0.5B",
+        "gpt2",
+        "microsoft/DialoGPT-medium"
+      ],
+      "results": {
+        "mean": {
+          "n": 336,
+          "MAE": 43.12381526813722,
+          "WAPE": 28.436400049542367,
+          "bias": 5.692800728173184e-14,
+          "worst_group_WAPE": 41.66462542414363,
+          "failed": []
+        },
+        "config": {
+          "n": 0,
+          "MAE": null,
+          "WAPE": null,
+          "bias": null,
+          "worst_group_WAPE": null,
+          "failed": [
+            "Qwen/Qwen2.5-0.5B",
+            "gpt2",
+            "microsoft/DialoGPT-medium"
+          ]
+        },
+        "MFU": {
+          "n": 336,
+          "MAE": 25.20097677987177,
+          "WAPE": 16.617849160511373,
+          "bias": 2.3493166844805566,
+          "worst_group_WAPE": 20.399243176585742,
+          "failed": []
+        },
+        "util": {
+          "n": 336,
+          "MAE": 14.969021553813112,
+          "WAPE": 9.870765900645205,
+          "bias": 0.557810015667914,
+          "worst_group_WAPE": 14.73047698625891,
+          "failed": []
+        },
+        "activity": {
+          "n": 336,
+          "MAE": 16.287410704614867,
+          "WAPE": 10.740128712819097,
+          "bias": -3.0514248211148236,
+          "worst_group_WAPE": 16.384694688969443,
+          "failed": []
+        }
+      },
+      "wall_meter_pairs": 337,
+      "wall_board_ratio": [
+        1.9233226295743413,
+        12.186880114831393
+      ]
+    },
+    {
+      "hardware": "L4",
+      "active": 392,
+      "excluded": 1,
+      "groups": [
+        "Qwen/Qwen2.5-1.5B",
+        "gpt2-xl",
+        "microsoft/DialoGPT-large"
+      ],
+      "results": {
+        "mean": {
+          "n": 392,
+          "MAE": 2.857196585490095,
+          "WAPE": 4.282453806244744,
+          "bias": 0.2152785195028762,
+          "worst_group_WAPE": 5.990463495925002,
+          "failed": []
+        },
+        "config": {
+          "n": 0,
+          "MAE": null,
+          "WAPE": null,
+          "bias": null,
+          "worst_group_WAPE": null,
+          "failed": [
+            "Qwen/Qwen2.5-1.5B",
+            "gpt2-xl",
+            "microsoft/DialoGPT-large"
+          ]
+        },
+        "MFU": {
+          "n": 392,
+          "MAE": 2.969780838732756,
+          "WAPE": 4.451198535351143,
+          "bias": 0.27897880659599317,
+          "worst_group_WAPE": 5.937177783664203,
+          "failed": []
+        },
+        "util": {
+          "n": 392,
+          "MAE": 1.7155401451482961,
+          "WAPE": 2.5713041453519017,
+          "bias": 0.40366927870933217,
+          "worst_group_WAPE": 3.5156487769011484,
+          "failed": []
+        },
+        "activity": {
+          "n": 392,
+          "MAE": 1.2512328550243759,
+          "WAPE": 1.8753861493847819,
+          "bias": 0.41538983082070496,
+          "worst_group_WAPE": 2.8150312360750713,
+          "failed": []
+        }
+      },
+      "wall_meter_pairs": 393,
+      "wall_board_ratio": [
+        3.9285415212840196,
+        16.964285714285715
+      ]
+    },
+    {
+      "hardware": "L40",
+      "active": 504,
+      "excluded": 1,
+      "groups": [
+        "Qwen/Qwen2.5-1.5B",
+        "gpt2-xl",
+        "microsoft/DialoGPT-large"
+      ],
+      "results": {
+        "mean": {
+          "n": 504,
+          "MAE": 44.05112871720008,
+          "WAPE": 17.924864752532653,
+          "bias": 7.308439567818174e-14,
+          "worst_group_WAPE": 21.96720192897122,
+          "failed": []
+        },
+        "config": {
+          "n": 0,
+          "MAE": null,
+          "WAPE": null,
+          "bias": null,
+          "worst_group_WAPE": null,
+          "failed": [
+            "Qwen/Qwen2.5-1.5B",
+            "gpt2-xl",
+            "microsoft/DialoGPT-large"
+          ]
+        },
+        "MFU": {
+          "n": 504,
+          "MAE": 23.646855455918093,
+          "WAPE": 9.622152671527777,
+          "bias": 0.3421832280619831,
+          "worst_group_WAPE": 11.005849265743509,
+          "failed": []
+        },
+        "util": {
+          "n": 504,
+          "MAE": 14.450910546818609,
+          "WAPE": 5.880226560495166,
+          "bias": -0.37734456343912876,
+          "worst_group_WAPE": 7.544117551087745,
+          "failed": []
+        },
+        "activity": {
+          "n": 504,
+          "MAE": 11.524169415394743,
+          "WAPE": 4.689305000159227,
+          "bias": -1.9278576708455415,
+          "worst_group_WAPE": 5.1959030962290464,
+          "failed": []
+        }
+      },
+      "wall_meter_pairs": 505,
+      "wall_board_ratio": [
+        1.358973777777578,
+        3.8413152871768177
+      ]
+    },
+    {
+      "hardware": "MI210",
+      "active": 504,
+      "excluded": 1,
+      "groups": [
+        "Qwen/Qwen2.5-3B",
+        "gpt2-xl",
+        "microsoft/DialoGPT-large"
+      ],
+      "results": {
+        "mean": {
+          "n": 504,
+          "MAE": 34.27018140589573,
+          "WAPE": 33.764451555122655,
+          "bias": -6.710681393289835e-15,
+          "worst_group_WAPE": 45.988264847877794,
+          "failed": []
+        },
+        "config": {
+          "n": 0,
+          "MAE": null,
+          "WAPE": null,
+          "bias": null,
+          "worst_group_WAPE": null,
+          "failed": [
+            "Qwen/Qwen2.5-3B",
+            "gpt2-xl",
+            "microsoft/DialoGPT-large"
+          ]
+        },
+        "MFU": {
+          "n": 504,
+          "MAE": 24.667956179277297,
+          "WAPE": 24.30392770654571,
+          "bias": 0.19949731015787403,
+          "worst_group_WAPE": 32.12772055723945,
+          "failed": []
+        },
+        "util": {
+          "n": 504,
+          "MAE": 33.70417404254661,
+          "WAPE": 33.20679684144331,
+          "bias": -1.2703088222981118,
+          "worst_group_WAPE": 43.894713683372544,
+          "failed": []
+        },
+        "activity": {
+          "n": 504,
+          "MAE": 14.731731123915363,
+          "WAPE": 14.514332911320988,
+          "bias": -2.138445800399272,
+          "worst_group_WAPE": 16.59853529446577,
+          "failed": []
+        }
+      },
+      "wall_meter_pairs": 505,
+      "wall_board_ratio": [
+        1.133765672287073,
+        6.273809523809524
+      ]
+    }
+  ],
+  "nrel": {
+    "months": [
+      {
+        "month": "Sep-16",
+        "air_heat_kW": 159.9,
+        "liquid_heat_kW": 623.6,
+        "liquid_fraction": 0.7959157626037013,
+        "air_deltaT": 8.8,
+        "liquid_deltaT": 12.599999999999998,
+        "liquid_supply_C": 23.3,
+        "air_supply_C": 21.3,
+        "liquid_inferred_flow_m3h": 42.624743677375264,
+        "air_inferred_flow_m3h": 15.64919530230535
+      },
+      {
+        "month": "Oct-16",
+        "air_heat_kW": 162,
+        "liquid_heat_kW": 695.3,
+        "liquid_fraction": 0.8110346436486644,
+        "air_deltaT": 9.3,
+        "liquid_deltaT": 13.7,
+        "liquid_supply_C": 22.8,
+        "air_supply_C": 21,
+        "liquid_inferred_flow_m3h": 43.709705584465475,
+        "air_inferred_flow_m3h": 15.002315172094459
+      },
+      {
+        "month": "Nov-16",
+        "air_heat_kW": 173.3,
+        "liquid_heat_kW": 706,
+        "liquid_fraction": 0.8029114068008644,
+        "air_deltaT": 9.099999999999998,
+        "liquid_deltaT": 14.200000000000003,
+        "liquid_supply_C": 22.5,
+        "air_supply_C": 20.8,
+        "liquid_inferred_flow_m3h": 42.81959700788462,
+        "air_inferred_flow_m3h": 16.40149324359851
+      },
+      {
+        "month": "Dec-16",
+        "air_heat_kW": 164.3,
+        "liquid_heat_kW": 728.7,
+        "liquid_fraction": 0.8160134378499441,
+        "air_deltaT": 9.600000000000001,
+        "liquid_deltaT": 14.599999999999998,
+        "liquid_supply_C": 22.3,
+        "air_supply_C": 20.5,
+        "liquid_inferred_flow_m3h": 42.98551484564463,
+        "air_inferred_flow_m3h": 14.739832535885165
+      },
+      {
+        "month": "Jan-17",
+        "air_heat_kW": 154.8,
+        "liquid_heat_kW": 757.2,
+        "liquid_fraction": 0.8302631578947369,
+        "air_deltaT": 9.700000000000003,
+        "liquid_deltaT": 14.899999999999999,
+        "liquid_supply_C": 22,
+        "air_supply_C": 20.4,
+        "liquid_inferred_flow_m3h": 43.767380623615175,
+        "air_inferred_flow_m3h": 13.744389088936018
+      },
+      {
+        "month": "Feb-17",
+        "air_heat_kW": 168.4,
+        "liquid_heat_kW": 771.2,
+        "liquid_fraction": 0.820774797786292,
+        "air_deltaT": 10.400000000000002,
+        "liquid_deltaT": 14.299999999999997,
+        "liquid_supply_C": 22.6,
+        "air_supply_C": 20.4,
+        "liquid_inferred_flow_m3h": 46.44695017900761,
+        "air_inferred_flow_m3h": 13.94552815605447
+      },
+      {
+        "month": "Mar-17",
+        "air_heat_kW": 172.4,
+        "liquid_heat_kW": 787.1,
+        "liquid_fraction": 0.820323084940073,
+        "air_deltaT": 10.400000000000002,
+        "liquid_deltaT": 13.600000000000001,
+        "liquid_supply_C": 23,
+        "air_supply_C": 20.7,
+        "liquid_inferred_flow_m3h": 49.8444976076555,
+        "air_inferred_flow_m3h": 14.276775855723221
+      },
+      {
+        "month": "Apr-17",
+        "air_heat_kW": 170.4,
+        "liquid_heat_kW": 704.4,
+        "liquid_fraction": 0.8052126200274349,
+        "air_deltaT": 9.8,
+        "liquid_deltaT": 12.999999999999996,
+        "liquid_supply_C": 22.8,
+        "air_supply_C": 20.3,
+        "liquid_inferred_flow_m3h": 46.66617592933384,
+        "air_inferred_flow_m3h": 14.975100087882042
+      },
+      {
+        "month": "May-17",
+        "air_heat_kW": 173.8,
+        "liquid_heat_kW": 733,
+        "liquid_fraction": 0.8083370092633436,
+        "air_deltaT": 10.3,
+        "liquid_deltaT": 14.399999999999999,
+        "liquid_supply_C": 22.4,
+        "air_supply_C": 20.7,
+        "liquid_inferred_flow_m3h": 43.83971291866029,
+        "air_inferred_flow_m3h": 14.532447623914154
+      },
+      {
+        "month": "Jun-17",
+        "air_heat_kW": 177.2,
+        "liquid_heat_kW": 726.5,
+        "liquid_fraction": 0.803917229168972,
+        "air_deltaT": 10.2,
+        "liquid_deltaT": 13.700000000000003,
+        "liquid_supply_C": 23,
+        "air_supply_C": 21,
+        "liquid_inferred_flow_m3h": 45.67107882513183,
+        "air_inferred_flow_m3h": 14.962003940332114
+      },
+      {
+        "month": "Jul-17",
+        "air_heat_kW": 177.8,
+        "liquid_heat_kW": 707.2,
+        "liquid_fraction": 0.7990960451977401,
+        "air_deltaT": 10.100000000000001,
+        "liquid_deltaT": 13,
+        "liquid_supply_C": 23.5,
+        "air_supply_C": 21.4,
+        "liquid_inferred_flow_m3h": 46.85167464114833,
+        "air_inferred_flow_m3h": 15.161305604244632
+      },
+      {
+        "month": "Aug-17",
+        "air_heat_kW": 179.2,
+        "liquid_heat_kW": 731.9,
+        "liquid_fraction": 0.8033146745692021,
+        "air_deltaT": 10.100000000000001,
+        "liquid_deltaT": 13.5,
+        "liquid_supply_C": 23.1,
+        "air_supply_C": 21,
+        "liquid_inferred_flow_m3h": 46.69218500797448,
+        "air_inferred_flow_m3h": 15.280685963333173
+      }
+    ],
+    "liquid_fraction_range": [
+      0.7959157626037013,
+      0.8302631578947369
+    ],
+    "mean_monthly_fraction": 0.8097594891459141,
+    "air_deltaT_range": [
+      8.8,
+      10.400000000000002
+    ],
+    "liquid_deltaT_range": [
+      12.599999999999998,
+      14.899999999999999
+    ],
+    "qualification": "reported monthly means; ratio of means, not independently measured flow; combined loop heat fraction not chip capture fraction; no matched IT electricity or water"
+  },
+  "dry": {
+    "raw": 18,
+    "admissible": 17,
+    "excluded": [
+      {
+        "date": "2025-07-09",
+        "Q": 32.861698258066596,
+        "X": 28.097332275755367,
+        "fan": 1
+      }
+    ],
+    "constant": {
+      "n": 17,
+      "MAE": 36.70971159983731,
+      "WAPE": 53.14910846357622,
+      "bias": -14.161284803462863
+    },
+    "fan": {
+      "n": 17,
+      "MAE": 18.569794398190613,
+      "WAPE": 26.88574694823037,
+      "bias": -3.945989528960144
+    },
+    "qualification": "strict conditional physical screen, report both screened and prior unscreened results; no independent calorimetry"
+  }
+}

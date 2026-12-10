@@ -1,0 +1,80 @@
+{
+  "gpu_4070": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_4070.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "e39e0b97578e5c8245cde3a58b021e19828034cb"
+  },
+  "gpu_A100": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_A100.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "f3233f70580056363e4cb9cba89115614d6345f9"
+  },
+  "gpu_GPU06": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_GPU06.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "f61ce1972bb91e95782c5785106de70d43553050"
+  },
+  "gpu_L4": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_L4.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "d7c9797a0f4d8a99db3176f9d732b607b3971f97"
+  },
+  "gpu_L40": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_L40.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "0c94b4904922da7c4b2ff8bf6335712f2c670485"
+  },
+  "gpu_MI210": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_MI210.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "5cdcaffc8381b4d8ea297ec7c2b7e07bdcf71bf5"
+  },
+  "tower_Exp1": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Exp1.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "b119a50e250d426d96b1520e32d07dd2d0aa062a"
+  },
+  "tower_Exp2": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Exp2.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "cf7557e2de0ef1b008c8e1156d3625ee108a7ec6"
+  },
+  "tower_Exp3": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Exp3.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "ce797fc5680228f2d3e6ee57a8f460f54bbb384c"
+  },
+  "tower_Complete": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Complete.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "a1a9d5063fa5618a0e3464c5249536f22e04e91e"
+  },
+  "nrel_Air": {
+    "repo": "M-D-Murphy/Data-Centre-Waste-Heat",
+    "path": "HPCDC_Air_Monthly_Mean.csv",
+    "ref": "main",
+    "blob": "571d31f1845022e06751cbf8406295082654357e"
+  },
+  "nrel_Liquid": {
+    "repo": "M-D-Murphy/Data-Centre-Waste-Heat",
+    "path": "HPCDC_Liquid_Monthly_Mean.csv",
+    "ref": "main",
+    "blob": "c93cbeb9a6ffc6fa2cbe50a49c3bac10ec4dd1c8"
+  },
+  "sol": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/ZenodoData/cc_out_measurements.csv",
+    "ref": "d83a823df99773e772615a65cf7de3ed556b79e0",
+    "blob": "b8d9bef9d8348bd5fd5a0c75296cceee49ebc10f"
+  }
+}
