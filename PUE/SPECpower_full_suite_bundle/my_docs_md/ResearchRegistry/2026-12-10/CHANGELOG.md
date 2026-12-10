@@ -1,0 +1,18 @@
+# Changes recorded 2026-12-10
+
+| Decision ID | Change / rationale | Status |
+|---|---|---|
+| D01 | Separate numbered reduced-order models from hyphenated author/software comparators. Preserve old IDs and definitions. | specification |
+| D02 | Distinguish binary per-job state, integer allocation, continuous achieved intensity, throughput and quality. Endpoint-only legacy training comparison; no DVFS. | correction + proposed S1–S3 |
+| D03 | Separate board, server, host, network and distribution electrical boundaries; prevent normalization leakage and future activity leakage. | correction / validation pending |
+| D04 | Explicit H layer, coolant properties and heat capture, mass/enthalpy mixing, storage and auxiliary heat destinations. | specification |
+| D05 | Wet/dry plant diagrams with economizer/chiller, loop interfaces, actual CW mixing and coupled tower/COP feedback. | presentation + proposed physical controls |
+| D06 | Separate command/target from achieved state; native capacity/PLR/domains, residual convergence, local control. | pending code |
+| D07 | Explicit evaporation, basin/solute, makeup/drift/leak/blowdown and source-specific returns. | specification |
+| D08 | IW hierarchy, attribution vs counterfactual grid dispatch; groundwater links. | proposed |
+| D09 | Level, generalization, marginal and feasibility tests; cap optimum vs price-sweep bound; fixed/recourse/repair; rolling horizon. | validation roadmap |
+| D10 | Enriched original deck preserves existing results and detailed appendix; standalone framework retained as intermediate. Intro unsupported universal prompt comparison removed. | presentation iterations registered; binaries pending upload |
+| D11 | Record prior review observations with evidence class and limitations; missing raw run artifacts explicitly identified. | findings registry |
+| D12 | Keep existing branch, model code, results, figures and data unchanged. Add dated registry and presentation iteration folder rather than restructure destructively. | repository change |
+
+Latest slide index and checksums: presentation registry. No production simulation modifications or numerical reruns in this commit. Prior audit outputs are not included as original files because unavailable in current container. Future changes should link to D/E/F IDs, add evidence/run artifacts and update status, never overwrite historical findings.
