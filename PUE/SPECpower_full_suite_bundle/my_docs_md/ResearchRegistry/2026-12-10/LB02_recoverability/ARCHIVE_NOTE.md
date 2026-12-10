@@ -1,0 +1,3 @@
+# Repository archive layout
+
+The individually browsable files in this directory are exact copies of local LB01-PROJ01/LB02 results and source files; Git blob SHA was verified before commit. The archive [LB02_recoverability_bundle.zip](LB02_recoverability_bundle.zip) contains all 32 exact files, including the larger raw hourly results (projection_pilot/hourly_repairs.csv and LB02/literature_hourly.csv) and LB01_SOURCE_MANIFEST.json. SHA-256: 8f9677f11d464e6e89b27c5059b8c1aaed27811ad3fbe30669e13663d9e9727a. Archive size 102125 bytes. Extract it to run all three scripts; SHA256SUMS is the complete archive manifest. Earlier entire LB01 package and presentation binaries remain separate. No claim of physical feasibility.

@@ -1,0 +1,43 @@
+case,model,cap_m3,solver_status,solver_message,feasible,pred_m3,cost,max_hour_selection_error,mip_gap,ref_m3,ref_hours_ok,ref_cap_violation
+hot-dry,WaterSplit-m1,7.922157576608784,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,7.785458995438128,5850.511097642058,4.440892098500626e-16,9.12133355093724e-07,,,
+hot-dry,Sanchez-native,7.922157576608784,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),False,,,,,,,
+hot-dry,C1-W1,7.922157576608784,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,7.907285938907449,4431.69920477706,0.0,0.0,12.544211260086978,24.0,True
+hot-dry,C2-W2,7.922157576608784,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,7.697160577017614,4228.575681670981,0.0,0.0,9.574569876144022,24.0,True
+hot-dry,C3-W0,7.922157576608784,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,7.8928488215840416,4291.372785705108,0.0,0.0,7.8928488215840416,24.0,False
+hot-dry,C3-W3,7.922157576608784,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,7.920034859773715,4275.493866346196,2.2171153801764376e-13,0.0,8.88474209993407,24.0,True
+hot-dry,C3-W4,7.922157576608784,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,7.909199241179873,4268.69719240511,3.130495862535554e-12,8.690831096154641e-07,9.555421603534352,24.0,True
+hot-humid,WaterSplit-m1,5.555923106902672,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.554247052995881,5574.7979501163145,2.1094237467877974e-15,0.0,,,
+hot-humid,Sanchez-native,5.555923106902672,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),False,,,,,,,
+hot-humid,C1-W1,5.555923106902672,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.491418327270735,4476.628002048207,1.509903313490213e-14,0.0,6.72328024356845,24.0,True
+hot-humid,C2-W2,5.555923106902672,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.540618371729282,4261.032180727488,0.0,3.1882116283264485e-07,5.586533891063424,24.0,True
+hot-humid,C3-W0,5.555923106902672,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.554582452355154,4270.053381897073,0.0,0.0,5.554582452355154,24.0,False
+hot-humid,C3-W3,5.555923106902672,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.546403750282004,4270.653437776915,9.880984919163893e-15,0.0,5.513501696702162,24.0,False
+hot-humid,C3-W4,5.555923106902672,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,5.52209542294595,4262.840607438176,2.3869795029440866e-14,0.0,5.92527302012005,24.0,True
+shoulder,WaterSplit-m1,2.9078165318189337,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.886205994815671,6247.410411685616,0.0,0.0,,,
+shoulder,Sanchez-native,2.9078165318189337,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),False,,,,,,,
+shoulder,C1-W1,2.9078165318189337,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.8526859112815064,4543.254386782804,4.4297898682543746e-14,0.0,3.2642880069899296,24.0,True
+shoulder,C2-W2,2.9078165318189337,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.8568033524343877,3962.7844194582735,8.881784197001252e-16,0.0,3.2089871512031776,24.0,True
+shoulder,C3-W0,2.9078165318189337,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.9067749248478028,4102.430921180044,0.0,0.0,2.9067749248478028,24.0,False
+shoulder,C3-W3,2.9078165318189337,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.9066614545677476,4098.307679028116,0.0,0.0,3.166639797296715,24.0,True
+shoulder,C3-W4,2.9078165318189337,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,2.8922560111071416,4095.623249658868,0.0,0.0,3.32984487844191,24.0,True
+mild,WaterSplit-m1,3.528088818938144,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.3607827734402105,6202.98039706307,4.551914400963142e-15,0.0,,,
+mild,Sanchez-native,3.528088818938144,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),False,,,,,,,
+mild,C1-W1,3.528088818938144,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.5123690152788134,4526.597790599155,1.4099832412739488e-14,0.0,3.493674991782661,24.0,False
+mild,C2-W2,3.528088818938144,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.526531813216398,3850.3516751940465,0.0,0.0,4.575559380020231,24.0,True
+mild,C3-W0,3.528088818938144,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.518519215791806,3913.9290256611253,0.0,0.0,3.518519215791806,24.0,False
+mild,C3-W3,3.528088818938144,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.5253402626197547,3904.107683014498,2.6645352591003757e-15,9.94169101524255e-07,4.107884007755409,24.0,True
+mild,C3-W4,3.528088818938144,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,3.525433926988415,3902.834122350989,0.0,0.0,4.172068876272191,24.0,True
+Phoenix 2024-07-15,WaterSplit-m1,8.504530981280956,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,8.503893648970534,5670.73138423809,1.3655743202889425e-14,8.534314079960556e-07,,,
+Phoenix 2024-07-15,Sanchez-native,8.504530981280956,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),False,,,,,,,
+Phoenix 2024-07-15,C1-W1,8.504530981280956,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,8.492185702061683,4422.507546808758,0.0,0.0,12.50898424254047,24.0,True
+Phoenix 2024-07-15,C2-W2,8.504530981280956,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,8.488665339843447,4316.336520149169,1.1102230246251565e-16,0.0,9.40919761994524,24.0,True
+Phoenix 2024-07-15,C3-W0,8.504530981280956,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,8.452257123758018,4351.57737041702,1.4654943925052066e-14,0.0,8.452257123758018,24.0,False
+Phoenix 2024-07-15,C3-W3,8.504530981280956,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,8.437485934737863,4343.679611259626,0.0,0.0,8.90815267475203,24.0,True
+Phoenix 2024-07-15,C3-W4,8.504530981280956,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,8.501688792257333,4332.015764219517,0.0,0.0,10.179568581911557,24.0,True
+Houston 2024-07-15,WaterSplit-m1,4.5855396980697405,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.579271975159798,5586.0005169727865,0.0,0.0,,,
+Houston 2024-07-15,Sanchez-native,4.5855396980697405,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),False,,,,,,,
+Houston 2024-07-15,C1-W1,4.5855396980697405,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.538542732607958,4500.687529869034,9.049427873719651e-13,0.0,5.324732380624852,24.0,True
+Houston 2024-07-15,C2-W2,4.5855396980697405,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.563161184171775,4214.305152957619,1.0547118733938987e-14,7.199243796221683e-07,4.6931075370847095,24.0,True
+Houston 2024-07-15,C3-W0,4.5855396980697405,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.529859778855528,4234.219231128488,9.492406860545088e-14,0.0,4.529859778855528,24.0,False
+Houston 2024-07-15,C3-W3,4.5855396980697405,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.57446567238925,4234.375351755856,0.0,0.0,4.529859778855528,24.0,False
+Houston 2024-07-15,C3-W4,4.5855396980697405,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),True,4.584600071932896,4228.2384705132845,9.658940314238862e-15,8.885622800252452e-07,4.8730953467347415,24.0,True
