@@ -1,5 +1,7 @@
 # Reduced cooling model register — 2026-12-11
 
+**Current refinement:** [Explicit C/E formulas, capacity-factor options, analytical sensitivities, literature equations and numerical assessment](COOLING_FORMULAS_AND_SENSITIVITIES.md). This linked appendix governs the capacity/EIR coupling and fixed-flow comparison. Capacity options remain inside C and E, not separate model families.
+
 ## Scope and status
 
 Decision from the advisor follow-up: compare **mechanical chiller COP (C)** and **economizer electrical input ratio (E)** in independent campaigns. Freeze equipment configuration and, for economizers, fan speed, airflow and water flow during active operation. This is a research specification, not a claim that new models have been fitted or validated, and not a simulator change.
@@ -53,7 +55,7 @@ Initial dry comparison: D = Tr - Tdb (K), Tr = entering return-water temperature
 | E3 | b0 + b1*D + b2*D^2 |
 | E4 | b0 + b1*D + b2*D^2 + b3*D^3 |
 
-Fit only positive-duty, consistent-boundary observations in the appropriate fixed-flow/fan regime. Require positive EIR within the calibration domain; avoid uncontrolled extrapolation. These ratios do not establish heat-transfer capacity. Hold a common physically admissible capacity model fixed when comparing EIR-only fit structures. At fixed active fan/pump power, EIR and heat duty are not independent: a direct ratio fit must be checked for consistency with P_e=Q_e*EIR_e and the assumed control mode; it cannot imply arbitrary variable active power.
+Fit only positive-duty, consistent-boundary observations in the appropriate fixed-flow/fan regime. Require positive EIR within the calibration domain; avoid uncontrolled extrapolation. These ratios do not establish heat-transfer capacity. Under fixed active power and full available duty or ideal cycling, capacity and EIR are reciprocal; fit one and derive the other. A common capacity model can be used for isolated EIR fits only if a separately justified variable power relationship is permitted. See linked appendix. At fixed active fan/pump power, EIR and heat duty are not independent: a direct ratio fit must be checked for consistency with P_e=Q_e*EIR_e and the assumed control mode; it cannot imply arbitrary variable active power.
 
 ### Physics-informed EIR (proposed comparators)
 
