@@ -1,0 +1,4 @@
+// Node.js: reproduce stored one-factor comparison. Run from repository root.
+import fs from 'node:fs';
+const p='PUE/SPECpower_full_suite_bundle/Sim_figs/';
+const out={};for(const [label,path] of [['synthetic',p+'cooling_sim_totals.csv'],['historical',p+'test/cooling_sim_totals.csv']]){let [h,...ls]=fs.readFileSync(path,'utf8').trim().split(/\r?\n/),cols=h.split(',');let a=ls.map(l=>Object.fromEntries(l.split(',').map((v,i)=>[cols[i],v])));let combos=['P3-W0-C1','P3-W0-C2','P3-W0-C3','P1-W0-C3','P2-W0-C3','P3-W1-C3','P3-W2-C3','P3-W3-C3','P3-W4-C3'];out[label]={path,rows:combos.map(c=>{let q=a.filter(r=>r.combo===c),f=q.filter(r=>r.feasible_fixed==='True');return {combo:c,n:q.length,feasible_fixed:f.length,max_feasible_regret_pct:f.length?Math.max(...f.map(r=>+r.regret_fixed_pct)):null,violations:q.map(r=>[r.day,+r.real_h_over_cap_fixed,+r.real_h_over_cool_cap_fixed])}})}}console.log(JSON.stringify(out,null,2));

@@ -63,3 +63,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Integrated presentation and results release — December 10, 2026
 
 [Latest presentation and report](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/README.md) · [29-slide PDF](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/JWAFS_presentation_only.pdf) · [HTML report](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/JWAFS_integrated_results_updated.html) · [Exact artifact manifest](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/manifest.json). Consolidates all prior campaigns through `b09766b8ed787af6501ab84853d354bced018d94`; no new numerical experiments or changes to canonical models. Larger PDF/PPTX/ODP preserved as verified binary parts with reconstruction script.
+
+## Advisor-week evidence and temporal flexibility
+
+[Advisor briefing](advisor_week/README.md) · [Self-contained HTML evidence pack](advisor_week/advisor_evidence_pack.html) · [One-factor complexity](advisor_week/one_factor_complexity.json) · [Temporal experiments](advisor_week/temporal_results.json) · [Synthetic subhour stress](advisor_week/temporal_stress_results.json). Consolidates closest-paper reproductions, evidence classes, complexity and recoverability, physical equations and parameter provenance. New 5-min-resolution fixed-CPU training/cooling sensitivity and coarse-command stress replay; no canonical changes.

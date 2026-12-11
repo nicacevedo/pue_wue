@@ -1,0 +1,34 @@
+{
+  "baseline": "f12ace7625a57b9c8b554cf4664015b5423b2d3e",
+  "totals": {
+    "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/cooling_sim_totals.csv",
+    "blob": "d50802f10e1b76f6ed55331a9690b917d0757c86"
+  },
+  "hourly": {
+    "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/cooling_sim_hourly.csv",
+    "blob": "f1dca061d881b80bc5a47a4a6898dec18e5f5800",
+    "ranges": [
+      [
+        626,
+        649
+      ],
+      [
+        1562,
+        1585
+      ],
+      [
+        2498,
+        2521
+      ],
+      [
+        3434,
+        3457
+      ],
+      [
+        4370,
+        4393
+      ]
+    ]
+  },
+  "physics": "canonical cooling_sim.py c2dfb04b5bc52be1da418ed8eb09b2fea862093d; cooling_gates/native_tower.py and chiller_gate4/benchmark.py"
+}

@@ -1,0 +1,608 @@
+{
+  "synthetic": {
+    "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/cooling_sim_totals.csv",
+    "blob": "d50802f10e1b76f6ed55331a9690b917d0757c86",
+    "rows": [
+      {
+        "combo": "P3-W0-C1",
+        "n": 5,
+        "feasible_fixed": 3,
+        "max_feasible_regret_pct": 12.499116533823385,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            3
+          ],
+          [
+            "hot-humid",
+            0,
+            3
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W0-C2",
+        "n": 5,
+        "feasible_fixed": 1,
+        "max_feasible_regret_pct": 3.0259209865468373,
+        "violations": [
+          [
+            "hot-dry",
+            7,
+            3
+          ],
+          [
+            "hot-humid",
+            3,
+            0
+          ],
+          [
+            "mild",
+            1,
+            0
+          ],
+          [
+            "shoulder",
+            3,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W0-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            0
+          ],
+          [
+            "hot-humid",
+            0,
+            0
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P1-W0-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.7991460993262978,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            0
+          ],
+          [
+            "hot-humid",
+            0,
+            0
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P2-W0-C3",
+        "n": 5,
+        "feasible_fixed": 0,
+        "max_feasible_regret_pct": null,
+        "violations": [
+          [
+            "hot-dry",
+            3,
+            5
+          ],
+          [
+            "hot-humid",
+            5,
+            1
+          ],
+          [
+            "mild",
+            0,
+            3
+          ],
+          [
+            "shoulder",
+            0,
+            4
+          ],
+          [
+            "cold",
+            0,
+            3
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W1-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.20366335432095983,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            0
+          ],
+          [
+            "hot-humid",
+            0,
+            0
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W2-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.21160918918627925,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            0
+          ],
+          [
+            "hot-humid",
+            0,
+            0
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W3-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.05779031905148724,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            0
+          ],
+          [
+            "hot-humid",
+            0,
+            0
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W4-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.1311048217878863,
+        "violations": [
+          [
+            "hot-dry",
+            0,
+            0
+          ],
+          [
+            "hot-humid",
+            0,
+            0
+          ],
+          [
+            "mild",
+            0,
+            0
+          ],
+          [
+            "shoulder",
+            0,
+            0
+          ],
+          [
+            "cold",
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "historical": {
+    "path": "PUE/SPECpower_full_suite_bundle/Sim_figs/test/cooling_sim_totals.csv",
+    "blob": "417ce2fcea336c3d0a2ddad6cfa2b889cd91b1b0",
+    "rows": [
+      {
+        "combo": "P3-W0-C1",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 2.0883089243078024,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W0-C2",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.07469527979229174,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W0-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P1-W0-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.35285116265895144,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P2-W0-C3",
+        "n": 5,
+        "feasible_fixed": 0,
+        "max_feasible_regret_pct": null,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            6
+          ],
+          [
+            "2024-05-14",
+            0,
+            3
+          ],
+          [
+            "2024-05-15",
+            0,
+            10
+          ],
+          [
+            "2024-05-16",
+            0,
+            1
+          ],
+          [
+            "2024-05-17",
+            0,
+            11
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W1-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.03666857900788134,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W2-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.01577682845232964,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W3-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.020805211205265906,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "combo": "P3-W4-C3",
+        "n": 5,
+        "feasible_fixed": 5,
+        "max_feasible_regret_pct": 0.039437937358255404,
+        "violations": [
+          [
+            "2024-05-13",
+            0,
+            0
+          ],
+          [
+            "2024-05-14",
+            0,
+            0
+          ],
+          [
+            "2024-05-15",
+            0,
+            0
+          ],
+          [
+            "2024-05-16",
+            0,
+            0
+          ],
+          [
+            "2024-05-17",
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  }
+}
