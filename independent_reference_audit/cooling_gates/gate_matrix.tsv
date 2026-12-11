@@ -1,0 +1,23 @@
+id	gate	status	new_evidence_or_prior_basis	remaining_acceptance_requirement
+G01	Electrical and thermal conservation	GREEN_NUMERICAL	Six identities on 772855 feasible P3 C3 grid points; max heat residual 4.55e-13 kW	Independent metered balance within combined instrument uncertainty
+G02	Water mass balance	GREEN_NUMERICAL	2.22e-16 m3/h residual; drift/solute equations reviewed	Separate metered makeup and blowdown, drift/leaks/overflow and transient inventory
+G03	Warm-water chiller full load	PARTIAL	Previous 138 rating-point comparison; equipment-specific anchored curve agreement	Verify original OEM tables and choose actual installed units; field holdout
+G04	Chiller part load and staging	PARTIAL	Existing RP1043 wet single-machine tests; new 10 branch-day staging screens	OEM native multiunit maps, metered PLR/power/flow, actual controls
+G05	Air chiller low ambient	PARTIAL	Trane ACR options documented; 55 selected P3 W0-W4 dry-chiller hours below generic 12.7 C curve domain	Actual equipment selection and low-ambient capacity/power/fan maps, wind/ice and start limits
+G06	Individual equipment flow	PARTIAL	Prior Airedale min/max test; new CDU and pump maps	Per-unit simultaneous flow/head/speed/staging and bypass measurements
+G07	Dry cooler rated capacity	GREEN_LOCAL_CATALOG	Previous DR40/95 heldout rated WAPE 0.421/1.911%; DR12 anomaly retained	Actual installed model, low water temperature and airflow conditions; DR12 OEM clarification
+G08	Dry cooler variable-speed field performance	PARTIAL	BAC data record and independent lab control study; prior SOLhycool error remains ~27%	Acquire measured dry-side water flow, inlet/outlet, DB, fan speed and electrical power
+G09	HX two-sided pinch	GREEN_NECESSARY_ONLY	Previous 240 selected-hour check, optimistic branch flow assumptions, max excess 5.55 W	Actual piping/flow/UA/pressure drop and mode-specific feasibility
+G10	HX conductance and pressure drop	PARTIAL	Vertiv/Google CDU source cross-check, LBNL in-row HX evidence	Reconcile source conditions; matched thermal duty/UA/flow/head across actual HX
+G11	Tower temperature and water	PARTIAL	Native table numerical reproduction; prior pilot temperature/water tradeoff remains	Independent joint outlet temperature, evaporation, airflow, electricity and heat calibration
+G12	Tower airflow and fan electricity	PARTIAL	Generic Greenheck shaft-power map; independent wet tower study measured speed-power, airflow assumed	Matched actual fan curve and independent airflow/electrical measurements; no universal cubic
+G13	Pump head and efficiency	PARTIAL	34 rated points from four Wilo records; interior map interpolation WAPE 0.80–2.03%	Actual pump maps at multiple speeds, system curve, motor heat partition and field replay
+G14	CRAH rated power	GREEN_LOCAL_CATALOG	Previous Vertiv CRAH rated point comparison	Actual installed equipment identity and rated-condition verification
+G15	CRAH off-design	PARTIAL	LBNL dual-HX in-row fan/water-flow test plan; prior enterprise control evidence	Actual CRAH flow/pressure/temperature and electricity matrix; no direct transfer from in-row
+G16	Glycol and winter	PARTIAL	Previous fluid property and freeze stress tests; OEM low ambient and glycol guidance	Actual composition, minimum temperature, bypass/heaters/defrost control tests
+G17	Water chemistry drift blowdown	PARTIAL	EPA mass/solute accounting and ASHRAE drift limits; illustrative realistic drift cases	Actual water quality, cycles limits, conductivity, drift and leaks; water treatment approval
+G18	Rack and IT thermal safety	PARTIAL	ASHRAE recommended classes and historical necessary air-side screen; recirculation sensitivity	Rack-specific air/liquid/IT OEM limits, spatial sensors, transients, condensation/fault test
+G19	Faults redundancy min on/off	PARTIAL	N-1 capacity-only reoptimization and 2h enabled-stage dwell screen; measured unit data missing	Actual fault re-simulation, N+1 topology, flow and power under failure, OEM timings, commissioning
+G20	Native integrated C3 replay	GREEN_SYNTHETIC	75 synthetic cases reproduce stored objectives within 9.1e-13; 16-mode P3 W0 enumeration	Native historical and alternative architecture replay, whole program/plot entrypoint; physical validation distinct
+G21	Independent whole-facility validation	PARTIAL	5759 valid NREL thermal records across four irregular samples; no synchronized electricity or water	Complete multi-site calibrated synchronized IT/plant/heat/water/weather/control raw data
+G22	Additional cooling architectures	PARTIAL	Source-backed module specification; liquid heat partition, CDU, airside, in-row and dry lab evidence	Implement topology-specific modules and validate individual equipment and whole system; fixed design per experiment

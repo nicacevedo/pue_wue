@@ -1,0 +1,19 @@
+source	verification_depth	url
+LBNL Modelica Wilo v13	catalog derived maps; pinned records and executed	https://github.com/lbl-srg/modelica-buildings/tree/v13.0.0/Buildings/Fluid/Movers/Data/Pumps/Wilo
+Greenheck BIDW18 v13	generic shaft-power not electric tower map; executed	https://github.com/lbl-srg/modelica-buildings/blob/v13.0.0/Buildings/Fluid/Movers/Data/Fans/Greenheck/BIDW18.mo
+BAC Trillium v13	library rating and assumptions inspected, not measured speed map	https://github.com/lbl-srg/modelica-buildings/blob/v13.0.0/Buildings/Fluid/HeatExchangers/CoolingTowers/Data/DryCooler/BAC_Trillium_TDFS1238N_C60ET40B.mo
+Vertiv XDU1350	OEM technical table text; screenshot attempt failed; condition reconciliation needed	https://www.vertiv.com/4a482e/globalassets/shared/liebert-xdu1350-coolant-distribution-unitcdu-ds-en-na-sl-70799-web.pdf
+Modelica CDU v14	pinned data records inspected; no model execution	https://github.com/lbl-srg/modelica-buildings/tree/v14.0.0/Buildings/Fluid/DataCenters/CDUs/LiquidToLiquid/Data
+Trane Ascend ACR	OEM manual text; screenshot attempt failed; low ambient limits options not maps	https://www.trane.com/content/dam/Trane/Commercial/global/products-systems/equipment/chillers/air-cooled/stealth/AC-PRC001C-EN_03162020.pdf
+NREL ESIF Murphy	raw excerpt acquired 5760 records, irregular cadence, no power or water	https://github.com/M-D-Murphy/Data-Centre-Waste-Heat
+ASHRAE data centers 2023	recommended thermal classes table read and corrected screen	https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch20/A23_Ch20_si.aspx
+ASHRAE cooling towers 2016	drift paragraph and operating guidance	https://handbook.ashrae.org/Handbooks/S16/IP/s16_ch40/s16_ch40_ip.aspx
+EPA WaterSense 2017	mass/solute accounting, chemistry, metering text reviewed	https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100TFYV.TXT
+DOE FEMP M&V 2025 addendum	metering matrix inspected; no measurements	https://www.energy.gov/sites/default/files/2025-09/femp_mv_5_0_data-center-addendum_092025.pdf
+LBNL 6660E	field in-row dual HX test methodology and appendix reviewed; PDF screenshot attempt failed, raw csv not acquired	https://eta-publications.lbl.gov/sites/default/files/data_center_economizer_coolingf.pdf
+Sawant et al dry tower controller	lab experimental study full methodology read, assumed fan affinity and UA, no raw acquisition	https://pmc.ncbi.nlm.nih.gov/articles/PMC7011052/
+Closed-circuit tower fouling 2021	measured speed and fan electricity; source text reviewed; raw on request	https://www.mdpi.com/1996-1073/14/3/695
+Overall chilled water system energy consumption modeling and optimization	wet tower field study text, speed power and inferred airflow, screenshot unavailable	https://scholarworks.indianapolis.iu.edu/server/api/core/bitstreams/79d5621c-a3ad-4e02-8281-c9a0ac319b69/content
+HAWK data center 2026	measured/model results source screened; raw not acquired	https://www.sciencedirect.com/science/article/pii/S030626192501791X
+2026 cooling tower makeup forecasting	yearlong field data described; raw not acquired, publication screened	https://www.sciencedirect.com/science/article/abs/pii/S036054422603313X
+Frontier measured thermal data	candidate existing in registry, synchronized raw not acquired	https://doi.org/10.1038/s41597-024-03913-w

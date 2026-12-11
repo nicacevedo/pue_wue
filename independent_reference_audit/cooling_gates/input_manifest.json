@@ -1,0 +1,76 @@
+{
+  "VeroLine50slash150dash4slash2": {
+    "repo": "lbl-srg/modelica-buildings",
+    "path": "Buildings/Fluid/Movers/Data/Pumps/Wilo/VeroLine50slash150dash4slash2.mo",
+    "ref": "v13.0.0",
+    "blob": "6e334237b051d681894e28ed9e117b4160c306a0"
+  },
+  "VeroLine80slash115dash2comma2slash2": {
+    "repo": "lbl-srg/modelica-buildings",
+    "path": "Buildings/Fluid/Movers/Data/Pumps/Wilo/VeroLine80slash115dash2comma2slash2.mo",
+    "ref": "v13.0.0",
+    "blob": "135a2a4f5673b7cb8b8b5b8d68ca04a5bc9653f3"
+  },
+  "fan": {
+    "repo": "lbl-srg/modelica-buildings",
+    "path": "Buildings/Fluid/Movers/Data/Fans/Greenheck/BIDW18.mo",
+    "ref": "v13.0.0",
+    "blob": "d0ee27b769334ef04a4154818f61824235b54147"
+  },
+  "CronolineIL80slash220dash4slash4": {
+    "repo": "lbl-srg/modelica-buildings",
+    "path": "Buildings/Fluid/Movers/Data/Pumps/Wilo/CronolineIL80slash220dash4slash4.mo",
+    "ref": "v13.0.0",
+    "blob": "d7426568755d0c0b7d5562d7beefe21a482c24f2"
+  },
+  "Stratos80slash1to12": {
+    "repo": "lbl-srg/modelica-buildings",
+    "path": "Buildings/Fluid/Movers/Data/Pumps/Wilo/Stratos80slash1to12.mo",
+    "ref": "v13.0.0",
+    "blob": "1e24c346c880cf37d7c5646b17ea190a87074f6e"
+  },
+  "nrel_201609": {
+    "repo": "M-D-Murphy/Data-Centre-Waste-Heat",
+    "path": "NREL_HPCDC_201609.csv",
+    "ref": "main",
+    "blob": "14a1e5e0b978ad4033ac3d7aea2522ad898cca5d",
+    "start_line": 2,
+    "end_line": 1441
+  },
+  "domain": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/my_docs_md/ResearchRegistry/2026-12-10/LB03_equipment_joint_repair/domain_demand.csv",
+    "ref": "c26f569dd6874eca4c36118a3022f2d0a5ff27ac",
+    "blob": "2fc65b7f043fd825d6db2947dccc185675cab224"
+  },
+  "nrel_201703": {
+    "repo": "M-D-Murphy/Data-Centre-Waste-Heat",
+    "path": "NREL_HPCDC_201703.csv",
+    "ref": "main",
+    "blob": "db350d5db33c32a9ec922fb160147d7d9eab3833",
+    "start_line": 2,
+    "end_line": 1441
+  },
+  "nrel_201612": {
+    "repo": "M-D-Murphy/Data-Centre-Waste-Heat",
+    "path": "NREL_HPCDC_201612.csv",
+    "ref": "main",
+    "blob": "a535fcff2dffc7dc9e21958c077be9db1520017b",
+    "start_line": 2,
+    "end_line": 1441
+  },
+  "nrel_201706": {
+    "repo": "M-D-Murphy/Data-Centre-Waste-Heat",
+    "path": "NREL_HPCDC_201706.csv",
+    "ref": "main",
+    "blob": "f6f1d51a7302561680750b1ed57f47a61150ed45",
+    "start_line": 2,
+    "end_line": 1441
+  },
+  "weather": {
+    "repo": "nicacevedo/pue_wue",
+    "path": "PUE/SPECpower_full_suite_bundle/Real Traces for Simulation/historical_inputs_2024.csv",
+    "ref": "c26f569dd6874eca4c36118a3022f2d0a5ff27ac",
+    "blob": "a67cce7e037c10de14f7a1d84186939983ce2e63"
+  }
+}

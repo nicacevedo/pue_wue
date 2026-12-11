@@ -1,0 +1,1142 @@
+{
+  "pumps": {
+    "VeroLine50slash150dash4slash2": {
+      "n": 7,
+      "flow_m3s": [
+        0,
+        0.01666666
+      ],
+      "pressure_Pa": [
+        156470,
+        255400
+      ],
+      "power_W": [
+        1607.8,
+        4666.7
+      ],
+      "efficiency": [
+        0,
+        0.6320833246125932
+      ],
+      "best_efficiency": 0.6320833246125932,
+      "fixed_eff_WAPE": 20.332371186022673,
+      "best_eff_WAPE": 17.94811801167718,
+      "interior_LOO_power_WAPE": 1.262141082938843,
+      "zero_flow_power_W": 1607.8,
+      "points": [
+        {
+          "flow": 0,
+          "dp": 255400,
+          "power": 1607.8,
+          "eff": 0
+        },
+        {
+          "flow": 0.00277777,
+          "dp": 253000,
+          "power": 2235.3,
+          "eff": 0.3143988771082182
+        },
+        {
+          "flow": 0.00555555,
+          "dp": 250600,
+          "power": 2862.7,
+          "eff": 0.4863313759737311
+        },
+        {
+          "flow": 0.00833333,
+          "dp": 248200,
+          "power": 3529.4,
+          "eff": 0.5860294967983227
+        },
+        {
+          "flow": 0.01111111,
+          "dp": 232010,
+          "power": 4078.4,
+          "eff": 0.6320833246125932
+        },
+        {
+          "flow": 0.01388888,
+          "dp": 199640,
+          "power": 4392.2,
+          "eff": 0.6312954790765447
+        },
+        {
+          "flow": 0.01666666,
+          "dp": 156470,
+          "power": 4666.7,
+          "eff": 0.5588172134913322
+        }
+      ]
+    },
+    "VeroLine80slash115dash2comma2slash2": {
+      "n": 8,
+      "flow_m3s": [
+        0,
+        0.0220138888889
+      ],
+      "pressure_Pa": [
+        57133.44,
+        157548.6
+      ],
+      "power_W": [
+        1712.23021583,
+        2815.09529219
+      ],
+      "efficiency": [
+        0,
+        0.5967809347921669
+      ],
+      "best_efficiency": 0.5967809347921669,
+      "fixed_eff_WAPE": 27.781806434478316,
+      "best_eff_WAPE": 21.220599938354955,
+      "interior_LOO_power_WAPE": 2.0334930562801348,
+      "zero_flow_power_W": 1712.23021583,
+      "points": [
+        {
+          "flow": 0,
+          "dp": 157548.6,
+          "power": 1712.23021583,
+          "eff": 0
+        },
+        {
+          "flow": 0.00381944444444,
+          "dp": 150053.76,
+          "power": 1939.82995422,
+          "eff": 0.29544960822598687
+        },
+        {
+          "flow": 0.00770833333333,
+          "dp": 139302,
+          "power": 2319.7768316,
+          "eff": 0.46288342713506714
+        },
+        {
+          "flow": 0.0111111111111,
+          "dp": 127431.9,
+          "power": 2599.92683819,
+          "eff": 0.544596093705584
+        },
+        {
+          "flow": 0.014375,
+          "dp": 113011.2,
+          "power": 2775.17985612,
+          "eff": 0.5853804381065508
+        },
+        {
+          "flow": 0.0171527777778,
+          "dp": 97943.04,
+          "power": 2815.09529219,
+          "eff": 0.5967809347921669
+        },
+        {
+          "flow": 0.0197916666667,
+          "dp": 76596.48,
+          "power": 2709.57970466,
+          "eff": 0.5594860329797083
+        },
+        {
+          "flow": 0.0220138888889,
+          "dp": 57133.44,
+          "power": 2571.61543492,
+          "eff": 0.4890813699909844
+        }
+      ]
+    },
+    "CronolineIL80slash220dash4slash4": {
+      "n": 10,
+      "flow_m3s": [
+        0.00303454715219,
+        0.0282446311858
+      ],
+      "pressure_Pa": [
+        86895.3009775,
+        168215.17064
+      ],
+      "power_W": [
+        1905.29339941,
+        3793.34692457
+      ],
+      "efficiency": [
+        0.2679150975796362,
+        0.7660630016290557
+      ],
+      "best_efficiency": 0.7660630016290557,
+      "fixed_eff_WAPE": 13.93033418285574,
+      "best_eff_WAPE": 15.460207961005565,
+      "interior_LOO_power_WAPE": 0.7970308651789595,
+      "zero_flow_power_W": null,
+      "points": [
+        {
+          "flow": 0.00303454715219,
+          "dp": 168215.17064,
+          "power": 1905.29339941,
+          "eff": 0.2679150975796362
+        },
+        {
+          "flow": 0.00578898225957,
+          "dp": 166653.242326,
+          "power": 2202.03582759,
+          "eff": 0.43811851343985625
+        },
+        {
+          "flow": 0.00863678804855,
+          "dp": 164291.843595,
+          "power": 2548.86483304,
+          "eff": 0.5567003055015566
+        },
+        {
+          "flow": 0.0113912231559,
+          "dp": 161128.282627,
+          "power": 2812.07908132,
+          "eff": 0.6527014963140781
+        },
+        {
+          "flow": 0.0146125116713,
+          "dp": 154367.77774,
+          "power": 3146.06691483,
+          "eff": 0.7169907745017823
+        },
+        {
+          "flow": 0.0181605975724,
+          "dp": 142807.085577,
+          "power": 3435.07911022,
+          "eff": 0.754993386887409
+        },
+        {
+          "flow": 0.0214285714286,
+          "dp": 128439.498542,
+          "power": 3592.75276695,
+          "eff": 0.7660630016290557
+        },
+        {
+          "flow": 0.0248366013072,
+          "dp": 108468.216086,
+          "power": 3710.09774539,
+          "eff": 0.7261215262532154
+        },
+        {
+          "flow": 0.0274042950514,
+          "dp": 92889.3102384,
+          "power": 3774.78991597,
+          "eff": 0.6743596654543927
+        },
+        {
+          "flow": 0.0282446311858,
+          "dp": 86895.3009775,
+          "power": 3793.34692457,
+          "eff": 0.6470079791520221
+        }
+      ]
+    },
+    "Stratos80slash1to12": {
+      "n": 9,
+      "flow_m3s": [
+        0.00000879043600562,
+        0.0154360056259
+      ],
+      "pressure_Pa": [
+        30966.5060241,
+        78355.8975904
+      ],
+      "power_W": [
+        437.425146701,
+        1171.51603429
+      ],
+      "efficiency": [
+        0.0015746294163150611,
+        0.6582684857605421
+      ],
+      "best_efficiency": 0.6582684857605421,
+      "fixed_eff_WAPE": 18.570588524652994,
+      "best_eff_WAPE": 19.194403696201928,
+      "interior_LOO_power_WAPE": 1.2931340448870905,
+      "zero_flow_power_W": null,
+      "points": [
+        {
+          "flow": 0.00000879043600562,
+          "dp": 78355.8975904,
+          "power": 437.425146701,
+          "eff": 0.0015746294163150611
+        },
+        {
+          "flow": 0.00277777777778,
+          "dp": 78243.6144578,
+          "power": 588.954435301,
+          "eff": 0.36903257784786686
+        },
+        {
+          "flow": 0.00556874120956,
+          "dp": 78054.5060241,
+          "power": 792.603370491,
+          "eff": 0.5484020892050832
+        },
+        {
+          "flow": 0.00776635021097,
+          "dp": 75596.0963855,
+          "power": 931.705429399,
+          "eff": 0.6301409657886733
+        },
+        {
+          "flow": 0.00978815049226,
+          "dp": 70490.1686747,
+          "power": 1048.15648043,
+          "eff": 0.6582684857605421
+        },
+        {
+          "flow": 0.0113484528833,
+          "dp": 63682.2650602,
+          "power": 1115.77190985,
+          "eff": 0.6477087101383094
+        },
+        {
+          "flow": 0.0127329465541,
+          "dp": 55361.4939759,
+          "power": 1154.92222088,
+          "eff": 0.610357070983663
+        },
+        {
+          "flow": 0.013985583685,
+          "dp": 45527.8554217,
+          "power": 1171.51603429,
+          "eff": 0.5435125199841248
+        },
+        {
+          "flow": 0.0154360056259,
+          "dp": 30966.5060241,
+          "power": 1166.47479929,
+          "eff": 0.4097809583999743
+        }
+      ]
+    }
+  },
+  "fan": {
+    "n": 10,
+    "flow_m3s": [
+      2.83387830993139,
+      10.8546515355517
+    ],
+    "pressure_Pa": [
+      0,
+      4223.51959966638
+    ],
+    "power_W": [
+      23966.798,
+      35965.111
+    ],
+    "efficiency": [
+      0,
+      0.6872410190589849
+    ],
+    "best_efficiency": 0.6872410190589849,
+    "fixed_eff_WAPE": 31.708398495303925,
+    "best_eff_WAPE": 33.18537397410175,
+    "interior_LOO_power_WAPE": 0.9823946592542163,
+    "zero_flow_power_W": null,
+    "points": [
+      {
+        "flow": 2.83387830993139,
+        "dp": 4223.51959966638,
+        "power": 23966.798,
+        "eff": 0.4993967314726256
+      },
+      {
+        "flow": 3.77636725011219,
+        "dp": 4203.50291909924,
+        "power": 27486.502,
+        "eff": 0.5775187675549752
+      },
+      {
+        "flow": 4.718856190293,
+        "dp": 4106.7556296914,
+        "power": 30163.565,
+        "eff": 0.6424701200004008
+      },
+      {
+        "flow": 5.66134513047381,
+        "dp": 3913.26105087572,
+        "power": 32236.611,
+        "eff": 0.6872410190589849
+      },
+      {
+        "flow": 6.60383407065461,
+        "dp": 3532.94412010008,
+        "power": 33996.463,
+        "eff": 0.6862765914805837
+      },
+      {
+        "flow": 7.55273450022439,
+        "dp": 2855.7130942452,
+        "power": 35167.212,
+        "eff": 0.6133111379329208
+      },
+      {
+        "flow": 8.49522344040519,
+        "dp": 2105.08757297748,
+        "power": 35965.111,
+        "eff": 0.4972371500275353
+      },
+      {
+        "flow": 9.437712380586,
+        "dp": 1274.3953294412,
+        "power": 35883.084,
+        "eff": 0.335182354404883
+      },
+      {
+        "flow": 10.3802013207668,
+        "dp": 457.047539616347,
+        "power": 35308.895,
+        "eff": 0.13436403134051128
+      },
+      {
+        "flow": 10.8546515355517,
+        "dp": 0,
+        "power": 34167.974,
+        "eff": 0
+      }
+    ]
+  },
+  "nrel": {
+    "nrel_201609": {
+      "raw": 1440,
+      "valid": 1440,
+      "first": "09/01/2016 00:00",
+      "last": "09/02/2016 03:51",
+      "nonunit_gaps": 1,
+      "duplicate_adjacent_timestamps": 0,
+      "missing_minutes_between_rows": 232,
+      "liquid_fraction": [
+        0.7622821099618916,
+        0.7743691215607775,
+        0.7981437736250089
+      ],
+      "ratio_of_sums": 0.7776359620015884,
+      "air_deltaT": [
+        7.75,
+        9.119999999999997
+      ],
+      "liquid_deltaT": [
+        11.579999999999998,
+        13.21
+      ],
+      "air_inferred_flow_5_50_95": [
+        15.310375220347517,
+        17.296865188424945,
+        19.040475250907807
+      ],
+      "liquid_inferred_flow_5_50_95": [
+        38.510114457926335,
+        41.02579256086569,
+        43.322521306226
+      ]
+    },
+    "nrel_201703": {
+      "raw": 1440,
+      "valid": 1439,
+      "first": "3/1/17 0:02",
+      "last": "3/5/17 23:57",
+      "nonunit_gaps": 1439,
+      "duplicate_adjacent_timestamps": 0,
+      "missing_minutes_between_rows": 5756,
+      "liquid_fraction": [
+        0.8107935605960014,
+        0.8231076513366794,
+        0.8351673947831751
+      ],
+      "ratio_of_sums": 0.8230367090362961,
+      "air_deltaT": [
+        9.440000000000001,
+        11.450000000000003
+      ],
+      "liquid_deltaT": [
+        11.899999999999999,
+        14.599999999999998
+      ],
+      "air_inferred_flow_5_50_95": [
+        13.120966389262259,
+        13.917504409374121,
+        14.61137487453277
+      ],
+      "liquid_inferred_flow_5_50_95": [
+        49.037337648243934,
+        51.06111709296274,
+        53.43908694169292
+      ]
+    },
+    "nrel_201612": {
+      "raw": 1440,
+      "valid": 1440,
+      "first": "12/1/16 0:00",
+      "last": "12/2/16 0:02",
+      "nonunit_gaps": 2,
+      "duplicate_adjacent_timestamps": 0,
+      "missing_minutes_between_rows": 3,
+      "liquid_fraction": [
+        0.7721106630440724,
+        0.80157816697875,
+        0.8233624170197479
+      ],
+      "ratio_of_sums": 0.8018788619703807,
+      "air_deltaT": [
+        9.170000000000002,
+        10.48
+      ],
+      "liquid_deltaT": [
+        12.48,
+        15.790000000000003
+      ],
+      "air_inferred_flow_5_50_95": [
+        13.642105263157895,
+        14.29027113237639,
+        15.785123202568757
+      ],
+      "liquid_inferred_flow_5_50_95": [
+        37.90458968006784,
+        40.92672805248584,
+        43.73333390995549
+      ]
+    },
+    "nrel_201706": {
+      "raw": 1440,
+      "valid": 1440,
+      "first": "6/1/17 0:00",
+      "last": "6/2/17 0:02",
+      "nonunit_gaps": 4,
+      "duplicate_adjacent_timestamps": 1,
+      "missing_minutes_between_rows": 4,
+      "liquid_fraction": [
+        0.7848463822669267,
+        0.7999705996566469,
+        0.8189347028658027
+      ],
+      "ratio_of_sums": 0.800815024059515,
+      "air_deltaT": [
+        9.14,
+        10.780000000000001
+      ],
+      "liquid_deltaT": [
+        13.05,
+        14.05
+      ],
+      "air_inferred_flow_5_50_95": [
+        14.199353001700558,
+        15.087821208554349,
+        16.034009903340348
+      ],
+      "liquid_inferred_flow_5_50_95": [
+        42.806982757290726,
+        44.48238896267105,
+        46.75788493951669
+      ]
+    }
+  },
+  "faults": {
+    "w": {
+      "active": 263,
+      "fail_unchanged_branch_allocation_one_unit_out": 31,
+      "max_deficit_kW": 260.48494993727854,
+      "max_load_fraction_of_4_units": 0.9346839952617275,
+      "examples": [
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "17",
+          "load": 1351.0899530463603,
+          "capacity_3": 1149.7780919008364
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "18",
+          "load": 1380.7547221369114,
+          "capacity_3": 1151.0061389337632
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "19",
+          "load": 1347.4956926706623,
+          "capacity_3": 1155.055253195913
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "20",
+          "load": 1361.6408905895003,
+          "capacity_3": 1157.5076925364983
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "22",
+          "load": 1232.3952232571617,
+          "capacity_3": 1165.0118190610153
+        },
+        {
+          "case": "hot-dry",
+          "model": "P3-C3-W3",
+          "hour": "17",
+          "load": 1351.0899530463603,
+          "capacity_3": 1149.7780919008364
+        }
+      ]
+    },
+    "d": {
+      "active": 279,
+      "fail_unchanged_branch_allocation_one_unit_out": 177,
+      "max_deficit_kW": 293.71249852475717,
+      "max_load_fraction_of_4_units": 0.9719132299318708,
+      "examples": [
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "0",
+          "load": 1415.911650623937,
+          "capacity_3": 1168.59628513682
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "1",
+          "load": 1397.850384420618,
+          "capacity_3": 1183.4668134616757
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "2",
+          "load": 1358.9951546718469,
+          "capacity_3": 1192.683351598808
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "3",
+          "load": 1431.0452055723235,
+          "capacity_3": 1195.803729782257
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "4",
+          "load": 1429.8169963495927,
+          "capacity_3": 1192.683351598808
+        },
+        {
+          "case": "hot-dry",
+          "model": "P2-C2-W2",
+          "hour": "5",
+          "load": 1431.3201830780122,
+          "capacity_3": 1183.4668134616757
+        }
+      ]
+    }
+  },
+  "airside": {
+    "n": 120,
+    "A1_A4_screen": 32,
+    "H1_screen": 12,
+    "dew_range": [
+      5.286601778581993,
+      15.859871943261126
+    ],
+    "qualification": "Illustrative direct outdoor air plus 1.5K rise, no mixing/humidification, standard pressure; 70% RH case only, site corrosion/ITE-specific limits not included; necessary screen, not feasibility."
+  },
+  "water": [
+    {
+      "cycles": 2,
+      "drift_fraction": 0,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0,
+      "blowdown_m3h": 1.5,
+      "makeup_m3h": 3,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 2,
+      "drift_fraction": 0.001,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0.2,
+      "blowdown_m3h": 1.3,
+      "makeup_m3h": 3,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.7,
+      "water_residual": -5.551115123125783e-17,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 2,
+      "drift_fraction": 0.005,
+      "evap_m3h": 1.5,
+      "drift_m3h": 1,
+      "blowdown_m3h": 0.5,
+      "makeup_m3h": 3,
+      "feasible": true,
+      "consumption_if_drift_lost": 2.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 2,
+      "drift_fraction": 0.02,
+      "evap_m3h": 1.5,
+      "drift_m3h": 4,
+      "blowdown_m3h": -2.5,
+      "makeup_m3h": 3,
+      "feasible": false,
+      "consumption_if_drift_lost": 5.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 3,
+      "drift_fraction": 0,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0,
+      "blowdown_m3h": 0.75,
+      "makeup_m3h": 2.25,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 3,
+      "drift_fraction": 0.001,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0.2,
+      "blowdown_m3h": 0.55,
+      "makeup_m3h": 2.25,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.7,
+      "water_residual": -5.551115123125783e-17,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 3,
+      "drift_fraction": 0.005,
+      "evap_m3h": 1.5,
+      "drift_m3h": 1,
+      "blowdown_m3h": -0.25,
+      "makeup_m3h": 2.25,
+      "feasible": false,
+      "consumption_if_drift_lost": 2.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 3,
+      "drift_fraction": 0.02,
+      "evap_m3h": 1.5,
+      "drift_m3h": 4,
+      "blowdown_m3h": -3.25,
+      "makeup_m3h": 2.25,
+      "feasible": false,
+      "consumption_if_drift_lost": 5.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 4,
+      "drift_fraction": 0,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0,
+      "blowdown_m3h": 0.5,
+      "makeup_m3h": 2,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 4,
+      "drift_fraction": 0.001,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0.2,
+      "blowdown_m3h": 0.3,
+      "makeup_m3h": 2,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.7,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 4,
+      "drift_fraction": 0.005,
+      "evap_m3h": 1.5,
+      "drift_m3h": 1,
+      "blowdown_m3h": -0.5,
+      "makeup_m3h": 2,
+      "feasible": false,
+      "consumption_if_drift_lost": 2.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 4,
+      "drift_fraction": 0.02,
+      "evap_m3h": 1.5,
+      "drift_m3h": 4,
+      "blowdown_m3h": -3.5,
+      "makeup_m3h": 2,
+      "feasible": false,
+      "consumption_if_drift_lost": 5.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 5,
+      "drift_fraction": 0,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0,
+      "blowdown_m3h": 0.375,
+      "makeup_m3h": 1.875,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 5,
+      "drift_fraction": 0.001,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0.2,
+      "blowdown_m3h": 0.175,
+      "makeup_m3h": 1.875,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.7,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 5,
+      "drift_fraction": 0.005,
+      "evap_m3h": 1.5,
+      "drift_m3h": 1,
+      "blowdown_m3h": -0.625,
+      "makeup_m3h": 1.875,
+      "feasible": false,
+      "consumption_if_drift_lost": 2.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 5,
+      "drift_fraction": 0.02,
+      "evap_m3h": 1.5,
+      "drift_m3h": 4,
+      "blowdown_m3h": -3.625,
+      "makeup_m3h": 1.875,
+      "feasible": false,
+      "consumption_if_drift_lost": 5.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 6,
+      "drift_fraction": 0,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0,
+      "blowdown_m3h": 0.3,
+      "makeup_m3h": 1.8,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.5,
+      "water_residual": 5.551115123125783e-17,
+      "solute_residual": 2.220446049250313e-16
+    },
+    {
+      "cycles": 6,
+      "drift_fraction": 0.001,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0.2,
+      "blowdown_m3h": 0.09999999999999998,
+      "makeup_m3h": 1.8,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.7,
+      "water_residual": 5.551115123125783e-17,
+      "solute_residual": 2.220446049250313e-16
+    },
+    {
+      "cycles": 6,
+      "drift_fraction": 0.005,
+      "evap_m3h": 1.5,
+      "drift_m3h": 1,
+      "blowdown_m3h": -0.7,
+      "makeup_m3h": 1.8,
+      "feasible": false,
+      "consumption_if_drift_lost": 2.5,
+      "water_residual": 0,
+      "solute_residual": -2.220446049250313e-16
+    },
+    {
+      "cycles": 6,
+      "drift_fraction": 0.02,
+      "evap_m3h": 1.5,
+      "drift_m3h": 4,
+      "blowdown_m3h": -3.7,
+      "makeup_m3h": 1.7999999999999998,
+      "feasible": false,
+      "consumption_if_drift_lost": 5.5,
+      "water_residual": 0,
+      "solute_residual": 8.881784197001252e-16
+    },
+    {
+      "cycles": 8,
+      "drift_fraction": 0,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0,
+      "blowdown_m3h": 0.21428571428571427,
+      "makeup_m3h": 1.7142857142857142,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.5,
+      "water_residual": -8.326672684688674e-17,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 8,
+      "drift_fraction": 0.001,
+      "evap_m3h": 1.5,
+      "drift_m3h": 0.2,
+      "blowdown_m3h": 0.014285714285714263,
+      "makeup_m3h": 1.7142857142857142,
+      "feasible": true,
+      "consumption_if_drift_lost": 1.7,
+      "water_residual": -8.326672684688674e-17,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 8,
+      "drift_fraction": 0.005,
+      "evap_m3h": 1.5,
+      "drift_m3h": 1,
+      "blowdown_m3h": -0.7857142857142857,
+      "makeup_m3h": 1.7142857142857144,
+      "feasible": false,
+      "consumption_if_drift_lost": 2.5,
+      "water_residual": 0,
+      "solute_residual": 0
+    },
+    {
+      "cycles": 8,
+      "drift_fraction": 0.02,
+      "evap_m3h": 1.5,
+      "drift_m3h": 4,
+      "blowdown_m3h": -3.7857142857142856,
+      "makeup_m3h": 1.7142857142857144,
+      "feasible": false,
+      "consumption_if_drift_lost": 5.5,
+      "water_residual": 0,
+      "solute_residual": -8.881784197001252e-16
+    }
+  ],
+  "cdu": {
+    "vertiv": {
+      "nominal_kW": 1368,
+      "ATD_K": 4,
+      "nominal_flow_Ls": 20,
+      "OEM_external_kPa": 244,
+      "Modelica_external_kPa": 500,
+      "head_difference_pct": 104.91803278688523,
+      "OEM_external_hydraulic_kW": 4.88,
+      "modelica_external_hydraulic_kW": 10,
+      "primary_dp_kPa": 84,
+      "primary_hydraulic_kW": 1.68,
+      "pump2_max_electric_kW": 13.7,
+      "pump3_max_electric_kW": 20.5,
+      "nominal_flow_2pumps": 1200,
+      "max_flow_3pumps": 1800,
+      "primary_dp_basis": "OEM 20% glycol at 27 C; Modelica plant-side water, not directly equivalent"
+    },
+    "google": {
+      "nominal_kW": 2000,
+      "ATD_K": 3,
+      "table_facility_in_C": 26.8,
+      "record_implied_facility_in_C": 42,
+      "table_IT_dp_kPa": [
+        551.581,
+        620.528
+      ],
+      "record_dp_kPa": 827,
+      "table_facility_dp_kPa": [
+        103.421,
+        186.159
+      ],
+      "record_facility_dp_kPa": 80,
+      "reported_electric_kW": 74,
+      "reported_power_ratio": 0.037
+    },
+    "qualification": "Source cross-check, not measured performance; inconsistent operating points are not necessarily errors but must be reconciled before reuse."
+  },
+  "rack": [
+    {
+      "supply_C": 18,
+      "recirculation": 0,
+      "inlet_C": 18,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": true
+    },
+    {
+      "supply_C": 18,
+      "recirculation": 0.1,
+      "inlet_C": 19.333333333333332,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": true
+    },
+    {
+      "supply_C": 18,
+      "recirculation": 0.2,
+      "inlet_C": 21,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": true
+    },
+    {
+      "supply_C": 18,
+      "recirculation": 0.3,
+      "inlet_C": 23.142857142857142,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 18,
+      "recirculation": 0.4,
+      "inlet_C": 26,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 18,
+      "recirculation": 0.5,
+      "inlet_C": 30,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 20,
+      "recirculation": 0,
+      "inlet_C": 20,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": true
+    },
+    {
+      "supply_C": 20,
+      "recirculation": 0.1,
+      "inlet_C": 21.333333333333332,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": true
+    },
+    {
+      "supply_C": 20,
+      "recirculation": 0.2,
+      "inlet_C": 23,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 20,
+      "recirculation": 0.3,
+      "inlet_C": 25.142857142857142,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 20,
+      "recirculation": 0.4,
+      "inlet_C": 28,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 20,
+      "recirculation": 0.5,
+      "inlet_C": 32,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 22,
+      "recirculation": 0,
+      "inlet_C": 22,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": true
+    },
+    {
+      "supply_C": 22,
+      "recirculation": 0.1,
+      "inlet_C": 23.333333333333332,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 22,
+      "recirculation": 0.2,
+      "inlet_C": 25,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 22,
+      "recirculation": 0.3,
+      "inlet_C": 27.142857142857142,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 22,
+      "recirculation": 0.4,
+      "inlet_C": 30,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 22,
+      "recirculation": 0.5,
+      "inlet_C": 34,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 24,
+      "recirculation": 0,
+      "inlet_C": 24,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 24,
+      "recirculation": 0.1,
+      "inlet_C": 25.333333333333332,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 24,
+      "recirculation": 0.2,
+      "inlet_C": 27,
+      "A1_A4_recommended_max_pass": true,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 24,
+      "recirculation": 0.3,
+      "inlet_C": 29.142857142857142,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 24,
+      "recirculation": 0.4,
+      "inlet_C": 32,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    },
+    {
+      "supply_C": 24,
+      "recirculation": 0.5,
+      "inlet_C": 36,
+      "A1_A4_recommended_max_pass": false,
+      "H1_recommended_max_pass": false
+    }
+  ]
+}

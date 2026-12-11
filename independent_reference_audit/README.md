@@ -46,3 +46,8 @@ Future updates should record baseline commit, source provenance and review depth
 ## Cooling-focused validation
 
 [Report](cooling_validation/README.md) · [Component results](cooling_validation/results.json) · [Selected operating decisions](cooling_validation/decision_results.json) · [Source register](cooling_validation/source_review.tsv). 138 provisional catalog chiller points, 45 visually verified dry-cooler ratings, 165 pilot tower records and 240 selected hybrid hours. New flow, HX, glycol and freeze gates; W0 conditional transfer limitations explicitly retained. No canonical modifications or claim of complete empirical validation.
+
+
+## Cooling acceptance-gate campaign II
+
+[Cooling gates report](cooling_gates/README.md) · [22-gate matrix](cooling_gates/gate_matrix.tsv) · [Native results](cooling_gates/native_results.json) · [Extended and mode results](cooling_gates/extended_results.json) · [Staging screens](cooling_gates/staging_results.json) · [Source review](cooling_gates/source_review.tsv). Native synthetic C3 reproduced 75/75; 16-mode enumeration matches reduction. Scope-limited green only; physical measurement gates remain open. No canonical changes.
