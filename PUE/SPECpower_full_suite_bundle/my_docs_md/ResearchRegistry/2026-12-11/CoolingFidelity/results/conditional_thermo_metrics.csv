@@ -1,0 +1,10 @@
+dataset,model,n,COP_WAPE_pct,power_WAPE_pct
+Daikin,C-Thermo full-load reduced,38,2.6060035211345767,2.6402218137130324
+Gree,C-Thermo full-load reduced,94,4.154499733272081,3.842807758928924
+Gree,Gordon-Ng simplified conditional,94,2.985041581938048,2.78287611964713
+Multistack_R134a,C-Thermo full-load reduced,30,2.001310464822316,2.074520914173631
+Multistack_R134a,Gordon-Ng simplified conditional,30,1.339002513124194,1.378649700463651
+Multistack_R407C,C-Thermo full-load reduced,30,2.725289083429009,2.8161336984471603
+Multistack_R407C,Gordon-Ng simplified conditional,30,1.8039152238155958,1.8833411711041148
+TICA,C-Thermo full-load reduced,78,8.478026799631472,7.774168193552898
+Trane,C-Thermo full-load reduced,4,2.975791150464727,2.8439674585291077

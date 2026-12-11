@@ -1,0 +1,8 @@
+dataset,all_points,common_support_points,CHWS_levels,sink_levels
+Daikin,30,25,5,5
+Gree,63,28,4,7
+Multistack_R134a,25,12,3,4
+Multistack_R407C,25,12,3,4
+TICA,54,8,2,4
+Trane,8,8,2,4
+Zhang_York,20,5,1,5

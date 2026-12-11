@@ -1,5 +1,7 @@
 # Reduced cooling model register — 2026-12-11
 
+**Executed benchmark:** [C/E predictive and sensitivity fidelity, curve comparisons and capacity-boundary tests](CoolingFidelity/SNAPSHOT.md). See [numerical report](CoolingFidelity/REPORT.md) and [reproduction protocol](CoolingFidelity/README.md). Results do not establish full empirical EIR validation or common-reference operational regret.
+
 **Current refinement:** [Explicit C/E formulas, capacity-factor options, analytical sensitivities, literature equations and numerical assessment](COOLING_FORMULAS_AND_SENSITIVITIES.md). This linked appendix governs the capacity/EIR coupling and fixed-flow comparison. Capacity options remain inside C and E, not separate model families.
 
 ## Scope and status

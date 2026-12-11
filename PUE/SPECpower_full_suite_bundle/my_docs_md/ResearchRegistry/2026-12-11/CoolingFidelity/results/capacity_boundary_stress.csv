@@ -1,0 +1,76 @@
+dataset,model,n,eligible,false_feasible_pct_at_105pct_true_capacity,false_infeasible_pct_at_95pct_true_capacity
+Daikin,C1 gain-fit,38,38,31.57894736842105,34.21052631578947
+Daikin,C2 gain-fit,38,38,31.57894736842105,34.21052631578947
+Daikin,C3 fixed-anchor CAPFT gain-fit,38,38,0.0,0.0
+Daikin,C3 legacy CAPFT gain-fit,38,38,23.684210526315788,21.052631578947366
+Daikin,C4 local map,38,38,0.0,0.0
+Daikin,COMNET reciprocating gain-fit,38,38,0.0,0.0
+Daikin,COMNET screw gain-fit,38,38,0.0,0.0
+Daikin,COMNET scroll gain-fit,38,38,0.0,0.0
+Daikin,E+ McQuay gain-fit,35,38,2.857142857142857,0.0
+Daikin,E+ Trane gain-fit,35,38,0.0,0.0
+Daikin,E+ York gain-fit,38,38,34.21052631578947,13.157894736842104
+Daikin,Fit 0,38,38,31.57894736842105,34.21052631578947
+Daikin,Fit 1,38,38,0.0,0.0
+Daikin,Fit 2,38,38,0.0,0.0
+Daikin,Fit 3,38,38,0.0,0.0
+Gree,C1 gain-fit,94,94,44.680851063829785,29.78723404255319
+Gree,C2 gain-fit,94,94,44.680851063829785,29.78723404255319
+Gree,C3 fixed-anchor CAPFT gain-fit,48,94,35.41666666666667,25.0
+Gree,C3 legacy CAPFT gain-fit,48,94,33.33333333333333,31.25
+Gree,C4 local map,94,94,0.0,0.0
+Gree,E+ York vanes gain-fit,48,94,39.58333333333333,25.0
+Gree,Fit 0,94,94,44.680851063829785,29.78723404255319
+Gree,Fit 1,94,94,0.0,0.0
+Gree,Fit 2,94,94,0.0,0.0
+Gree,Fit 3,94,94,0.0,0.0
+Multistack_R134a,C1 gain-fit,30,30,40.0,30.0
+Multistack_R134a,C2 gain-fit,30,30,40.0,30.0
+Multistack_R134a,C3 fixed-anchor CAPFT gain-fit,17,30,11.76470588235294,35.294117647058826
+Multistack_R134a,C3 legacy CAPFT gain-fit,17,30,11.76470588235294,41.17647058823529
+Multistack_R134a,C4 local map,30,30,0.0,0.0
+Multistack_R134a,E+ York vanes gain-fit,17,30,23.52941176470588,41.17647058823529
+Multistack_R134a,Fit 0,30,30,40.0,30.0
+Multistack_R134a,Fit 1,30,30,0.0,0.0
+Multistack_R134a,Fit 2,30,30,0.0,0.0
+Multistack_R134a,Fit 3,30,30,0.0,0.0
+Multistack_R407C,C1 gain-fit,30,30,40.0,30.0
+Multistack_R407C,C2 gain-fit,30,30,40.0,30.0
+Multistack_R407C,C3 fixed-anchor CAPFT gain-fit,17,30,11.76470588235294,35.294117647058826
+Multistack_R407C,C3 legacy CAPFT gain-fit,17,30,11.76470588235294,41.17647058823529
+Multistack_R407C,C4 local map,30,30,0.0,0.0
+Multistack_R407C,E+ York vanes gain-fit,17,30,23.52941176470588,35.294117647058826
+Multistack_R407C,Fit 0,30,30,40.0,30.0
+Multistack_R407C,Fit 1,30,30,0.0,0.0
+Multistack_R407C,Fit 2,30,30,0.0,0.0
+Multistack_R407C,Fit 3,30,30,0.0,0.0
+TICA,C1 gain-fit,78,78,30.76923076923077,39.743589743589745
+TICA,C2 gain-fit,78,78,30.76923076923077,39.743589743589745
+TICA,C3 fixed-anchor CAPFT gain-fit,32,78,3.125,6.25
+TICA,C3 legacy CAPFT gain-fit,32,78,18.75,40.625
+TICA,C4 local map,78,78,0.0,0.0
+TICA,COMNET reciprocating gain-fit,52,78,15.384615384615385,48.07692307692308
+TICA,COMNET screw gain-fit,52,78,9.615384615384617,1.9230769230769231
+TICA,COMNET scroll gain-fit,52,78,9.615384615384617,0.0
+TICA,E+ McQuay gain-fit,16,78,0.0,0.0
+TICA,E+ Trane gain-fit,30,78,3.3333333333333335,0.0
+TICA,E+ York gain-fit,22,78,36.36363636363637,9.090909090909092
+TICA,Fit 0,78,78,30.76923076923077,39.743589743589745
+TICA,Fit 1,78,78,6.41025641025641,16.666666666666664
+TICA,Fit 2,78,78,0.0,0.0
+TICA,Fit 3,78,78,0.0,0.0
+Trane,C1 gain-fit,4,4,25.0,25.0
+Trane,C2 gain-fit,4,4,25.0,25.0
+Trane,C3 fixed-anchor CAPFT gain-fit,4,4,0.0,0.0
+Trane,C3 legacy CAPFT gain-fit,4,4,0.0,0.0
+Trane,C4 local map,4,4,0.0,0.0
+Trane,COMNET reciprocating gain-fit,4,4,0.0,0.0
+Trane,COMNET screw gain-fit,4,4,0.0,0.0
+Trane,COMNET scroll gain-fit,4,4,0.0,0.0
+Trane,E+ McQuay gain-fit,4,4,0.0,0.0
+Trane,E+ Trane gain-fit,4,4,0.0,0.0
+Trane,E+ York gain-fit,4,4,50.0,0.0
+Trane,Fit 0,4,4,25.0,25.0
+Trane,Fit 1,4,4,0.0,0.0
+Trane,Fit 2,0,4,,
+Trane,Fit 3,0,4,,
