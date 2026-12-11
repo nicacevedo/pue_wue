@@ -1,0 +1,3 @@
+model,model_id,design_approach_C,min_default_approach_C,max_default_approach_C,root_in_valid_flow_ratio,design_approach_in_domain
+YorkCalc,E-YorkCalc,12,4.047349117900884,7.50845585259111,False,True
+CoolTools,E-CoolTools,12,4.181503891642845,7.655595858527509,False,False

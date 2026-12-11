@@ -1,0 +1,9 @@
+model,model_id,D_interval_K,observed_D_secant_kW_per_K,predicted_along_two_actual_states_secant
+Capacity poly 1,E-Cap-Lin,0.3233334300000052,7.92289533566464,3.704566355857609
+Capacity poly 2,E-Cap-Quad,0.3233334300000052,7.92289533566464,4.223852062102818
+Capacity poly 3,E-Cap-Cubic,0.3233334300000052,7.92289533566464,3.6994037140797738
+Constant capacity screened,E-Cap-Constant,0.3233334300000052,7.92289533566464,0.0
+Constant effectiveness,E6-ConstantEffectiveness,0.3233334300000052,7.92289533566464,2.777699366656573
+Crossflow NTU fitted airflow proxy,E7-NTU (airflow proxy),0.3233334300000052,7.92289533566464,10.659596629222438
+E5 fixed approach,E5-Approach,0.3233334300000052,7.92289533566464,0.0
+Variable-flow conductance (prior),E6-VariableFlow (proxy),0.3233334300000052,7.92289533566464,10.529093414936888

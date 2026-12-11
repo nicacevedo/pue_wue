@@ -1,0 +1,29 @@
+# Corrected presentation — C/E cooling fidelity
+
+## Scope
+This is a presentation-only follow-up to the benchmark committed at `6179ba865dd017deaadf98fdf5785719833183af`. It keeps C (chiller COP) and E (economizer EIR) distinct, with capacity options inside each family. Existing held-out scores, inputs, source model equations, and canonical simulator are unchanged. Run the original README pipeline, then `python presentation_v2.py`. The corrected results are under `presentation_v2/`. `gallery_standalone.html` is self-contained; `gallery.html` uses relative image files. Historical plots in `plots/` are preserved for provenance but superseded for presentation. All original per-observation and aggregate outcomes in `results/` remain included in the downloadable archive.
+
+## Corrections and verification
+- Standardized C-/E- labels, split C-Dry, C-Wet, E-Dry and E-Wet. Native and target-calibrated model curves are separate. The same dataset, fixed conditions and colors apply within each mapping/sensitivity pair.
+- The initial corrected plot script (not committed) accidentally reused the York vanes PLR coefficients for C3 and replaced the original local power map and C-Thermo fit with different formulas. This version imports the *actual scored functions* from `extra.py`, checks distinct C3/York curves and all full-load anchors. The old intermediate correction must not be used.
+- The initial corrected gallery indexed only six figures, even after later generation of additional files. This version generates a manifest and embeds every paired figure. Checks: 117 paired figures (42 C-Dry, 58 C-Wet, 6 E-Dry, 4 E-Wet, 7 supplementary), 264 CSV files in `presentation_v2/tables/`; manifest matches PNG files and standalone HTML has 117 embedded PNGs. These are counts of outputs, not independent validation experiments. Representative figures were visually inspected, not every plot pixel-by-pixel.
+- `plot_support.csv` records each attempted curve's finite sample coverage; entire missing curves explicitly listed in captions. No unsupported literature extrapolation is scored or presented as validated. Some models produce no supported curve at a warm-water fixed knot. Native domain restrictions, model-specific sample support, shared-test-only and strict shared training/testing protocols remain separate. `plot_values.csv` preserves mapping and derivative samples.
+- Local sensitivities are **centered numerical derivatives of the original model functions** (step 1e-4 K or 1e-6 PLR), not a claim of new analytical derivative implementations. Abrupt one-sided slope discrepancies are masked at sampled points, not a guarantee of all discontinuity detection. Circles in the derivative panels are data interval secants, not exact infinitesimal slopes. Descriptive curves use all observations; held-out performance remains the original CSV scores. In C plot tables the `C-Constant` direct fit and calibrated C1 duplicate one another; capacity constant choices similarly overlap. Inverse constant is retained in metrics but not plotted as a separate curve. No new fit/validation campaign or system optimization is claimed.
+- In wet/dry plots, “wet chiller” means water-cooled condenser with ECWT, not a cooling tower/economizer. EnergyPlus appears under C for chiller references and under E only for economizer components. SOLhycool and Almería plot thermal component duty, not independently measured available nameplate capacity or complete economizer EIR. SOLhycool scenarios show P0=1 kW divided by thermal duty, never measured EIR; only two same-date near-matched control states. Almería near-matched data scatter does not identify partial derivatives; no observed secant markers are fabricated. The reduced Merkel comparator is a separate admitted 51-state calibration; no exact fixed-input observation at its illustrative slice.
+
+## What remains unavailable / deliberately separated
+| Area | Status |
+|---|---|
+| C-Dry and most C-Wet PLR data | Full-load catalog ratings cannot identify PLR. Historical hypotheses retained, not scored as validated curves. Zhang/York separate normalized PLR series is not a joint temperature-load map. |
+| C-Thermo and C-Gordon-Ng at full load | Conditional known-Q comparisons and secants retained in original results; not independent temperature-only mapping curves in revised gallery. |
+| C-WaterSplit / C-Wang | Supplementary conditional hypotheses, not comparable held-out scores because of assumed WB and nominal load basis. |
+| C-Chan-Yu / C-ASHRAE 205 | Source-specific formulation or compatible equipment map unavailable. |
+| RP1043 | Previous laboratory results retained in original report; raw workbooks unavailable, no new curves or partial derivative scores. |
+| E1–E4 direct EIR fits / E8 equipment map | No isolated branch electrical data, no validated fit or slope errors. Dry assumed-power scenarios use capacity options; not measured EIR models. |
+| E-EnergyPlus FluidCooler / E-Modelica | NTU physics represented by fitted proxy, not independent native tool execution. |
+| E-Braun / E-YorkCalc / E-CoolTools | Fixed-flow Braun calibration unavailable; default YorkCalc/CoolTools fail design admission; no claimed calibrated predictions. |
+| E-Wet complete EIR | Missing tower auxiliary electricity and intermediate HX closure. |
+| Operational regret | Original capacity boundary stress results retained; no new common-reference optimal decision experiment. |
+
+## Findings unchanged
+Use the original REPORT.md and results CSVs. Catalog interpolation performance is equipment-specific. Good COP prediction does not ensure slope fidelity. For E, thermal response and control dependence are supported more strongly than complete EIR accuracy. The current benchmark cannot establish a universal best model. Existing strict shared-domain results may be very sparse, so counts and coverage must accompany scores. No change to simulator, P/W/IW models, or original input/results.

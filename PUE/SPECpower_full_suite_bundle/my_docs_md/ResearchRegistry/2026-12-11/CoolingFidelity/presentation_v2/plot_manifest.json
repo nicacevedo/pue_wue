@@ -1,0 +1,938 @@
+[
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Dry · TICA · COP vs CHWS",
+    "note": "family calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Dry · TICA · COP vs CHWS",
+    "note": "inverse COP | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Dry · TICA · COP vs CHWS",
+    "note": "literature calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_CHWS_C_native.png",
+    "title": "C-Dry · TICA · COP vs CHWS",
+    "note": "native | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "TICA",
+    "file": "Supplement__TICA__conditional_CHWS_C.png",
+    "title": "C-Dry · TICA · conditional literature hypotheses",
+    "note": "DB = 35°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_family_calibrated.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_inverse_COP.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "inverse COP | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_literature_calibrated.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_native.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "native | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "TICA",
+    "file": "Supplement__TICA__conditional_sink_C.png",
+    "title": "C-Dry · TICA · conditional literature hypotheses",
+    "note": "CHWS = 7°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_warm_family_calibrated.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_warm_inverse_COP.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "inverse COP | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_warm_literature_calibrated.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__COP_sink_C_warm_native.png",
+    "title": "C-Dry · TICA · COP vs DB",
+    "note": "native | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "TICA",
+    "file": "Supplement__TICA__conditional_sink_C_warm.png",
+    "title": "C-Dry · TICA · conditional literature hypotheses",
+    "note": "CHWS = 12°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__capacity_kW_CHWS_C_family_calibrated.png",
+    "title": "C-Dry · TICA · Available capacity vs CHWS",
+    "note": "family calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__capacity_kW_CHWS_C_literature_calibrated.png",
+    "title": "C-Dry · TICA · Available capacity vs CHWS",
+    "note": "literature calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__capacity_kW_sink_C_family_calibrated.png",
+    "title": "C-Dry · TICA · Available capacity vs DB",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__capacity_kW_sink_C_literature_calibrated.png",
+    "title": "C-Dry · TICA · Available capacity vs DB",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__capacity_kW_sink_C_warm_family_calibrated.png",
+    "title": "C-Dry · TICA · Available capacity vs DB",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "TICA",
+    "file": "C-Dry__TICA__capacity_kW_sink_C_warm_literature_calibrated.png",
+    "title": "C-Dry · TICA · Available capacity vs DB",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Dry · Trane · COP vs CHWS",
+    "note": "family calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Dry · Trane · COP vs CHWS",
+    "note": "inverse COP | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Dry · Trane · COP vs CHWS",
+    "note": "literature calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_CHWS_C_native.png",
+    "title": "C-Dry · Trane · COP vs CHWS",
+    "note": "native | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "Trane",
+    "file": "Supplement__Trane__conditional_CHWS_C.png",
+    "title": "C-Dry · Trane · conditional literature hypotheses",
+    "note": "DB = 35°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_sink_C_family_calibrated.png",
+    "title": "C-Dry · Trane · COP vs DB",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_sink_C_inverse_COP.png",
+    "title": "C-Dry · Trane · COP vs DB",
+    "note": "inverse COP | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_sink_C_literature_calibrated.png",
+    "title": "C-Dry · Trane · COP vs DB",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__COP_sink_C_native.png",
+    "title": "C-Dry · Trane · COP vs DB",
+    "note": "native | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "Trane",
+    "file": "Supplement__Trane__conditional_sink_C.png",
+    "title": "C-Dry · Trane · conditional literature hypotheses",
+    "note": "CHWS = 7°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__capacity_kW_CHWS_C_family_calibrated.png",
+    "title": "C-Dry · Trane · Available capacity vs CHWS",
+    "note": "family calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__capacity_kW_CHWS_C_literature_calibrated.png",
+    "title": "C-Dry · Trane · Available capacity vs CHWS",
+    "note": "literature calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__capacity_kW_sink_C_family_calibrated.png",
+    "title": "C-Dry · Trane · Available capacity vs DB",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Trane",
+    "file": "C-Dry__Trane__capacity_kW_sink_C_literature_calibrated.png",
+    "title": "C-Dry · Trane · Available capacity vs DB",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Dry · Daikin · COP vs CHWS",
+    "note": "family calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Dry · Daikin · COP vs CHWS",
+    "note": "inverse COP | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Dry · Daikin · COP vs CHWS",
+    "note": "literature calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_CHWS_C_native.png",
+    "title": "C-Dry · Daikin · COP vs CHWS",
+    "note": "native | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "Daikin",
+    "file": "Supplement__Daikin__conditional_CHWS_C.png",
+    "title": "C-Dry · Daikin · conditional literature hypotheses",
+    "note": "DB = 35°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_sink_C_family_calibrated.png",
+    "title": "C-Dry · Daikin · COP vs DB",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_sink_C_inverse_COP.png",
+    "title": "C-Dry · Daikin · COP vs DB",
+    "note": "inverse COP | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_sink_C_literature_calibrated.png",
+    "title": "C-Dry · Daikin · COP vs DB",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__COP_sink_C_native.png",
+    "title": "C-Dry · Daikin · COP vs DB",
+    "note": "native | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "Supplement",
+    "dataset": "Daikin",
+    "file": "Supplement__Daikin__conditional_sink_C.png",
+    "title": "C-Dry · Daikin · conditional literature hypotheses",
+    "note": "CHWS = 7°C | nominal/full-load assumptions | Unscored: WaterSplit uses assumed WB; Wang uses nominal 510 kW. Different load/temperature basis.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__capacity_kW_CHWS_C_family_calibrated.png",
+    "title": "C-Dry · Daikin · Available capacity vs CHWS",
+    "note": "family calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__capacity_kW_CHWS_C_literature_calibrated.png",
+    "title": "C-Dry · Daikin · Available capacity vs CHWS",
+    "note": "literature calibrated | DB = 35°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__capacity_kW_sink_C_family_calibrated.png",
+    "title": "C-Dry · Daikin · Available capacity vs DB",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Dry",
+    "dataset": "Daikin",
+    "file": "C-Dry__Daikin__capacity_kW_sink_C_literature_calibrated.png",
+    "title": "C-Dry · Daikin · Available capacity vs DB",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Gree · COP vs CHWS",
+    "note": "family calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Wet · Gree · COP vs CHWS",
+    "note": "inverse COP | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Gree · COP vs CHWS",
+    "note": "literature calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_CHWS_C_native.png",
+    "title": "C-Wet · Gree · COP vs CHWS",
+    "note": "native | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_sink_C_family_calibrated.png",
+    "title": "C-Wet · Gree · COP vs ECWT",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_sink_C_inverse_COP.png",
+    "title": "C-Wet · Gree · COP vs ECWT",
+    "note": "inverse COP | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Gree · COP vs ECWT",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__COP_sink_C_native.png",
+    "title": "C-Wet · Gree · COP vs ECWT",
+    "note": "native | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__capacity_kW_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Gree · Available capacity vs CHWS",
+    "note": "family calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__capacity_kW_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Gree · Available capacity vs CHWS",
+    "note": "literature calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__capacity_kW_sink_C_family_calibrated.png",
+    "title": "C-Wet · Gree · Available capacity vs ECWT",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Gree",
+    "file": "C-Wet__Gree__capacity_kW_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Gree · Available capacity vs ECWT",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R407C · COP vs CHWS",
+    "note": "family calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Wet · Multistack R407C · COP vs CHWS",
+    "note": "inverse COP | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R407C · COP vs CHWS",
+    "note": "literature calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_CHWS_C_native.png",
+    "title": "C-Wet · Multistack R407C · COP vs CHWS",
+    "note": "native | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_inverse_COP.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "inverse COP | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_native.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "native | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_warm_family_calibrated.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_warm_inverse_COP.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "inverse COP | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_warm_literature_calibrated.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__COP_sink_C_warm_native.png",
+    "title": "C-Wet · Multistack R407C · COP vs ECWT",
+    "note": "native | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__capacity_kW_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R407C · Available capacity vs CHWS",
+    "note": "family calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__capacity_kW_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R407C · Available capacity vs CHWS",
+    "note": "literature calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__capacity_kW_sink_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R407C · Available capacity vs ECWT",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__capacity_kW_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R407C · Available capacity vs ECWT",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__capacity_kW_sink_C_warm_family_calibrated.png",
+    "title": "C-Wet · Multistack R407C · Available capacity vs ECWT",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R407C",
+    "file": "C-Wet__Multistack_R407C__capacity_kW_sink_C_warm_literature_calibrated.png",
+    "title": "C-Wet · Multistack R407C · Available capacity vs ECWT",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R134a · COP vs CHWS",
+    "note": "family calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Wet · Multistack R134a · COP vs CHWS",
+    "note": "inverse COP | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R134a · COP vs CHWS",
+    "note": "literature calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_CHWS_C_native.png",
+    "title": "C-Wet · Multistack R134a · COP vs CHWS",
+    "note": "native | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_inverse_COP.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "inverse COP | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_native.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "native | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_warm_family_calibrated.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_warm_inverse_COP.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "inverse COP | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_warm_literature_calibrated.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__COP_sink_C_warm_native.png",
+    "title": "C-Wet · Multistack R134a · COP vs ECWT",
+    "note": "native | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__capacity_kW_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R134a · Available capacity vs CHWS",
+    "note": "family calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__capacity_kW_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R134a · Available capacity vs CHWS",
+    "note": "literature calibrated | ECWT = 30°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__capacity_kW_sink_C_family_calibrated.png",
+    "title": "C-Wet · Multistack R134a · Available capacity vs ECWT",
+    "note": "family calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__capacity_kW_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Multistack R134a · Available capacity vs ECWT",
+    "note": "literature calibrated | CHWS = 7°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__capacity_kW_sink_C_warm_family_calibrated.png",
+    "title": "C-Wet · Multistack R134a · Available capacity vs ECWT",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Multistack_R134a",
+    "file": "C-Wet__Multistack_R134a__capacity_kW_sink_C_warm_literature_calibrated.png",
+    "title": "C-Wet · Multistack R134a · Available capacity vs ECWT",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_CHWS_C_family_calibrated.png",
+    "title": "C-Wet · Zhang York · COP vs CHWS",
+    "note": "family calibrated | ECWT = 28°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_CHWS_C_inverse_COP.png",
+    "title": "C-Wet · Zhang York · COP vs CHWS",
+    "note": "inverse COP | ECWT = 28°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_CHWS_C_literature_calibrated.png",
+    "title": "C-Wet · Zhang York · COP vs CHWS",
+    "note": "literature calibrated | ECWT = 28°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_CHWS_C_native.png",
+    "title": "C-Wet · Zhang York · COP vs CHWS",
+    "note": "native | ECWT = 28°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_sink_C_family_calibrated.png",
+    "title": "C-Wet · Zhang York · COP vs ECWT",
+    "note": "family calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored. C-Constant fit overlaps calibrated C1.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_sink_C_inverse_COP.png",
+    "title": "C-Wet · Zhang York · COP vs ECWT",
+    "note": "inverse COP | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_sink_C_literature_calibrated.png",
+    "title": "C-Wet · Zhang York · COP vs ECWT",
+    "note": "literature calibrated | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__COP_sink_C_native.png",
+    "title": "C-Wet · Zhang York · COP vs ECWT",
+    "note": "native | CHWS = 12°C | PLR = 1 | Descriptive full-data fits; held-out errors are in tables. Native limits masked; no unsupported extrapolation scored.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__PLR_direct_and_literature.png",
+    "title": "C-Wet · Zhang/York · normalized COP vs PLR",
+    "note": "Separate published PLR ratings; temperature conditions not established as 7/28°C | Descriptive all-rating fits. PLR-only C-Thermo is a constrained power polynomial; map interpolates power fraction.",
+    "scenario": false
+  },
+  {
+    "section": "C-Wet",
+    "dataset": "Zhang_York",
+    "file": "C-Wet__Zhang_York__PLR_inverse_and_literature.png",
+    "title": "C-Wet · Zhang/York · normalized COP vs PLR",
+    "note": "Separate published PLR ratings; temperature conditions not established as 7/28°C | Descriptive all-rating fits. PLR-only C-Thermo is a constrained power polynomial; map interpolates power fraction.",
+    "scenario": false
+  },
+  {
+    "section": "E-Dry",
+    "dataset": "SOLhycool",
+    "file": "E-Dry__SOLhycool__capacity_D.png",
+    "title": "E-Dry · SOLhycool · dry heat rejection",
+    "note": "Fan = 100%, water flow = 14 m³/h | D = Tin − DB | Same-date controls approximately matched only; no independent partial derivative or branch EIR validation.",
+    "scenario": false
+  },
+  {
+    "section": "E-Dry",
+    "dataset": "SOLhycool",
+    "file": "E-Dry__SOLhycool__EIR_scenario_D.png",
+    "title": "E-Dry · SOLhycool · assumed-power EIR scenario",
+    "note": "Assume incremental P0 = 1 kW; fan = 100%, flow = 14 m³/h | D = Tin − DB | Not measured EIR. Derived 1/Q at fixed active power; no measured branch electrical boundary.",
+    "scenario": true
+  },
+  {
+    "section": "E-Dry",
+    "dataset": "SOLhycool",
+    "file": "E-Dry__SOLhycool__capacity_DB.png",
+    "title": "E-Dry · SOLhycool · dry heat rejection",
+    "note": "Fan = 100%, water flow = 14 m³/h | Tin = 34.81°C | Same-date controls approximately matched only; no independent partial derivative or branch EIR validation.",
+    "scenario": false
+  },
+  {
+    "section": "E-Dry",
+    "dataset": "SOLhycool",
+    "file": "E-Dry__SOLhycool__EIR_scenario_DB.png",
+    "title": "E-Dry · SOLhycool · assumed-power EIR scenario",
+    "note": "Assume incremental P0 = 1 kW; fan = 100%, flow = 14 m³/h | Tin = 34.81°C | Not measured EIR. Derived 1/Q at fixed active power; no measured branch electrical boundary.",
+    "scenario": true
+  },
+  {
+    "section": "E-Dry",
+    "dataset": "SOLhycool",
+    "file": "E-Dry__SOLhycool__capacity_Tin.png",
+    "title": "E-Dry · SOLhycool · dry heat rejection",
+    "note": "Fan = 100%, water flow = 14 m³/h | DB = 27.80°C | Same-date controls approximately matched only; no independent partial derivative or branch EIR validation.",
+    "scenario": false
+  },
+  {
+    "section": "E-Dry",
+    "dataset": "SOLhycool",
+    "file": "E-Dry__SOLhycool__EIR_scenario_Tin.png",
+    "title": "E-Dry · SOLhycool · assumed-power EIR scenario",
+    "note": "Assume incremental P0 = 1 kW; fan = 100%, flow = 14 m³/h | DB = 27.80°C | Not measured EIR. Derived 1/Q at fixed active power; no measured branch electrical boundary.",
+    "scenario": true
+  },
+  {
+    "section": "E-Wet",
+    "dataset": "Almeria",
+    "file": "E-Wet__Almeria__component_WB.png",
+    "title": "E-Wet · Almería · tower component heat rejection",
+    "note": "Fan = 21%, water flow = 12 m³/h | Tin = 38°C | No exact fixed-control observed slope; scatter is not a measured partial derivative. No HX or electrical boundary.",
+    "scenario": false
+  },
+  {
+    "section": "E-Wet",
+    "dataset": "Almeria",
+    "file": "E-Wet__Almeria__component_Tin.png",
+    "title": "E-Wet · Almería · tower component heat rejection",
+    "note": "Fan = 21%, water flow = 12 m³/h | WB = 12.06°C | No exact fixed-control observed slope; scatter is not a measured partial derivative. No HX or electrical boundary.",
+    "scenario": false
+  },
+  {
+    "section": "E-Wet",
+    "dataset": "Almeria",
+    "file": "E-Wet__Almeria__Merkel_WB.png",
+    "title": "E-Wet · Almería · literature thermal component",
+    "note": "Fan = 39.6%, flow = 18.00 m³/h | Tin = 37.88°C | Model-only conditional slice; no exact matching observations. Reduced Merkel vs proxy calibrated on 51 admitted states.",
+    "scenario": false
+  },
+  {
+    "section": "E-Wet",
+    "dataset": "Almeria",
+    "file": "E-Wet__Almeria__Merkel_Tin.png",
+    "title": "E-Wet · Almería · literature thermal component",
+    "note": "Fan = 39.6%, flow = 18.00 m³/h | WB = 18.31°C | Model-only conditional slice; no exact matching observations. Reduced Merkel vs proxy calibrated on 51 admitted states.",
+    "scenario": false
+  }
+]

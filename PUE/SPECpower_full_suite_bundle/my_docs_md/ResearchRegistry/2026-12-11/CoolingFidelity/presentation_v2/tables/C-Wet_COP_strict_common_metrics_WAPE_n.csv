@@ -1,0 +1,18 @@
+model_id,Gree,Multistack_R134a,Multistack_R407C,Zhang_York
+C-Constant,34.0,10.0,10.0,3.0
+C-Cubic,20.0,0.0,0.0,0.0
+C-EnergyPlus-York-Vanes [calibrated],34.0,10.0,10.0,3.0
+C-EnergyPlus-York-Vanes [native],34.0,10.0,10.0,3.0
+C-InvConstant,34.0,10.0,10.0,3.0
+C-InvCubic,20.0,0.0,0.0,0.0
+C-InvLin,34.0,10.0,10.0,0.0
+C-InvQuad,34.0,6.0,6.0,0.0
+C-Lin,34.0,10.0,10.0,0.0
+C-Quad,34.0,6.0,6.0,0.0
+C1 [calibrated],34.0,10.0,10.0,3.0
+C1 [native],34.0,10.0,10.0,3.0
+C2 [calibrated],34.0,10.0,10.0,3.0
+C2 [native],34.0,10.0,10.0,3.0
+C3 [calibrated],34.0,10.0,10.0,3.0
+C3 [native],34.0,10.0,10.0,3.0
+C4-Map,34.0,10.0,10.0,

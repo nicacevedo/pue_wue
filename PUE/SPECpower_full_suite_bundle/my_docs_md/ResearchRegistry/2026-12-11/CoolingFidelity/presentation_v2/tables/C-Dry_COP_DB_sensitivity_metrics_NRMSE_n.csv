@@ -1,0 +1,28 @@
+model_id,TICA,Daikin,Trane
+C-COMNET-Reciprocating [calibrated],28.0,24.0,6.0
+C-COMNET-Reciprocating [native],28.0,24.0,6.0
+C-COMNET-Screw [calibrated],28.0,24.0,6.0
+C-COMNET-Screw [native],28.0,24.0,6.0
+C-COMNET-Scroll [calibrated],28.0,24.0,6.0
+C-COMNET-Scroll [native],28.0,24.0,6.0
+C-Constant,48.0,24.0,6.0
+C-Cubic,48.0,24.0,0.0
+C-EnergyPlus-McQuay [calibrated],6.0,20.0,6.0
+C-EnergyPlus-McQuay [native],6.0,20.0,6.0
+C-EnergyPlus-Trane [calibrated],14.0,20.0,6.0
+C-EnergyPlus-Trane [native],14.0,20.0,6.0
+C-EnergyPlus-York [calibrated],12.0,24.0,6.0
+C-EnergyPlus-York [native],12.0,24.0,6.0
+C-InvConstant,48.0,24.0,6.0
+C-InvCubic,48.0,24.0,0.0
+C-InvLin,48.0,24.0,6.0
+C-InvQuad,48.0,24.0,0.0
+C-Lin,48.0,24.0,6.0
+C-Quad,48.0,24.0,0.0
+C1 [calibrated],48.0,24.0,6.0
+C1 [native],48.0,24.0,6.0
+C2 [calibrated],48.0,24.0,6.0
+C2 [native],48.0,24.0,6.0
+C3 [calibrated],18.0,24.0,6.0
+C3 [native],18.0,24.0,6.0
+C4-Map,44.0,20.0,2.0

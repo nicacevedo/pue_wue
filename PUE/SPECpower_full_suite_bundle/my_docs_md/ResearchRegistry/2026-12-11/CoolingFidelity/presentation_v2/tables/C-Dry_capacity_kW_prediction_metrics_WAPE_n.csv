@@ -1,0 +1,16 @@
+model_id,TICA,Daikin,Trane
+C-COMNET-Reciprocating [calibrated],52.0,38.0,4.0
+C-COMNET-Screw [calibrated],52.0,38.0,4.0
+C-COMNET-Scroll [calibrated],52.0,38.0,4.0
+C-Cap-Constant,78.0,38.0,4.0
+C-Cap-Cubic,78.0,38.0,0.0
+C-Cap-Lin,78.0,38.0,4.0
+C-Cap-Quad,78.0,38.0,0.0
+C-EnergyPlus-McQuay [calibrated],16.0,35.0,4.0
+C-EnergyPlus-Trane [calibrated],30.0,35.0,4.0
+C-EnergyPlus-York [calibrated],22.0,38.0,4.0
+C1 (constant capacity) [calibrated],78.0,38.0,4.0
+C2 (constant capacity) [calibrated],78.0,38.0,4.0
+C3 (fixed-anchor CAPFT) [calibrated],32.0,38.0,4.0
+C3 (legacy CAPFT) [calibrated],32.0,38.0,4.0
+C4-Map,78.0,38.0,4.0

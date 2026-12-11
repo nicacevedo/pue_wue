@@ -1,0 +1,28 @@
+model_id,TICA,Daikin,Trane
+C-COMNET-Reciprocating [calibrated],6,20,6
+C-COMNET-Reciprocating [native],6,20,6
+C-COMNET-Screw [calibrated],6,20,6
+C-COMNET-Screw [native],6,20,6
+C-COMNET-Scroll [calibrated],6,20,6
+C-COMNET-Scroll [native],6,20,6
+C-Constant,6,20,6
+C-Cubic,0,20,0
+C-EnergyPlus-McQuay [calibrated],6,20,6
+C-EnergyPlus-McQuay [native],6,20,6
+C-EnergyPlus-Trane [calibrated],6,20,6
+C-EnergyPlus-Trane [native],6,20,6
+C-EnergyPlus-York [calibrated],6,20,6
+C-EnergyPlus-York [native],6,20,6
+C-InvConstant,6,20,6
+C-InvCubic,0,20,0
+C-InvLin,6,20,6
+C-InvQuad,0,20,0
+C-Lin,6,20,6
+C-Quad,0,20,0
+C1 [calibrated],6,20,6
+C1 [native],6,20,6
+C2 [calibrated],6,20,6
+C2 [native],6,20,6
+C3 [calibrated],6,20,6
+C3 [native],6,20,6
+C4-Map,2,16,2

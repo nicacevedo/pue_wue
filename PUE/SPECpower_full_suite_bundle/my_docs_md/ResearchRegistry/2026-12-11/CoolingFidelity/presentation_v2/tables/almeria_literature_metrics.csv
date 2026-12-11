@@ -1,0 +1,3 @@
+model,model_id,n,WAPE_pct,RMSE_kW,bias_kW
+Reduced Merkel mean-cp counterflow,E-Merkel (reduced),51,6.620351273505646,11.785311241048584,4.596527612013499
+Wet conductance proxy,E6-WetConductance (proxy),51,7.186734711716796,15.394187490755526,6.556690488655593

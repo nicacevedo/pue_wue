@@ -1,0 +1,11 @@
+model_id,Gree,Multistack_R134a,Multistack_R407C,Zhang_York
+C-Cap-Constant,54.0,20.0,20.0,
+C-Cap-Cubic,54.0,20.0,20.0,
+C-Cap-Lin,54.0,20.0,20.0,
+C-Cap-Quad,54.0,20.0,20.0,
+C-EnergyPlus-York-Vanes [calibrated],24.0,9.0,9.0,
+C1 (constant capacity) [calibrated],54.0,20.0,20.0,
+C2 (constant capacity) [calibrated],54.0,20.0,20.0,
+C3 (fixed-anchor CAPFT) [calibrated],24.0,9.0,9.0,
+C3 (legacy CAPFT) [calibrated],24.0,9.0,9.0,
+C4-Map,50.0,16.0,16.0,

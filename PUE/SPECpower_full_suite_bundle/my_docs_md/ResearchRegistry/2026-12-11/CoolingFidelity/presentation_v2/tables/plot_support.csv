@@ -1,0 +1,577 @@
+section,dataset,panel,model_id,finite_grid_points,grid_points,status
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C-Quad,151,151,available
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C-Cubic,151,151,available
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,TICA,COP_CHWS_C_family_calibrated,C3 [calibrated],51,151,partial support
+C-Dry,TICA,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Dry,TICA,COP_CHWS_C_inverse_COP,C-InvQuad,151,151,available
+C-Dry,TICA,COP_CHWS_C_inverse_COP,C-InvCubic,151,151,available
+C-Dry,TICA,COP_CHWS_C_literature_calibrated,C-COMNET-Scroll [calibrated],73,151,partial support
+C-Dry,TICA,COP_CHWS_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],73,151,partial support
+C-Dry,TICA,COP_CHWS_C_literature_calibrated,C-COMNET-Screw [calibrated],73,151,partial support
+C-Dry,TICA,COP_CHWS_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],45,151,partial support
+C-Dry,TICA,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York [calibrated],51,151,partial support
+C-Dry,TICA,COP_CHWS_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],45,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C1 [native],151,151,available
+C-Dry,TICA,COP_CHWS_C_native,C2 [native],151,151,available
+C-Dry,TICA,COP_CHWS_C_native,C3 [native],51,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C-COMNET-Scroll [native],73,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C-COMNET-Reciprocating [native],73,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C-COMNET-Screw [native],73,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C-EnergyPlus-McQuay [native],45,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C-EnergyPlus-York [native],51,151,partial support
+C-Dry,TICA,COP_CHWS_C_native,C-EnergyPlus-Trane [native],45,151,partial support
+Supplement,TICA,conditional_CHWS_C,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,TICA,conditional_CHWS_C,C-Wang (assumed nominal 510 kW),151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C-Quad,151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C-Cubic,151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,TICA,COP_sink_C_family_calibrated,C3 [calibrated],124,151,partial support
+C-Dry,TICA,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Dry,TICA,COP_sink_C_inverse_COP,C-InvQuad,151,151,available
+C-Dry,TICA,COP_sink_C_inverse_COP,C-InvCubic,151,151,available
+C-Dry,TICA,COP_sink_C_literature_calibrated,C-COMNET-Scroll [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_literature_calibrated,C-COMNET-Screw [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],78,151,partial support
+C-Dry,TICA,COP_sink_C_literature_calibrated,C-EnergyPlus-York [calibrated],85,151,partial support
+C-Dry,TICA,COP_sink_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_native,C1 [native],151,151,available
+C-Dry,TICA,COP_sink_C_native,C2 [native],151,151,available
+C-Dry,TICA,COP_sink_C_native,C3 [native],124,151,partial support
+C-Dry,TICA,COP_sink_C_native,C-COMNET-Scroll [native],144,151,partial support
+C-Dry,TICA,COP_sink_C_native,C-COMNET-Reciprocating [native],144,151,partial support
+C-Dry,TICA,COP_sink_C_native,C-COMNET-Screw [native],144,151,partial support
+C-Dry,TICA,COP_sink_C_native,C-EnergyPlus-McQuay [native],78,151,partial support
+C-Dry,TICA,COP_sink_C_native,C-EnergyPlus-York [native],85,151,partial support
+C-Dry,TICA,COP_sink_C_native,C-EnergyPlus-Trane [native],144,151,partial support
+Supplement,TICA,conditional_sink_C,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,TICA,conditional_sink_C,C-Wang (assumed nominal 510 kW),105,151,partial support
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C-Lin,151,151,available
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C-Quad,151,151,available
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C-Cubic,151,151,available
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C4-Map,151,151,available
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,TICA,COP_sink_C_warm_family_calibrated,C3 [calibrated],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_inverse_COP,C-InvLin,151,151,available
+C-Dry,TICA,COP_sink_C_warm_inverse_COP,C-InvQuad,151,151,available
+C-Dry,TICA,COP_sink_C_warm_inverse_COP,C-InvCubic,151,151,available
+C-Dry,TICA,COP_sink_C_warm_literature_calibrated,C-COMNET-Scroll [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_warm_literature_calibrated,C-COMNET-Reciprocating [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_warm_literature_calibrated,C-COMNET-Screw [calibrated],144,151,partial support
+C-Dry,TICA,COP_sink_C_warm_literature_calibrated,C-EnergyPlus-McQuay [calibrated],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_literature_calibrated,C-EnergyPlus-York [calibrated],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_literature_calibrated,C-EnergyPlus-Trane [calibrated],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_native,C1 [native],151,151,available
+C-Dry,TICA,COP_sink_C_warm_native,C2 [native],151,151,available
+C-Dry,TICA,COP_sink_C_warm_native,C3 [native],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_native,C-COMNET-Scroll [native],144,151,partial support
+C-Dry,TICA,COP_sink_C_warm_native,C-COMNET-Reciprocating [native],144,151,partial support
+C-Dry,TICA,COP_sink_C_warm_native,C-COMNET-Screw [native],144,151,partial support
+C-Dry,TICA,COP_sink_C_warm_native,C-EnergyPlus-McQuay [native],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_native,C-EnergyPlus-York [native],0,151,not available on slice
+C-Dry,TICA,COP_sink_C_warm_native,C-EnergyPlus-Trane [native],0,151,not available on slice
+Supplement,TICA,conditional_sink_C_warm,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,TICA,conditional_sink_C_warm,C-Wang (assumed nominal 510 kW),105,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C3 (legacy CAPFT) [calibrated],51,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],51,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Scroll [calibrated],73,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],73,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Screw [calibrated],73,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],45,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-York [calibrated],51,151,partial support
+C-Dry,TICA,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],45,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C4-Map,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C3 (legacy CAPFT) [calibrated],124,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],124,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_literature_calibrated,C-COMNET-Scroll [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_literature_calibrated,C-COMNET-Screw [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],78,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-York [calibrated],85,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Quad,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Cubic,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C4-Map,151,151,available
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C3 (legacy CAPFT) [calibrated],0,151,not available on slice
+C-Dry,TICA,capacity_kW_sink_C_warm_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],0,151,not available on slice
+C-Dry,TICA,capacity_kW_sink_C_warm_literature_calibrated,C-COMNET-Scroll [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_warm_literature_calibrated,C-COMNET-Reciprocating [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_warm_literature_calibrated,C-COMNET-Screw [calibrated],144,151,partial support
+C-Dry,TICA,capacity_kW_sink_C_warm_literature_calibrated,C-EnergyPlus-McQuay [calibrated],0,151,not available on slice
+C-Dry,TICA,capacity_kW_sink_C_warm_literature_calibrated,C-EnergyPlus-York [calibrated],0,151,not available on slice
+C-Dry,TICA,capacity_kW_sink_C_warm_literature_calibrated,C-EnergyPlus-Trane [calibrated],0,151,not available on slice
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C-Quad,0,151,not available on slice
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C-Cubic,0,151,not available on slice
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_family_calibrated,C3 [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Dry,Trane,COP_CHWS_C_inverse_COP,C-InvQuad,0,151,not available on slice
+C-Dry,Trane,COP_CHWS_C_inverse_COP,C-InvCubic,0,151,not available on slice
+C-Dry,Trane,COP_CHWS_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C1 [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C2 [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C3 [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C-COMNET-Scroll [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C-COMNET-Reciprocating [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C-COMNET-Screw [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C-EnergyPlus-McQuay [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C-EnergyPlus-York [native],151,151,available
+C-Dry,Trane,COP_CHWS_C_native,C-EnergyPlus-Trane [native],151,151,available
+Supplement,Trane,conditional_CHWS_C,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,Trane,conditional_CHWS_C,C-Wang (assumed nominal 510 kW),151,151,available
+C-Dry,Trane,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Dry,Trane,COP_sink_C_family_calibrated,C-Quad,0,151,not available on slice
+C-Dry,Trane,COP_sink_C_family_calibrated,C-Cubic,0,151,not available on slice
+C-Dry,Trane,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Trane,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_family_calibrated,C3 [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Dry,Trane,COP_sink_C_inverse_COP,C-InvQuad,0,151,not available on slice
+C-Dry,Trane,COP_sink_C_inverse_COP,C-InvCubic,0,151,not available on slice
+C-Dry,Trane,COP_sink_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],151,151,available
+C-Dry,Trane,COP_sink_C_native,C1 [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C2 [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C3 [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C-COMNET-Scroll [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C-COMNET-Reciprocating [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C-COMNET-Screw [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C-EnergyPlus-McQuay [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C-EnergyPlus-York [native],151,151,available
+C-Dry,Trane,COP_sink_C_native,C-EnergyPlus-Trane [native],151,151,available
+Supplement,Trane,conditional_sink_C,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,Trane,conditional_sink_C,C-Wang (assumed nominal 510 kW),51,151,partial support
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C-Cap-Quad,0,151,not available on slice
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C-Cap-Cubic,0,151,not available on slice
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C3 (legacy CAPFT) [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C-Cap-Quad,0,151,not available on slice
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C-Cap-Cubic,0,151,not available on slice
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C3 (legacy CAPFT) [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Trane,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C-Quad,151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C-Cubic,151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_family_calibrated,C3 [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Dry,Daikin,COP_CHWS_C_inverse_COP,C-InvQuad,151,151,available
+C-Dry,Daikin,COP_CHWS_C_inverse_COP,C-InvCubic,151,151,available
+C-Dry,Daikin,COP_CHWS_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],134,151,partial support
+C-Dry,Daikin,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Daikin,COP_CHWS_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],134,151,partial support
+C-Dry,Daikin,COP_CHWS_C_native,C1 [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C2 [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C3 [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C-COMNET-Scroll [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C-COMNET-Reciprocating [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C-COMNET-Screw [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C-EnergyPlus-McQuay [native],134,151,partial support
+C-Dry,Daikin,COP_CHWS_C_native,C-EnergyPlus-York [native],151,151,available
+C-Dry,Daikin,COP_CHWS_C_native,C-EnergyPlus-Trane [native],134,151,partial support
+Supplement,Daikin,conditional_CHWS_C,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,Daikin,conditional_CHWS_C,C-Wang (assumed nominal 510 kW),151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C-Quad,151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C-Cubic,151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_family_calibrated,C3 [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Dry,Daikin,COP_sink_C_inverse_COP,C-InvQuad,151,151,available
+C-Dry,Daikin,COP_sink_C_inverse_COP,C-InvCubic,151,151,available
+C-Dry,Daikin,COP_sink_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C1 [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C2 [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C3 [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C-COMNET-Scroll [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C-COMNET-Reciprocating [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C-COMNET-Screw [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C-EnergyPlus-McQuay [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C-EnergyPlus-York [native],151,151,available
+C-Dry,Daikin,COP_sink_C_native,C-EnergyPlus-Trane [native],151,151,available
+Supplement,Daikin,conditional_sink_C,C-WaterSplit (assumed WB=DB−8),151,151,available
+Supplement,Daikin,conditional_sink_C,C-Wang (assumed nominal 510 kW),76,151,partial support
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C3 (legacy CAPFT) [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],134,151,partial support
+C-Dry,Daikin,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],134,151,partial support
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C4-Map,151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C3 (legacy CAPFT) [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_literature_calibrated,C-COMNET-Scroll [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_literature_calibrated,C-COMNET-Reciprocating [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_literature_calibrated,C-COMNET-Screw [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-McQuay [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-York [calibrated],151,151,available
+C-Dry,Daikin,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-Trane [calibrated],151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Gree,COP_CHWS_C_family_calibrated,C3 [calibrated],61,151,partial support
+C-Wet,Gree,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Gree,COP_CHWS_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Gree,COP_CHWS_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Gree,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],61,151,partial support
+C-Wet,Gree,COP_CHWS_C_native,C1 [native],151,151,available
+C-Wet,Gree,COP_CHWS_C_native,C2 [native],151,151,available
+C-Wet,Gree,COP_CHWS_C_native,C3 [native],61,151,partial support
+C-Wet,Gree,COP_CHWS_C_native,C-EnergyPlus-York-Vanes [native],61,151,partial support
+C-Wet,Gree,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Gree,COP_sink_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Gree,COP_sink_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Gree,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Gree,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Gree,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Gree,COP_sink_C_family_calibrated,C3 [calibrated],151,151,available
+C-Wet,Gree,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Gree,COP_sink_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Gree,COP_sink_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Gree,COP_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],151,151,available
+C-Wet,Gree,COP_sink_C_native,C1 [native],151,151,available
+C-Wet,Gree,COP_sink_C_native,C2 [native],151,151,available
+C-Wet,Gree,COP_sink_C_native,C3 [native],151,151,available
+C-Wet,Gree,COP_sink_C_native,C-EnergyPlus-York-Vanes [native],151,151,available
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C3 (legacy CAPFT) [calibrated],61,151,partial support
+C-Wet,Gree,capacity_kW_CHWS_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],61,151,partial support
+C-Wet,Gree,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],61,151,partial support
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C3 (legacy CAPFT) [calibrated],151,151,available
+C-Wet,Gree,capacity_kW_sink_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],151,151,available
+C-Wet,Gree,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_family_calibrated,C3 [calibrated],73,151,partial support
+C-Wet,Multistack_R407C,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],73,151,partial support
+C-Wet,Multistack_R407C,COP_CHWS_C_native,C1 [native],151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_native,C2 [native],151,151,available
+C-Wet,Multistack_R407C,COP_CHWS_C_native,C3 [native],73,151,partial support
+C-Wet,Multistack_R407C,COP_CHWS_C_native,C-EnergyPlus-York-Vanes [native],73,151,partial support
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_family_calibrated,C3 [calibrated],101,151,partial support
+C-Wet,Multistack_R407C,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],101,151,partial support
+C-Wet,Multistack_R407C,COP_sink_C_native,C1 [native],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_native,C2 [native],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_native,C3 [native],101,151,partial support
+C-Wet,Multistack_R407C,COP_sink_C_native,C-EnergyPlus-York-Vanes [native],101,151,partial support
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C-Lin,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C-Quad,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C-Cubic,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_family_calibrated,C3 [calibrated],0,151,not available on slice
+C-Wet,Multistack_R407C,COP_sink_C_warm_inverse_COP,C-InvLin,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],0,151,not available on slice
+C-Wet,Multistack_R407C,COP_sink_C_warm_native,C1 [native],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_native,C2 [native],151,151,available
+C-Wet,Multistack_R407C,COP_sink_C_warm_native,C3 [native],0,151,not available on slice
+C-Wet,Multistack_R407C,COP_sink_C_warm_native,C-EnergyPlus-York-Vanes [native],0,151,not available on slice
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C3 (legacy CAPFT) [calibrated],73,151,partial support
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],73,151,partial support
+C-Wet,Multistack_R407C,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],73,151,partial support
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C3 (legacy CAPFT) [calibrated],101,151,partial support
+C-Wet,Multistack_R407C,capacity_kW_sink_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],101,151,partial support
+C-Wet,Multistack_R407C,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],101,151,partial support
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C3 (legacy CAPFT) [calibrated],0,151,not available on slice
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],0,151,not available on slice
+C-Wet,Multistack_R407C,capacity_kW_sink_C_warm_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],0,151,not available on slice
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_family_calibrated,C3 [calibrated],73,151,partial support
+C-Wet,Multistack_R134a,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],73,151,partial support
+C-Wet,Multistack_R134a,COP_CHWS_C_native,C1 [native],151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_native,C2 [native],151,151,available
+C-Wet,Multistack_R134a,COP_CHWS_C_native,C3 [native],73,151,partial support
+C-Wet,Multistack_R134a,COP_CHWS_C_native,C-EnergyPlus-York-Vanes [native],73,151,partial support
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_family_calibrated,C3 [calibrated],101,151,partial support
+C-Wet,Multistack_R134a,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],101,151,partial support
+C-Wet,Multistack_R134a,COP_sink_C_native,C1 [native],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_native,C2 [native],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_native,C3 [native],101,151,partial support
+C-Wet,Multistack_R134a,COP_sink_C_native,C-EnergyPlus-York-Vanes [native],101,151,partial support
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C-Lin,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C-Quad,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C-Cubic,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_family_calibrated,C3 [calibrated],0,151,not available on slice
+C-Wet,Multistack_R134a,COP_sink_C_warm_inverse_COP,C-InvLin,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],0,151,not available on slice
+C-Wet,Multistack_R134a,COP_sink_C_warm_native,C1 [native],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_native,C2 [native],151,151,available
+C-Wet,Multistack_R134a,COP_sink_C_warm_native,C3 [native],0,151,not available on slice
+C-Wet,Multistack_R134a,COP_sink_C_warm_native,C-EnergyPlus-York-Vanes [native],0,151,not available on slice
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C3 (legacy CAPFT) [calibrated],73,151,partial support
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],73,151,partial support
+C-Wet,Multistack_R134a,capacity_kW_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],73,151,partial support
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C3 (legacy CAPFT) [calibrated],101,151,partial support
+C-Wet,Multistack_R134a,capacity_kW_sink_C_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],101,151,partial support
+C-Wet,Multistack_R134a,capacity_kW_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],101,151,partial support
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Constant,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Lin,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Quad,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C-Cap-Cubic,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C4-Map,151,151,available
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C3 (legacy CAPFT) [calibrated],0,151,not available on slice
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_family_calibrated,C3 (fixed-anchor CAPFT) [calibrated],0,151,not available on slice
+C-Wet,Multistack_R134a,capacity_kW_sink_C_warm_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],0,151,not available on slice
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_family_calibrated,C3 [calibrated],36,151,partial support
+C-Wet,Zhang_York,COP_CHWS_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],36,151,partial support
+C-Wet,Zhang_York,COP_CHWS_C_native,C1 [native],151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_native,C2 [native],151,151,available
+C-Wet,Zhang_York,COP_CHWS_C_native,C3 [native],36,151,partial support
+C-Wet,Zhang_York,COP_CHWS_C_native,C-EnergyPlus-York-Vanes [native],36,151,partial support
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C-Lin,151,151,available
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C-Quad,151,151,available
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C-Cubic,151,151,available
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C4-Map,151,151,available
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C1 [calibrated],151,151,available
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C2 [calibrated],151,151,available
+C-Wet,Zhang_York,COP_sink_C_family_calibrated,C3 [calibrated],0,151,not available on slice
+C-Wet,Zhang_York,COP_sink_C_inverse_COP,C-InvLin,151,151,available
+C-Wet,Zhang_York,COP_sink_C_inverse_COP,C-InvQuad,151,151,available
+C-Wet,Zhang_York,COP_sink_C_inverse_COP,C-InvCubic,151,151,available
+C-Wet,Zhang_York,COP_sink_C_literature_calibrated,C-EnergyPlus-York-Vanes [calibrated],0,151,not available on slice
+C-Wet,Zhang_York,COP_sink_C_native,C1 [native],151,151,available
+C-Wet,Zhang_York,COP_sink_C_native,C2 [native],151,151,available
+C-Wet,Zhang_York,COP_sink_C_native,C3 [native],0,151,not available on slice
+C-Wet,Zhang_York,COP_sink_C_native,C-EnergyPlus-York-Vanes [native],0,151,not available on slice
+C-Wet,Zhang_York,PLR_direct_and_literature,C1 / C2 (overlap),309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C3-Wet-VSD,309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C-EnergyPlus-York-Vanes,309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C-Lin,309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C-Quad,309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C-Cubic,309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C-Thermo (PLR-only loss shape),309,309,available
+C-Wet,Zhang_York,PLR_direct_and_literature,C4-Map (PLR power map),309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C1 / C2 (overlap),309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C3-Wet-VSD,309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C-EnergyPlus-York-Vanes,309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C-InvLin,309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C-InvQuad,309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C-InvCubic,309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C-Thermo (PLR-only loss shape),309,309,available
+C-Wet,Zhang_York,PLR_inverse_and_literature,C4-Map (PLR power map),309,309,available
+E-Dry,SOLhycool,capacity_D,E-Cap-Constant,151,151,available
+E-Dry,SOLhycool,capacity_D,E-Cap-Lin,151,151,available
+E-Dry,SOLhycool,capacity_D,E-Cap-Quad,151,151,available
+E-Dry,SOLhycool,capacity_D,E-Cap-Cubic,151,151,available
+E-Dry,SOLhycool,capacity_D,E5-Approach,151,151,available
+E-Dry,SOLhycool,capacity_D,E6-ConstantEffectiveness,151,151,available
+E-Dry,SOLhycool,capacity_D,E6-VariableFlow (proxy),151,151,available
+E-Dry,SOLhycool,capacity_D,E7-NTU (airflow proxy),151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E-Cap-Constant,151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E-Cap-Lin,151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E-Cap-Quad,151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E-Cap-Cubic,151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E5-Approach,0,151,not available on slice
+E-Dry,SOLhycool,EIR_scenario_D,E6-ConstantEffectiveness,151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E6-VariableFlow (proxy),151,151,available
+E-Dry,SOLhycool,EIR_scenario_D,E7-NTU (airflow proxy),151,151,available
+E-Dry,SOLhycool,capacity_DB,E-Cap-Constant,151,151,available
+E-Dry,SOLhycool,capacity_DB,E-Cap-Lin,151,151,available
+E-Dry,SOLhycool,capacity_DB,E-Cap-Quad,151,151,available
+E-Dry,SOLhycool,capacity_DB,E-Cap-Cubic,151,151,available
+E-Dry,SOLhycool,capacity_DB,E5-Approach,151,151,available
+E-Dry,SOLhycool,capacity_DB,E6-ConstantEffectiveness,151,151,available
+E-Dry,SOLhycool,capacity_DB,E6-VariableFlow (proxy),151,151,available
+E-Dry,SOLhycool,capacity_DB,E7-NTU (airflow proxy),151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E-Cap-Constant,151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E-Cap-Lin,151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E-Cap-Quad,151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E-Cap-Cubic,151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E5-Approach,0,151,not available on slice
+E-Dry,SOLhycool,EIR_scenario_DB,E6-ConstantEffectiveness,151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E6-VariableFlow (proxy),151,151,available
+E-Dry,SOLhycool,EIR_scenario_DB,E7-NTU (airflow proxy),151,151,available
+E-Dry,SOLhycool,capacity_Tin,E-Cap-Constant,151,151,available
+E-Dry,SOLhycool,capacity_Tin,E-Cap-Lin,151,151,available
+E-Dry,SOLhycool,capacity_Tin,E-Cap-Quad,151,151,available
+E-Dry,SOLhycool,capacity_Tin,E-Cap-Cubic,151,151,available
+E-Dry,SOLhycool,capacity_Tin,E5-Approach,151,151,available
+E-Dry,SOLhycool,capacity_Tin,E6-ConstantEffectiveness,151,151,available
+E-Dry,SOLhycool,capacity_Tin,E6-VariableFlow (proxy),151,151,available
+E-Dry,SOLhycool,capacity_Tin,E7-NTU (airflow proxy),151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E-Cap-Constant,151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E-Cap-Lin,151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E-Cap-Quad,151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E-Cap-Cubic,151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E5-Approach,0,151,not available on slice
+E-Dry,SOLhycool,EIR_scenario_Tin,E6-ConstantEffectiveness,151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E6-VariableFlow (proxy),151,151,available
+E-Dry,SOLhycool,EIR_scenario_Tin,E7-NTU (airflow proxy),151,151,available
+E-Wet,Almeria,component_WB,E-Cap-Constant,151,151,available
+E-Wet,Almeria,component_WB,E-Cap-Lin,151,151,available
+E-Wet,Almeria,component_WB,E-Cap-Quad,151,151,available
+E-Wet,Almeria,component_WB,E-Cap-Cubic,151,151,available
+E-Wet,Almeria,component_WB,E5-WetApproach,151,151,available
+E-Wet,Almeria,component_WB,E6-WetEffectiveness,151,151,available
+E-Wet,Almeria,component_WB,E6-WetConductance (proxy),151,151,available
+E-Wet,Almeria,component_Tin,E-Cap-Constant,151,151,available
+E-Wet,Almeria,component_Tin,E-Cap-Lin,151,151,available
+E-Wet,Almeria,component_Tin,E-Cap-Quad,151,151,available
+E-Wet,Almeria,component_Tin,E-Cap-Cubic,151,151,available
+E-Wet,Almeria,component_Tin,E5-WetApproach,151,151,available
+E-Wet,Almeria,component_Tin,E6-WetEffectiveness,151,151,available
+E-Wet,Almeria,component_Tin,E6-WetConductance (proxy),151,151,available
+E-Wet,Almeria,Merkel_WB,E-Merkel (reduced),151,151,available
+E-Wet,Almeria,Merkel_WB,E6-WetConductance (proxy),151,151,available
+E-Wet,Almeria,Merkel_Tin,E-Merkel (reduced),151,151,available
+E-Wet,Almeria,Merkel_Tin,E6-WetConductance (proxy),151,151,available
