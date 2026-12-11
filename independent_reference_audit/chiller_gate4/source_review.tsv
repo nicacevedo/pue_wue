@@ -1,0 +1,13 @@
+source	verification_depth	URL
+Gree LHE service manual	mirror table 63 points, operating range and rated flow; direct OEM revision pending	https://www.scribd.com/document/1075926356/T1R134a-LHE-High-efficency-Water-cooled-Screw-Chiller-Service-Manual
+TICA large scroll catalog	54 factors, anchor and operating range from text	https://www.scribd.com/document/818689624/Compressed-TICA-Air-cooled-Big-Capacity-scroll-chiller
+TICA distributor catalog	corroborates standard correction table	https://tica.ru/upload/iblock/91e/kwjmnxpl12cwddijqdwbgkn1sc6bwnq3.pdf
+TICA operating manual	105/109 rating difference, standard vs BHA ranges and winter controls	https://frigus-systems.ru/upload/iblock/daa/nb2z9i1422s1mo2r20axvpfy21ytanj4/Manual_TAS_BH.pdf
+Multistack SCW210 09/2018	OEM PDF text performance and flow; screenshot attempt failed	https://www.multistack.com.au/main/assets/Uploads/SCW21009-2018.pdf
+Frontier primary paper	coolant properties and measured channel scope; raw not acquired	https://doi.org/10.1038/s41597-024-03913-w
+Frontier dataset	archive unavailable	https://figshare.com/articles/dataset/Dataset_of_Frontier_supercomputer/24391240
+HEATWISE AAU PSNC v2	primary record, corrected temperatures, schema; tar download failed	https://zenodo.org/records/24831920
+RISE D2C	primary record and archive preview; raw unavailable	https://zenodo.org/records/23237930
+RISE publication	abstract highlights; raw unavailable	https://doi.org/10.1016/j.csite.2026.107650
+OVHcloud wet-pad study	prior figure check; derived illustrative sensitivity only	https://doi.org/10.1016/j.egyr.2023.12.005
+SOLhycool	prior measured topology replay retained	https://doi.org/10.5281/zenodo.17312530

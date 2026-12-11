@@ -55,3 +55,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Cooling acceptance-gate campaign III
 
 [Report](cooling_gate3/README.md) · [22 gates](cooling_gate3/gate_matrix.tsv) · [Native CSV](cooling_gate3/native_history_results.csv) · [Stored comparison](cooling_gate3/stored_comparison.json) · [Domain stress](cooling_gate3/domain_screen_results.json) · [SOLhycool](cooling_gate3/solhycool_results.json) · [Sources](cooling_gate3/source_review.tsv). 225 further stored objectives reproduced; dry-only defect and guard; domain exclusion and same-boundary comparisons; improved conditional dry and fan fits. No canonical changes.
+
+## Targeted G03/G05 chiller catalog-domain repair
+
+[Report](chiller_gate4/README.md) · [Gate matrix](chiller_gate4/gate_matrix.tsv) · [Benchmark](chiller_gate4/benchmark.py) · [Catalog results](chiller_gate4/catalog_results.json) · [Native replay results](chiller_gate4/replay_results.json) · [Source review](chiller_gate4/source_review.tsv). 167 catalog pairs; 40 native day runs; 30/30 candidate days feasible in documented temperature maps. Source provenance, hydraulic/part-load, cold-weather and independent field evidence remain incomplete; canonical unchanged.
