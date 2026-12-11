@@ -1,0 +1,104 @@
+[
+  {
+    "day": "hot-dry",
+    "mc": 1,
+    "valid_reduced": 3534,
+    "valid_full": 27890,
+    "dp_median": 0.26882799699995985,
+    "highs_median": 1.8759552210000265,
+    "dp_repeats": [
+      0.265937082999983,
+      0.26882799699995985,
+      0.27662412000000813
+    ],
+    "highs_repeats": [
+      2.032083720000003,
+      1.8759552210000265,
+      1.855581677000032
+    ],
+    "highs_statuses": [
+      "optimal",
+      "optimal",
+      "optimal"
+    ],
+    "full": {
+      "status": "optimal",
+      "objective": 7018.942354962563,
+      "seconds": 2.723025595000024,
+      "build_s": 0.2075979489999895,
+      "nvars": 27890,
+      "dual_bound": 7018.9423549625635,
+      "gap": 0.0
+    },
+    "max_reduced_obj_error": 0.0,
+    "full_obj_error": 0.0
+  },
+  {
+    "day": "mild",
+    "mc": 2,
+    "valid_reduced": 4150,
+    "valid_full": 31570,
+    "dp_median": 0.2907495890000291,
+    "highs_median": 0.3475329319999787,
+    "dp_repeats": [
+      0.2907495890000291,
+      0.34081179399998973,
+      0.25720569899999646
+    ],
+    "highs_repeats": [
+      0.3475329319999787,
+      0.3673656940000001,
+      0.33920189099995923
+    ],
+    "highs_statuses": [
+      "optimal",
+      "optimal",
+      "optimal"
+    ],
+    "full": {
+      "status": "optimal",
+      "objective": 6002.093854532664,
+      "seconds": 1.1778135430000134,
+      "build_s": 0.23417007199998352,
+      "nvars": 31570,
+      "dual_bound": 6002.093854532664,
+      "gap": 0.0
+    },
+    "max_reduced_obj_error": 0.0,
+    "full_obj_error": 0.0
+  },
+  {
+    "day": "cold",
+    "mc": 2,
+    "valid_reduced": 4150,
+    "valid_full": 31570,
+    "dp_median": 0.25513134700003093,
+    "highs_median": 0.30228027900000143,
+    "dp_repeats": [
+      0.25513134700003093,
+      0.25332864099999597,
+      0.25773219899997457
+    ],
+    "highs_repeats": [
+      0.3163277579999999,
+      0.30228027900000143,
+      0.29893586800000094
+    ],
+    "highs_statuses": [
+      "optimal",
+      "optimal",
+      "optimal"
+    ],
+    "full": {
+      "status": "optimal",
+      "objective": 5909.8923927495825,
+      "seconds": 1.1492483609999908,
+      "build_s": 0.22597909799998206,
+      "nvars": 31570,
+      "dual_bound": 5909.8923927495825,
+      "gap": 0.0
+    },
+    "max_reduced_obj_error": 0.0,
+    "full_obj_error": 0.0
+  }
+]

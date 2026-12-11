@@ -38,3 +38,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Phase V — empirical gap closure
 
 [Report](phase5/README.md) · [Empirical results](phase5/empirical_results.json) · [GPU meter results](phase5/wall_and_config_results.json) · [Canonical DP test](phase5/dp_results.json) · [Production trace pilot](phase5/trace_results.json) · [Source review](phase5/source_review.tsv). Direct canonical DP tested; GPU/tower/cooling measurement boundaries and remaining evidence gaps explicitly recorded. No canonical changes.
+
+## Solver benchmark — DP vs HiGHS / Gurobi adapter
+
+[Report](solver_benchmark/README.md) · [Matched results](solver_benchmark/summary.csv) · [Canonical equation replay](solver_benchmark/native_results.json) · [Repeated / full split tests](solver_benchmark/native_repeat_results.json) · [Synthetic stress and scale](solver_benchmark/results.json). Ten P3-W1-C1/C2 stored optima reproduced and independently certified by HiGHS; actual Gurobi runtime unavailable. Full native C3 benchmark driver provided but not executed. Hard resource-cap counterexample demonstrates why local action pruning cannot be retained unchanged under intertemporal constraints.
