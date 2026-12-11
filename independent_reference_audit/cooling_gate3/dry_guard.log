@@ -1,0 +1,15 @@
+synthetic_dry_full_boundary hot-dry 231
+synthetic_dry_full_boundary hot-humid 232
+synthetic_dry_full_boundary mild 233
+synthetic_dry_full_boundary shoulder 234
+synthetic_dry_full_boundary cold 235
+historic_wet_full_boundary 2024-05-13 236
+historic_wet_full_boundary 2024-05-14 237
+historic_wet_full_boundary 2024-05-15 238
+historic_wet_full_boundary 2024-05-16 239
+historic_wet_full_boundary 2024-05-17 240
+historic_dry_full_boundary 2024-05-13 241
+historic_dry_full_boundary 2024-05-14 242
+historic_dry_full_boundary 2024-05-15 243
+historic_dry_full_boundary 2024-05-16 244
+historic_dry_full_boundary 2024-05-17 245

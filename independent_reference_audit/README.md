@@ -51,3 +51,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Cooling acceptance-gate campaign II
 
 [Cooling gates report](cooling_gates/README.md) · [22-gate matrix](cooling_gates/gate_matrix.tsv) · [Native results](cooling_gates/native_results.json) · [Extended and mode results](cooling_gates/extended_results.json) · [Staging screens](cooling_gates/staging_results.json) · [Source review](cooling_gates/source_review.tsv). Native synthetic C3 reproduced 75/75; 16-mode enumeration matches reduction. Scope-limited green only; physical measurement gates remain open. No canonical changes.
+
+## Cooling acceptance-gate campaign III
+
+[Report](cooling_gate3/README.md) · [22 gates](cooling_gate3/gate_matrix.tsv) · [Native CSV](cooling_gate3/native_history_results.csv) · [Stored comparison](cooling_gate3/stored_comparison.json) · [Domain stress](cooling_gate3/domain_screen_results.json) · [SOLhycool](cooling_gate3/solhycool_results.json) · [Sources](cooling_gate3/source_review.tsv). 225 further stored objectives reproduced; dry-only defect and guard; domain exclusion and same-boundary comparisons; improved conditional dry and fan fits. No canonical changes.

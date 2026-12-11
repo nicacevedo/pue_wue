@@ -1,0 +1,38 @@
+synthetic_tower hot-dry 15
+synthetic_tower hot-humid 30
+synthetic_tower mild 45
+synthetic_tower shoulder 60
+synthetic_tower cold 75
+historic_hybrid 2024-05-13 90
+historic_hybrid 2024-05-14 105
+historic_hybrid 2024-05-15 120
+historic_hybrid 2024-05-16 135
+historic_hybrid 2024-05-17 150
+historic_tower 2024-05-13 165
+historic_tower 2024-05-14 180
+historic_tower 2024-05-15 195
+historic_tower 2024-05-16 210
+historic_tower 2024-05-17 225
+synthetic_wet_full_boundary hot-dry 226
+synthetic_wet_full_boundary hot-humid 227
+synthetic_wet_full_boundary mild 228
+synthetic_wet_full_boundary shoulder 229
+synthetic_wet_full_boundary cold 230
+Traceback (most recent call last):
+  File "/mnt/data/cooling_gate3/native_history.py", line 28, in <module>
+    G=ns['flows'](ns['xg'],ns['gg'],ns['sg'],p,w,3,db,wb);C=np.where(ns['over']|~G['ok']|(G['P_fac']>ns['P_DC_MAX']),np.inf,G['cost']);a=ns['plan'](C.min(3));valid=np.isfinite(C);row=dict(setup=setup,day=day,p=p,w=w,candidates=int(C.size),feasible_actions=int(valid.sum()),feasible=a is not None)
+  File "/mnt/data/cooling_gates/canonical_prefix.py", line 299, in flows
+    best = run(bool(hf)); best["app_req"] = (4. if hf else 0.) + 0. * best["cost"]
+  File "/mnt/data/cooling_gates/canonical_prefix.py", line 278, in run
+    Vc = evap(Qr, CAP_REJ, mw, tdb, twb, econ, app) / 1e3
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/cooling_gates/canonical_prefix.py", line 108, in evap
+    if m == 0: return np.where(Q > 0, braun(np.maximum(Q, 0), cap, tdb, twb, None, econ, app), 0.)
+                                      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/cooling_gates/canonical_prefix.py", line 105, in <lambda>
+    braun = lambda Q, cap, tdb, twb, ctl=None, econ=False, app=4.: braun_op(Q, cap, tdb, twb, ctl, econ, app)[0]
+                                                                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/cooling_gates/canonical_prefix.py", line 102, in braun_op
+    out = out + T[:, i0[0] + a, i0[1] + b, i0[2] + c] * (w[0] if a else 1 - w[0]) * (w[1] if b else 1 - w[1]) \
+                ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: index -9223372036854775808 is out of bounds for axis 1 with size 12

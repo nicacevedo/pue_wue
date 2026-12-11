@@ -1,0 +1,12 @@
+source	status	url
+SOLhycool dataset	Existing CSV, new topology and held-date tests	https://doi.org/10.5281/zenodo.17312530
+Combined cooling CSP study	Primary record and abstract	https://zenodo.org/records/18245487
+Almeria wet tower dataset	Associated article DOI verified	https://zenodo.org/records/10806201
+Navarro et al 2024	Associated DOI from primary dataset page	https://doi.org/10.1016/j.applthermaleng.2024.123718
+Hnayno OVHcloud lab	Methods and Figure 4 screenshot checked	https://doi.org/10.1016/j.egyr.2023.12.005
+HEATWISE AAU PSNC latest	Metadata verified; raw not acquired	https://zenodo.org/records/24831920
+HEATWISE AAU PSNC v1	Schema and archive hashes inspected	https://zenodo.org/records/22797095
+RISE two-phase D2C	Primary record verified, download blocked	https://zenodo.org/records/23237930
+Frontier HPC	Primary article and metadata reviewed, XLSX unavailable	https://figshare.com/articles/dataset/Dataset_of_Frontier_supercomputer/24391240
+Airedale DeltaChill	Free-cooling selection specs identified, no native mechanical low-ambient map	https://www.airedale.com/wp-content/uploads/2020/01/TM_DELTACHILL_DCC_DCF_510-1000kW_-7267818_V1.17.1_06_2019.pdf
+Data center dataset index	Secondary discovery only	https://github.com/gridpass/data-center-datasets
