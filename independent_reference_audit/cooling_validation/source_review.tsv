@@ -1,0 +1,17 @@
+source	status	url
+Airedale DeltaChill FreeCool 7267818 2019	Primary OEM manual; 72 rated performance points extracted from p67 text (page screenshot failed), p9 and p52 visual verified; flow p93 text; no native field replay	https://www.airedale.com/wp-content/uploads/2020/01/TM_DELTACHILL_DCC_DCF_510-1000kW_-7267818_V1.17.1_06_2019.pdf
+MCAC-CTSM-2012-11 flooded screw chiller	Manufacturer manual third-party mirror; 66 p9 rating points from extracted text; visual page retrieval failed; source authenticity and transcription provisional	https://manuals.plus/m/14c5b8028f3ecf2679b6da9ba5612b76f5f86e3689fc3b4dd97852102a14050f.pdf
+Airedale dry cooler 9308503 2018	Primary OEM p20–21 visually verified 45 rated points; DR12 printed anomaly retained	https://www.airedale.com/wp-content/uploads/2020/01/G_MarketingDocumentationTechnical-ManualsENGLISHCURRENT-E-MAILTM_DRYCOOLER_DR10-DR95_9308503_V1.10.0_10_2018.pdf
+Almeria WCT pilot	Existing raw CSV records, README sensor uncertainty and fan relation reviewed, conditional thermal/evaporation transfer executed	https://zenodo.org/records/10806201
+ASHRAE 2023 Applications ch20	Engineering source; topology, IT classes, CDU approach, economization excerpts reviewed	https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch20/a23_ch20_si.aspx
+ASHRAE 2024 Systems ch40	Engineering source; tower hydraulic limits and winter protection excerpts reviewed	https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch40/S24_Ch40_si.aspx
+ASHRAE 2020 Systems ch47	Engineering source; HX approach and pressure drop selection excerpts reviewed	https://handbook.ashrae.org/handbooks/S20/SI/s20_ch47/S20_Ch47_si.aspx
+ASHRAE AI data center thermal efficiency	Guidance; cooling alternatives and controls screened	https://www.ashrae.org/technical-resources/topics-and-initiatives/ai-data-center/energy-and-thermal-efficiency
+SPX Marley NC standard performance tables 2020	Primary OEM capacity in gpm by temperatures, model and fan HP; first page screenshot verified; dense cells not transcribed, useful hydraulic exclusion map	https://spxcooling.com/wp-content/uploads/NC8400-Performance-Tables-for-www.SPXCooling.com-30June2020.pdf
+IBM POWER9 rear-door heat exchanger specifications	Primary OEM 23–57 L/min, about 24 kPa at 57 L/min, dewpoint condition; product excerpt screened	https://www.ibm.com/docs/en/power9/8335-GTX?topic=exchanger-heat-specifications
+Mitsubishi MECH-iC warm-water air-cooled chiller	Primary OEM warm-water ratings candidate; excerpt screened; no independent map replay	https://mitsubishicritical.com/data-center-cooling-solutions/chillers/
+Holistic thermal architectures 2026	Existing candidate, dry cooler and BPHX datasheet reported; appendix not acquired	https://www.sciencedirect.com/science/article/pii/S0017931026006472
+Field test of cooling systems in two air-cooled data centers 2024	Field study abstract screened; raw data not retrieved	https://www.sciencedirect.com/science/article/pii/S1359431124008573
+Frontier waste heat dataset	Existing candidate, full synchronized raw records not retrieved	https://doi.org/10.1038/s41597-024-03913-w
+Centrifugal pump dataset CIRA	Metadata screened: outlet pressure, vibration and temperature, not sufficient matched flow and electric power; not a calibration dataset for our pump	https://zenodo.org/records/15301820
+Epoch AI cooling tower reference library	Secondary equipment catalog discovery; not measured plant data; screen original OEM ratings	https://epoch.ai/data/data-centers-documentation/downloads

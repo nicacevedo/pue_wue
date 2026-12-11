@@ -1,0 +1,17 @@
+{
+  "baseline": "da20de2872f98d5f5374bc10a26ef1fd1c265d32",
+  "inputs": {
+    "Exp1": {
+      "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Exp1.csv",
+      "blob": "b119a50e250d426d96b1520e32d07dd2d0aa062a"
+    },
+    "Exp2": {
+      "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Exp2.csv",
+      "blob": "cf7557e2de0ef1b008c8e1156d3625ee108a7ec6"
+    },
+    "Exp3": {
+      "path": "AlmeriaCoolingTower/wct_pilot_plant_dataset/data/Exp3.csv",
+      "blob": "ce797fc5680228f2d3e6ee57a8f460f54bbb384c"
+    }
+  }
+}

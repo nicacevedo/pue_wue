@@ -42,3 +42,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Solver benchmark — DP vs HiGHS / Gurobi adapter
 
 [Report](solver_benchmark/README.md) · [Matched results](solver_benchmark/summary.csv) · [Canonical equation replay](solver_benchmark/native_results.json) · [Repeated / full split tests](solver_benchmark/native_repeat_results.json) · [Synthetic stress and scale](solver_benchmark/results.json). Ten P3-W1-C1/C2 stored optima reproduced and independently certified by HiGHS; actual Gurobi runtime unavailable. Full native C3 benchmark driver provided but not executed. Hard resource-cap counterexample demonstrates why local action pruning cannot be retained unchanged under intertemporal constraints.
+
+## Cooling-focused validation
+
+[Report](cooling_validation/README.md) · [Component results](cooling_validation/results.json) · [Selected operating decisions](cooling_validation/decision_results.json) · [Source register](cooling_validation/source_review.tsv). 138 provisional catalog chiller points, 45 visually verified dry-cooler ratings, 165 pilot tower records and 240 selected hybrid hours. New flow, HX, glycol and freeze gates; W0 conditional transfer limitations explicitly retained. No canonical modifications or claim of complete empirical validation.
