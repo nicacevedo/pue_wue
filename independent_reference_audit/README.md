@@ -59,3 +59,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Targeted G03/G05 chiller catalog-domain repair
 
 [Report](chiller_gate4/README.md) · [Gate matrix](chiller_gate4/gate_matrix.tsv) · [Benchmark](chiller_gate4/benchmark.py) · [Catalog results](chiller_gate4/catalog_results.json) · [Native replay results](chiller_gate4/replay_results.json) · [Source review](chiller_gate4/source_review.tsv). 167 catalog pairs; 40 native day runs; 30/30 candidate days feasible in documented temperature maps. Source provenance, hydraulic/part-load, cold-weather and independent field evidence remain incomplete; canonical unchanged.
+
+## Integrated presentation and results release — December 10, 2026
+
+[Latest presentation and report](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/README.md) · [29-slide PDF](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/JWAFS_presentation_only.pdf) · [HTML report](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/JWAFS_integrated_results_updated.html) · [Exact artifact manifest](../PUE/JWAFS_presentation/iterations/2026-12-10/integrated_update/manifest.json). Consolidates all prior campaigns through `b09766b8ed787af6501ab84853d354bced018d94`; no new numerical experiments or changes to canonical models. Larger PDF/PPTX/ODP preserved as verified binary parts with reconstruction script.

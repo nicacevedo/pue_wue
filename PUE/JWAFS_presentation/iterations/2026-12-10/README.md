@@ -19,3 +19,7 @@ General equations and proposed controls are not implemented merely because prese
 **Pending:** the connector can write text/Git objects but cannot access local binary bytes for upload; direct git network unavailable. No PDF/ODP binary is claimed present here. See [manifest](manifest.csv) for exact checksums, Git blob IDs and sizes. The companion local upload archive places the files in this directory; extract into a checkout on the research branch, verify SHA-256, stage only these six files, commit and push. Update manifest status after verifying remote tree. Keep original binaries intact. Builder scripts may be retained separately as historical source snapshots, but depend on local input paths and are not a portable build pipeline.
 
 [Research registry](../../../SPECpower_full_suite_bundle/my_docs_md/ResearchRegistry/2026-12-10/README.md)
+
+## Later integrated research update
+
+See [integrated_update](integrated_update/README.md) for the latest 29-slide talk and 80-slide master, HTML report, and exact-byte multipart storage. This later version does not change the pending status of the six older binaries listed above.

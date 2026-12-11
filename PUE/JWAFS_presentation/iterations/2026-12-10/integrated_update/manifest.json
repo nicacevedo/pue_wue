@@ -1,0 +1,189 @@
+{
+  "research_baseline": "b09766b8ed787af6501ab84853d354bced018d94",
+  "release_date": "2026-12-10",
+  "artifacts": [
+    {
+      "filename": "JWAFS_integrated_results_updated.html",
+      "bytes": 1575984,
+      "sha256": "b79d0172198b51371123eeae1aee671be0ab041dbeae28bea058e0277408dc4c",
+      "git_blob_sha1": "6f62c0b4a1ec38f6945772e36e5569e5b3073fda",
+      "path": "JWAFS_integrated_results_updated.html"
+    },
+    {
+      "filename": "JWAFS_presentation_only.pdf",
+      "bytes": 979073,
+      "sha256": "c329f7e2c46d545440ffd366f9705c8d50c67806c710a49a0708188bf0acca98",
+      "git_blob_sha1": "5e7cfe0968ad2f66ca2eb1694eb04d4c92a7877f",
+      "path": "JWAFS_presentation_only.pdf"
+    },
+    {
+      "filename": "JWAFS_modeling_updated.pdf",
+      "bytes": 5318489,
+      "sha256": "a7e67cb4903fcf2d157e11baa07b80ef2314c3b4c4bcfb7dee88e24ec3c43bb9",
+      "git_blob_sha1": "354fa19bc415730c6c5ef1d4b5e4325764914a91",
+      "parts": [
+        {
+          "path": "parts/JWAFS_modeling_updated.pdf.part000",
+          "bytes": 900000,
+          "git_blob_sha1": "7465ca7b4591ae1a1f7750bcb36a77daf9eb39ad"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pdf.part001",
+          "bytes": 900000,
+          "git_blob_sha1": "504a61504e0760e8d668437947b288d1cb348c81"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pdf.part002",
+          "bytes": 900000,
+          "git_blob_sha1": "252b0285b68dc4c17ed60d4f12e641c7730c5760"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pdf.part003",
+          "bytes": 900000,
+          "git_blob_sha1": "0b032019371fd5c0c2d24eb2f24602631886033a"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pdf.part004",
+          "bytes": 900000,
+          "git_blob_sha1": "b16857ef7ecd3bd4663a72d3ff5a7ceccb4dfc78"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pdf.part005",
+          "bytes": 818489,
+          "git_blob_sha1": "4c79610a500ad6c30fb106bf8cc3e73ff171cb82"
+        }
+      ]
+    },
+    {
+      "filename": "JWAFS_modeling_updated.pptx",
+      "bytes": 3237293,
+      "sha256": "5632caee427a7cdbef71b58bcc1899ebca1df3d1ca156425583c01b28d517dc3",
+      "git_blob_sha1": "3c083f081863c3cbfccff1b6e5033f5ce2f54451",
+      "parts": [
+        {
+          "path": "parts/JWAFS_modeling_updated.pptx.part000",
+          "bytes": 900000,
+          "git_blob_sha1": "d3d1f7056aee6543fe5b49aa61535d854f386833"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pptx.part001",
+          "bytes": 900000,
+          "git_blob_sha1": "65a238458a8411e491d274286d346b2bdf14ea4e"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pptx.part002",
+          "bytes": 900000,
+          "git_blob_sha1": "4a8667773ca86ba4f4a583d4e7d55e45e0659c31"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.pptx.part003",
+          "bytes": 537293,
+          "git_blob_sha1": "a1275164365908911e0e8976a5f44317f94f4079"
+        }
+      ]
+    },
+    {
+      "filename": "JWAFS_modeling_updated.odp",
+      "bytes": 16349145,
+      "sha256": "53b93263f71dd715741d390b3b0a48ea48146d8425709f743c8bd78801cccc04",
+      "git_blob_sha1": "2925ccc467fe721f994f885a53588eaf5574b79e",
+      "parts": [
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part000",
+          "bytes": 900000,
+          "git_blob_sha1": "d1e05734e42fec96a8d144a48264889034d97ab5"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part001",
+          "bytes": 900000,
+          "git_blob_sha1": "7130ec14f2a91bc61403fbb7a449c9b0aab652fb"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part002",
+          "bytes": 900000,
+          "git_blob_sha1": "11b32fcb1ae0674f942b441fd01d054784143768"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part003",
+          "bytes": 900000,
+          "git_blob_sha1": "5c296e3e49db6af6a7dfc9a742c9929bb5a18b4f"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part004",
+          "bytes": 900000,
+          "git_blob_sha1": "c7a96ad6253c20ce282775a36fac5912663486e1"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part005",
+          "bytes": 900000,
+          "git_blob_sha1": "b574d3652ea29823fb12b44d0fbf8a996ec3f5b5"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part006",
+          "bytes": 900000,
+          "git_blob_sha1": "9e2fd61090cb4d4727e506fa9b53adda0aae1978"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part007",
+          "bytes": 900000,
+          "git_blob_sha1": "b872a248c18085fc8a4936793efda23c1f32c72b"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part008",
+          "bytes": 900000,
+          "git_blob_sha1": "e6b2f74ea0c353de764d2ae7bcb0c3359914710e"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part009",
+          "bytes": 900000,
+          "git_blob_sha1": "e447b9009b9c29f8eae623a3ce1e464ef3f3e72a"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part010",
+          "bytes": 900000,
+          "git_blob_sha1": "a2dc6d7afac0485016f0b419d35d8c7a49746711"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part011",
+          "bytes": 900000,
+          "git_blob_sha1": "6e2acd24948e4401b8e2354be3afe7de7c2ae56b"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part012",
+          "bytes": 900000,
+          "git_blob_sha1": "cdcb6d4dfac87703b1b761b194de949511b95a1d"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part013",
+          "bytes": 900000,
+          "git_blob_sha1": "52fa3365d5f53a2ef88faa270061b41afe8c8dbd"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part014",
+          "bytes": 900000,
+          "git_blob_sha1": "2fbf52f30ffdcb8b51cb16c1aa3fa64c86b414cb"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part015",
+          "bytes": 900000,
+          "git_blob_sha1": "cf3a7fb213965fcd3670f8a261a5453268b06879"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part016",
+          "bytes": 900000,
+          "git_blob_sha1": "7f14f05842a33ccbd5825f5df44d9e854c5ed6f7"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part017",
+          "bytes": 900000,
+          "git_blob_sha1": "dee61cf0a98ff50cedc5ff25dffd4d371146f54b"
+        },
+        {
+          "path": "parts/JWAFS_modeling_updated.odp.part018",
+          "bytes": 149145,
+          "git_blob_sha1": "f2755e4e6ce96f48fbea32aa3997fcf2f3e8feb7"
+        }
+      ]
+    }
+  ]
+}
