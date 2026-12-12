@@ -1,0 +1,217 @@
+case,screen,hour,valid_actions,numerical_actions,db,wb
+hot-dry,new catalog temperature only,0,8,152,27.343145750507617,17.585786438469086
+hot-dry,new catalog temperature only,1,8,158,26.07179676972449,17.267949195052886
+hot-dry,new catalog temperature only,2,8,160,25.27259338968745,17.068148345020287
+hot-dry,new catalog temperature only,3,8,164,25.0,17.00000000415228
+hot-dry,new catalog temperature only,4,8,164,25.27259338968745,17.068148345020287
+hot-dry,new catalog temperature only,5,8,164,26.07179676972449,17.267949195052886
+hot-dry,new catalog temperature only,6,8,160,27.34314575050762,17.585786438469093
+hot-dry,new catalog temperature only,7,8,154,29.0,18.000000007527998
+hot-dry,new catalog temperature only,8,150,150,30.929447639179838,18.48236190922312
+hot-dry,new catalog temperature only,9,118,118,33.0,19.000000007737423
+hot-dry,new catalog temperature only,10,112,112,35.070552360820166,19.51763807945639
+hot-dry,new catalog temperature only,11,112,112,37.0,19.99999999379441
+hot-dry,new catalog temperature only,12,114,114,38.65685424949238,20.41421355904037
+hot-dry,new catalog temperature only,13,134,134,39.92820323027551,20.732050821338696
+hot-dry,new catalog temperature only,14,132,132,40.72740661031255,20.931851640571043
+hot-dry,new catalog temperature only,15,132,132,41.0,21.000000014797404
+hot-dry,new catalog temperature only,16,132,132,40.72740661031255,20.931851640571043
+hot-dry,new catalog temperature only,17,128,128,39.92820323027551,20.732050821338696
+hot-dry,new catalog temperature only,18,124,124,38.65685424949238,20.41421355904037
+hot-dry,new catalog temperature only,19,106,106,37.0,19.99999999379441
+hot-dry,new catalog temperature only,20,108,108,35.070552360820166,19.51763807945639
+hot-dry,new catalog temperature only,21,126,126,33.0,19.000000007737423
+hot-dry,new catalog temperature only,22,134,134,30.929447639179838,18.48236190922312
+hot-dry,new catalog temperature only,23,8,146,29.0,18.000000007527998
+hot-dry,new catalog temperature+PLR legacy stage,0,8,152,27.343145750507617,17.585786438469086
+hot-dry,new catalog temperature+PLR legacy stage,1,8,158,26.07179676972449,17.267949195052886
+hot-dry,new catalog temperature+PLR legacy stage,2,8,160,25.27259338968745,17.068148345020287
+hot-dry,new catalog temperature+PLR legacy stage,3,8,164,25.0,17.00000000415228
+hot-dry,new catalog temperature+PLR legacy stage,4,8,164,25.27259338968745,17.068148345020287
+hot-dry,new catalog temperature+PLR legacy stage,5,8,164,26.07179676972449,17.267949195052886
+hot-dry,new catalog temperature+PLR legacy stage,6,8,160,27.34314575050762,17.585786438469093
+hot-dry,new catalog temperature+PLR legacy stage,7,8,154,29.0,18.000000007527998
+hot-dry,new catalog temperature+PLR legacy stage,8,150,150,30.929447639179838,18.48236190922312
+hot-dry,new catalog temperature+PLR legacy stage,9,118,118,33.0,19.000000007737423
+hot-dry,new catalog temperature+PLR legacy stage,10,112,112,35.070552360820166,19.51763807945639
+hot-dry,new catalog temperature+PLR legacy stage,11,112,112,37.0,19.99999999379441
+hot-dry,new catalog temperature+PLR legacy stage,12,114,114,38.65685424949238,20.41421355904037
+hot-dry,new catalog temperature+PLR legacy stage,13,134,134,39.92820323027551,20.732050821338696
+hot-dry,new catalog temperature+PLR legacy stage,14,132,132,40.72740661031255,20.931851640571043
+hot-dry,new catalog temperature+PLR legacy stage,15,132,132,41.0,21.000000014797404
+hot-dry,new catalog temperature+PLR legacy stage,16,132,132,40.72740661031255,20.931851640571043
+hot-dry,new catalog temperature+PLR legacy stage,17,128,128,39.92820323027551,20.732050821338696
+hot-dry,new catalog temperature+PLR legacy stage,18,124,124,38.65685424949238,20.41421355904037
+hot-dry,new catalog temperature+PLR legacy stage,19,106,106,37.0,19.99999999379441
+hot-dry,new catalog temperature+PLR legacy stage,20,108,108,35.070552360820166,19.51763807945639
+hot-dry,new catalog temperature+PLR legacy stage,21,126,126,33.0,19.000000007737423
+hot-dry,new catalog temperature+PLR legacy stage,22,134,134,30.929447639179838,18.48236190922312
+hot-dry,new catalog temperature+PLR legacy stage,23,8,146,29.0,18.000000007527998
+hot-dry,new catalog temperature+PLR any stage proxy,0,8,152,27.343145750507617,17.585786438469086
+hot-dry,new catalog temperature+PLR any stage proxy,1,8,158,26.07179676972449,17.267949195052886
+hot-dry,new catalog temperature+PLR any stage proxy,2,8,160,25.27259338968745,17.068148345020287
+hot-dry,new catalog temperature+PLR any stage proxy,3,8,164,25.0,17.00000000415228
+hot-dry,new catalog temperature+PLR any stage proxy,4,8,164,25.27259338968745,17.068148345020287
+hot-dry,new catalog temperature+PLR any stage proxy,5,8,164,26.07179676972449,17.267949195052886
+hot-dry,new catalog temperature+PLR any stage proxy,6,8,160,27.34314575050762,17.585786438469093
+hot-dry,new catalog temperature+PLR any stage proxy,7,8,154,29.0,18.000000007527998
+hot-dry,new catalog temperature+PLR any stage proxy,8,150,150,30.929447639179838,18.48236190922312
+hot-dry,new catalog temperature+PLR any stage proxy,9,118,118,33.0,19.000000007737423
+hot-dry,new catalog temperature+PLR any stage proxy,10,112,112,35.070552360820166,19.51763807945639
+hot-dry,new catalog temperature+PLR any stage proxy,11,112,112,37.0,19.99999999379441
+hot-dry,new catalog temperature+PLR any stage proxy,12,114,114,38.65685424949238,20.41421355904037
+hot-dry,new catalog temperature+PLR any stage proxy,13,134,134,39.92820323027551,20.732050821338696
+hot-dry,new catalog temperature+PLR any stage proxy,14,132,132,40.72740661031255,20.931851640571043
+hot-dry,new catalog temperature+PLR any stage proxy,15,132,132,41.0,21.000000014797404
+hot-dry,new catalog temperature+PLR any stage proxy,16,132,132,40.72740661031255,20.931851640571043
+hot-dry,new catalog temperature+PLR any stage proxy,17,128,128,39.92820323027551,20.732050821338696
+hot-dry,new catalog temperature+PLR any stage proxy,18,124,124,38.65685424949238,20.41421355904037
+hot-dry,new catalog temperature+PLR any stage proxy,19,106,106,37.0,19.99999999379441
+hot-dry,new catalog temperature+PLR any stage proxy,20,108,108,35.070552360820166,19.51763807945639
+hot-dry,new catalog temperature+PLR any stage proxy,21,126,126,33.0,19.000000007737423
+hot-dry,new catalog temperature+PLR any stage proxy,22,134,134,30.929447639179838,18.48236190922312
+hot-dry,new catalog temperature+PLR any stage proxy,23,8,146,29.0,18.000000007527998
+hot-humid,new catalog temperature only,0,8,150,28.17157287525381,23.939339829946757
+hot-humid,new catalog temperature only,1,8,156,27.535898384862243,23.700961898315494
+hot-humid,new catalog temperature only,2,8,158,27.136296694843725,23.5511112562005
+hot-humid,new catalog temperature only,3,8,164,27.0,23.500000001756703
+hot-humid,new catalog temperature only,4,8,164,27.13629669484373,23.5511112562005
+hot-humid,new catalog temperature only,5,8,162,27.535898384862247,23.700961898315494
+hot-humid,new catalog temperature only,6,8,158,28.17157287525381,23.939339829946757
+hot-humid,new catalog temperature only,7,8,152,29.0,24.249999994085105
+hot-humid,new catalog temperature only,8,150,150,29.96472381958992,24.611771429802324
+hot-humid,new catalog temperature only,9,118,118,31.0,24.99999999372232
+hot-humid,new catalog temperature only,10,114,114,32.03527618041008,25.388228569517096
+hot-humid,new catalog temperature only,11,114,114,33.0,25.750000004153964
+hot-humid,new catalog temperature only,12,114,114,33.82842712474619,26.060660175085488
+hot-humid,new catalog temperature only,13,138,138,34.46410161513776,26.299038106288837
+hot-humid,new catalog temperature only,14,140,140,34.86370330515627,26.448888748204872
+hot-humid,new catalog temperature only,15,140,140,35.0,26.50000000195448
+hot-humid,new catalog temperature only,16,138,138,34.86370330515627,26.448888748204872
+hot-humid,new catalog temperature only,17,132,132,34.46410161513776,26.299038106288837
+hot-humid,new catalog temperature only,18,130,130,33.82842712474619,26.060660175085488
+hot-humid,new catalog temperature only,19,110,110,33.0,25.750000004153964
+hot-humid,new catalog temperature only,20,110,110,32.03527618041008,25.388228569517096
+hot-humid,new catalog temperature only,21,126,126,31.0,24.99999999372232
+hot-humid,new catalog temperature only,22,132,132,29.96472381958992,24.611771429802324
+hot-humid,new catalog temperature only,23,8,144,29.0,24.249999994085105
+hot-humid,new catalog temperature+PLR legacy stage,0,8,150,28.17157287525381,23.939339829946757
+hot-humid,new catalog temperature+PLR legacy stage,1,8,156,27.535898384862243,23.700961898315494
+hot-humid,new catalog temperature+PLR legacy stage,2,8,158,27.136296694843725,23.5511112562005
+hot-humid,new catalog temperature+PLR legacy stage,3,8,164,27.0,23.500000001756703
+hot-humid,new catalog temperature+PLR legacy stage,4,8,164,27.13629669484373,23.5511112562005
+hot-humid,new catalog temperature+PLR legacy stage,5,8,162,27.535898384862247,23.700961898315494
+hot-humid,new catalog temperature+PLR legacy stage,6,8,158,28.17157287525381,23.939339829946757
+hot-humid,new catalog temperature+PLR legacy stage,7,8,152,29.0,24.249999994085105
+hot-humid,new catalog temperature+PLR legacy stage,8,150,150,29.96472381958992,24.611771429802324
+hot-humid,new catalog temperature+PLR legacy stage,9,118,118,31.0,24.99999999372232
+hot-humid,new catalog temperature+PLR legacy stage,10,114,114,32.03527618041008,25.388228569517096
+hot-humid,new catalog temperature+PLR legacy stage,11,114,114,33.0,25.750000004153964
+hot-humid,new catalog temperature+PLR legacy stage,12,114,114,33.82842712474619,26.060660175085488
+hot-humid,new catalog temperature+PLR legacy stage,13,138,138,34.46410161513776,26.299038106288837
+hot-humid,new catalog temperature+PLR legacy stage,14,140,140,34.86370330515627,26.448888748204872
+hot-humid,new catalog temperature+PLR legacy stage,15,140,140,35.0,26.50000000195448
+hot-humid,new catalog temperature+PLR legacy stage,16,138,138,34.86370330515627,26.448888748204872
+hot-humid,new catalog temperature+PLR legacy stage,17,132,132,34.46410161513776,26.299038106288837
+hot-humid,new catalog temperature+PLR legacy stage,18,130,130,33.82842712474619,26.060660175085488
+hot-humid,new catalog temperature+PLR legacy stage,19,110,110,33.0,25.750000004153964
+hot-humid,new catalog temperature+PLR legacy stage,20,110,110,32.03527618041008,25.388228569517096
+hot-humid,new catalog temperature+PLR legacy stage,21,126,126,31.0,24.99999999372232
+hot-humid,new catalog temperature+PLR legacy stage,22,132,132,29.96472381958992,24.611771429802324
+hot-humid,new catalog temperature+PLR legacy stage,23,8,144,29.0,24.249999994085105
+hot-humid,new catalog temperature+PLR any stage proxy,0,8,150,28.17157287525381,23.939339829946757
+hot-humid,new catalog temperature+PLR any stage proxy,1,8,156,27.535898384862243,23.700961898315494
+hot-humid,new catalog temperature+PLR any stage proxy,2,8,158,27.136296694843725,23.5511112562005
+hot-humid,new catalog temperature+PLR any stage proxy,3,8,164,27.0,23.500000001756703
+hot-humid,new catalog temperature+PLR any stage proxy,4,8,164,27.13629669484373,23.5511112562005
+hot-humid,new catalog temperature+PLR any stage proxy,5,8,162,27.535898384862247,23.700961898315494
+hot-humid,new catalog temperature+PLR any stage proxy,6,8,158,28.17157287525381,23.939339829946757
+hot-humid,new catalog temperature+PLR any stage proxy,7,8,152,29.0,24.249999994085105
+hot-humid,new catalog temperature+PLR any stage proxy,8,150,150,29.96472381958992,24.611771429802324
+hot-humid,new catalog temperature+PLR any stage proxy,9,118,118,31.0,24.99999999372232
+hot-humid,new catalog temperature+PLR any stage proxy,10,114,114,32.03527618041008,25.388228569517096
+hot-humid,new catalog temperature+PLR any stage proxy,11,114,114,33.0,25.750000004153964
+hot-humid,new catalog temperature+PLR any stage proxy,12,114,114,33.82842712474619,26.060660175085488
+hot-humid,new catalog temperature+PLR any stage proxy,13,138,138,34.46410161513776,26.299038106288837
+hot-humid,new catalog temperature+PLR any stage proxy,14,140,140,34.86370330515627,26.448888748204872
+hot-humid,new catalog temperature+PLR any stage proxy,15,140,140,35.0,26.50000000195448
+hot-humid,new catalog temperature+PLR any stage proxy,16,138,138,34.86370330515627,26.448888748204872
+hot-humid,new catalog temperature+PLR any stage proxy,17,132,132,34.46410161513776,26.299038106288837
+hot-humid,new catalog temperature+PLR any stage proxy,18,130,130,33.82842712474619,26.060660175085488
+hot-humid,new catalog temperature+PLR any stage proxy,19,110,110,33.0,25.750000004153964
+hot-humid,new catalog temperature+PLR any stage proxy,20,110,110,32.03527618041008,25.388228569517096
+hot-humid,new catalog temperature+PLR any stage proxy,21,126,126,31.0,24.99999999372232
+hot-humid,new catalog temperature+PLR any stage proxy,22,132,132,29.96472381958992,24.611771429802324
+hot-humid,new catalog temperature+PLR any stage proxy,23,8,144,29.0,24.249999994085105
+mild,new catalog temperature only,0,8,156,9.46446609406726,6.585786438057451
+mild,new catalog temperature only,1,8,160,8.669872981077805,6.2679491920161965
+mild,new catalog temperature only,2,8,160,8.17037086855466,6.068148345811094
+mild,new catalog temperature only,3,8,164,8.0,5.999999996654184
+mild,new catalog temperature only,4,8,164,8.17037086855466,6.068148345811094
+mild,new catalog temperature only,5,8,164,8.669872981077805,6.2679491920161965
+mild,new catalog temperature only,6,8,160,9.464466094067262,6.585786438057453
+mild,new catalog temperature only,7,8,156,10.5,6.9999999967345365
+mild,new catalog temperature only,8,8,156,11.705904774487395,7.482361908507566
+mild,new catalog temperature only,9,6,124,13.0,7.999999997470436
+mild,new catalog temperature only,10,6,120,14.294095225512605,8.517638087364803
+mild,new catalog temperature only,11,6,120,15.5,9.000000004808385
+mild,new catalog temperature only,12,6,124,16.535533905932738,9.41421356004112
+mild,new catalog temperature only,13,8,156,17.330127018922195,9.732050810583411
+mild,new catalog temperature only,14,8,156,17.82962913144534,9.931851653061823
+mild,new catalog temperature only,15,8,156,18.0,10.000000000492546
+mild,new catalog temperature only,16,8,156,17.82962913144534,9.931851653061823
+mild,new catalog temperature only,17,6,147,17.330127018922195,9.732050810583411
+mild,new catalog temperature only,18,6,138,16.535533905932738,9.41421356004112
+mild,new catalog temperature only,19,6,120,15.5,9.000000004808385
+mild,new catalog temperature only,20,6,120,14.294095225512605,8.517638087364803
+mild,new catalog temperature only,21,6,134,13.0,7.999999997470436
+mild,new catalog temperature only,22,6,144,11.705904774487395,7.482361908507566
+mild,new catalog temperature only,23,8,152,10.5,6.9999999967345365
+mild,new catalog temperature+PLR legacy stage,0,8,156,9.46446609406726,6.585786438057451
+mild,new catalog temperature+PLR legacy stage,1,8,160,8.669872981077805,6.2679491920161965
+mild,new catalog temperature+PLR legacy stage,2,8,160,8.17037086855466,6.068148345811094
+mild,new catalog temperature+PLR legacy stage,3,8,164,8.0,5.999999996654184
+mild,new catalog temperature+PLR legacy stage,4,8,164,8.17037086855466,6.068148345811094
+mild,new catalog temperature+PLR legacy stage,5,8,164,8.669872981077805,6.2679491920161965
+mild,new catalog temperature+PLR legacy stage,6,8,160,9.464466094067262,6.585786438057453
+mild,new catalog temperature+PLR legacy stage,7,8,156,10.5,6.9999999967345365
+mild,new catalog temperature+PLR legacy stage,8,8,156,11.705904774487395,7.482361908507566
+mild,new catalog temperature+PLR legacy stage,9,6,124,13.0,7.999999997470436
+mild,new catalog temperature+PLR legacy stage,10,6,120,14.294095225512605,8.517638087364803
+mild,new catalog temperature+PLR legacy stage,11,6,120,15.5,9.000000004808385
+mild,new catalog temperature+PLR legacy stage,12,6,124,16.535533905932738,9.41421356004112
+mild,new catalog temperature+PLR legacy stage,13,8,156,17.330127018922195,9.732050810583411
+mild,new catalog temperature+PLR legacy stage,14,8,156,17.82962913144534,9.931851653061823
+mild,new catalog temperature+PLR legacy stage,15,8,156,18.0,10.000000000492546
+mild,new catalog temperature+PLR legacy stage,16,8,156,17.82962913144534,9.931851653061823
+mild,new catalog temperature+PLR legacy stage,17,6,147,17.330127018922195,9.732050810583411
+mild,new catalog temperature+PLR legacy stage,18,6,138,16.535533905932738,9.41421356004112
+mild,new catalog temperature+PLR legacy stage,19,6,120,15.5,9.000000004808385
+mild,new catalog temperature+PLR legacy stage,20,6,120,14.294095225512605,8.517638087364803
+mild,new catalog temperature+PLR legacy stage,21,6,134,13.0,7.999999997470436
+mild,new catalog temperature+PLR legacy stage,22,6,144,11.705904774487395,7.482361908507566
+mild,new catalog temperature+PLR legacy stage,23,8,152,10.5,6.9999999967345365
+mild,new catalog temperature+PLR any stage proxy,0,8,156,9.46446609406726,6.585786438057451
+mild,new catalog temperature+PLR any stage proxy,1,8,160,8.669872981077805,6.2679491920161965
+mild,new catalog temperature+PLR any stage proxy,2,8,160,8.17037086855466,6.068148345811094
+mild,new catalog temperature+PLR any stage proxy,3,8,164,8.0,5.999999996654184
+mild,new catalog temperature+PLR any stage proxy,4,8,164,8.17037086855466,6.068148345811094
+mild,new catalog temperature+PLR any stage proxy,5,8,164,8.669872981077805,6.2679491920161965
+mild,new catalog temperature+PLR any stage proxy,6,8,160,9.464466094067262,6.585786438057453
+mild,new catalog temperature+PLR any stage proxy,7,8,156,10.5,6.9999999967345365
+mild,new catalog temperature+PLR any stage proxy,8,8,156,11.705904774487395,7.482361908507566
+mild,new catalog temperature+PLR any stage proxy,9,6,124,13.0,7.999999997470436
+mild,new catalog temperature+PLR any stage proxy,10,6,120,14.294095225512605,8.517638087364803
+mild,new catalog temperature+PLR any stage proxy,11,6,120,15.5,9.000000004808385
+mild,new catalog temperature+PLR any stage proxy,12,6,124,16.535533905932738,9.41421356004112
+mild,new catalog temperature+PLR any stage proxy,13,8,156,17.330127018922195,9.732050810583411
+mild,new catalog temperature+PLR any stage proxy,14,8,156,17.82962913144534,9.931851653061823
+mild,new catalog temperature+PLR any stage proxy,15,8,156,18.0,10.000000000492546
+mild,new catalog temperature+PLR any stage proxy,16,8,156,17.82962913144534,9.931851653061823
+mild,new catalog temperature+PLR any stage proxy,17,6,147,17.330127018922195,9.732050810583411
+mild,new catalog temperature+PLR any stage proxy,18,6,138,16.535533905932738,9.41421356004112
+mild,new catalog temperature+PLR any stage proxy,19,6,120,15.5,9.000000004808385
+mild,new catalog temperature+PLR any stage proxy,20,6,120,14.294095225512605,8.517638087364803
+mild,new catalog temperature+PLR any stage proxy,21,6,134,13.0,7.999999997470436
+mild,new catalog temperature+PLR any stage proxy,22,6,144,11.705904774487395,7.482361908507566
+mild,new catalog temperature+PLR any stage proxy,23,8,152,10.5,6.9999999967345365
