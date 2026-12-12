@@ -1,0 +1,10 @@
+case,screen,actions,numerical_actions,hours_without_action,min_actions
+hot-dry,new catalog temperature only,1934,3284,0,8
+hot-dry,new catalog temperature+PLR legacy stage,1934,3284,0,8
+hot-dry,new catalog temperature+PLR any stage proxy,1934,3284,0,8
+hot-humid,new catalog temperature only,1978,3314,0,8
+hot-humid,new catalog temperature+PLR legacy stage,1978,3314,0,8
+hot-humid,new catalog temperature+PLR any stage proxy,1978,3314,0,8
+mild,new catalog temperature only,172,3507,0,6
+mild,new catalog temperature+PLR legacy stage,172,3507,0,6
+mild,new catalog temperature+PLR any stage proxy,172,3507,0,6

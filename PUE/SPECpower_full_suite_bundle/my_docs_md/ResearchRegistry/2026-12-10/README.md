@@ -30,3 +30,7 @@ See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new execute
 ### LB03 expanded reproducibility record
 
 [Expanded LB03 report](LB03_equipment_joint_repair/REPORT_EXPANDED.md) and [verified core bundle](LB03_equipment_joint_repair/LB03_core_repository.zip) supplement the first LB03 commit. Full hourly joint and equipment event outputs, per-branch temperature/PLR domain audit, source-plan cross-scoring and exact source hashes are now committed. The previous report remains historical, including its original WaterSplit allocation check. No production changes.
+
+## LB04 — post-merge numerical audit
+
+[Report](LB04_numerical_audit/REPORT.md) · [Exact audit bundle](LB04_numerical_audit/LB04_audit_bundle.zip). Main merge PR #3 at `277f756b81953ce8e701ebf18251286f16d98861` verified. Independent re-scoring of all 47 LB03 schedules and reoptimization with strict cumulative workload bounds; P1 no-plan severity and new-catalog evidence screening across the whole action catalogue. 48 solver calls, 22 optimal and 26 proven infeasible, no timeouts. All original results preserved. No new physically validated equipment map or native literature reproduction.

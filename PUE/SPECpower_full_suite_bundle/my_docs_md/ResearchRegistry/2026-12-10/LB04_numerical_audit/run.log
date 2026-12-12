@@ -1,0 +1,48 @@
+hot-dry P1-C1-W1 strict workload optimum 2 nan nan
+hot-dry P2-C2-W2 strict workload optimum 0 2549.6166791524274 34.817221521001194
+hot-dry P3-C3-W3 strict workload optimum 0 2549.00831480214 34.82667472920907
+hot-dry P3-C3-W4 strict workload optimum 0 2549.00831480214 34.77908680577426
+hot-dry P3-C3-W0 strict workload optimum 0 2549.00831480214 34.8245043566089
+hot-dry P1 minimum water at 2550 kW 2 nan nan
+hot-dry P1 minimum peak no water limit 0 2551.5919192157717 42.26287864351852
+hot-dry P1 minimum peak with water cap 0 2551.5919192157717 30.045245280306567
+hot-dry new catalog temperature only min water 2 nan nan
+hot-dry new catalog temperature only cap feasibility 2 nan nan
+hot-dry domain screen max training with all CPU work 0 2549.00831480214 45.24356188210093
+hot-dry domain screen max training with all CPU work and water cap 0 2521.6650519830396 34.436661512937555
+hot-dry new catalog temperature+PLR legacy stage min water 2 nan nan
+hot-dry new catalog temperature+PLR legacy stage cap feasibility 2 nan nan
+hot-dry new catalog temperature+PLR any stage proxy min water 2 nan nan
+hot-dry new catalog temperature+PLR any stage proxy cap feasibility 2 nan nan
+hot-humid P1-C1-W1 strict workload optimum 2 nan nan
+hot-humid P2-C2-W2 strict workload optimum 0 2548.285769598506 24.58190758482607
+hot-humid P3-C3-W3 strict workload optimum 0 2544.854226387728 24.58909723025423
+hot-humid P3-C3-W4 strict workload optimum 0 2544.854226387728 24.57241900170158
+hot-humid P3-C3-W0 strict workload optimum 0 2544.854226387728 24.589115029517547
+hot-humid P1 minimum water at 2550 kW 2 nan nan
+hot-humid P1 minimum peak no water limit 0 2551.5919192157717 42.26287864351852
+hot-humid P1 minimum peak with water cap 0 2551.5919192157717 24.475743019059365
+hot-humid new catalog temperature only min water 2 nan nan
+hot-humid new catalog temperature only cap feasibility 2 nan nan
+hot-humid domain screen max training with all CPU work 0 2544.854226387728 30.049546930217563
+hot-humid domain screen max training with all CPU work and water cap 0 2544.854226387728 24.476851144339992
+hot-humid new catalog temperature+PLR legacy stage min water 2 nan nan
+hot-humid new catalog temperature+PLR legacy stage cap feasibility 2 nan nan
+hot-humid new catalog temperature+PLR any stage proxy min water 2 nan nan
+hot-humid new catalog temperature+PLR any stage proxy cap feasibility 2 nan nan
+mild P1-C1-W1 strict workload optimum 2 nan nan
+mild P2-C2-W2 strict workload optimum 0 2475.4583843461082 15.341754087707868
+mild P3-C3-W3 strict workload optimum 0 2499.133082381591 15.342702615028099
+mild P3-C3-W4 strict workload optimum 0 2499.133082381591 15.24732593535773
+mild P3-C3-W0 strict workload optimum 0 2499.133082381591 15.322550739217045
+mild P1 minimum water at 2550 kW 2 nan nan
+mild P1 minimum peak no water limit 0 2551.5919192157717 42.26287864351852
+mild P1 minimum peak with water cap 0 2677.197712091181 15.148778856538339
+mild new catalog temperature only min water 2 nan nan
+mild new catalog temperature only cap feasibility 2 nan nan
+mild domain screen max training with all CPU work 2 nan nan
+mild domain screen max training with all CPU work and water cap 2 nan nan
+mild new catalog temperature+PLR legacy stage min water 2 nan nan
+mild new catalog temperature+PLR legacy stage cap feasibility 2 nan nan
+mild new catalog temperature+PLR any stage proxy min water 2 nan nan
+mild new catalog temperature+PLR any stage proxy cap feasibility 2 nan nan

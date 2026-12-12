@@ -37,3 +37,8 @@ D20 equipment conditional validation and actual temperature-domain maps; D21 nat
 ### LB03 follow-up
 
 - Add actual-state domain audit, original-plan constraint decomposition, full joint and count-only event schedules, expanded report and exact core archive. Preserve first LB03 commit, historical model definitions and simulator. No new infrastructure designs or causal recourse executed. The core archive intentionally excludes the large RP1043 individual screened records and full pointwise WaterSplit verification output; reproducible using source inputs. SHA-256 `68f27604002bdb3c70e5cc68986a01fb0bf7329d075d63b167780b0f5d56c030`.
+
+## LB04 — post-merge audit
+
+- Add independent numerical regression test of LB03, strict cumulative-workload reoptimization, minimum-peak diagnostics and full-action temperature/PLR evidence screening. Retain all historical results and production simulator unchanged.
+- Register LB-F24–LB-F26. New archive exact SHA-256 `767d8cb890af3639a0b9abc752754dd6d487061398fb8f2886b905b5a04ed444`, 12,626 bytes, ZIP CRC and Git blob verified. Contains exact script, output CSVs, solver log, report and checksums; relies on previously committed LB03 core archive, not third-party raw data. New results only numerical; no additional native experiment or physically validated map.
