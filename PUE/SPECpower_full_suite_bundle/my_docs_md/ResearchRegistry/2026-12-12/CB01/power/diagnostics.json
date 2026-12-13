@@ -1,0 +1,44 @@
+[
+  {
+    "family": "L4",
+    "rows": 392,
+    "jobs": 3,
+    "fullMFU": 36.499864255879224,
+    "wallRows": 392
+  },
+  {
+    "family": "L40",
+    "rows": 504,
+    "jobs": 3,
+    "fullMFU": 33.900267945095536,
+    "wallRows": 504
+  },
+  {
+    "family": "4070",
+    "rows": 504,
+    "jobs": 3,
+    "fullMFU": 37.61395401844393,
+    "wallRows": 0
+  },
+  {
+    "family": "GPU06",
+    "rows": 336,
+    "jobs": 3,
+    "fullMFU": 47.10993908529692,
+    "wallRows": 336
+  },
+  {
+    "family": "A100",
+    "rows": 504,
+    "jobs": 3,
+    "fullMFU": 28.28971994853436,
+    "wallRows": 0
+  },
+  {
+    "family": "MI210",
+    "rows": 504,
+    "jobs": 3,
+    "fullMFU": 93.21359447591195,
+    "wallRows": 504
+  }
+]

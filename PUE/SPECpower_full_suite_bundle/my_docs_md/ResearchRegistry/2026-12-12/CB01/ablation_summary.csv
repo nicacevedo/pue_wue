@@ -1,0 +1,5 @@
+variant,p2_feasible_days,p2_reference_invalid_hours,p2_max_power_excess_kW,max_feasible_regret_pct
+legacy,0,17,3.33565,
+CPU_anchor,0,10,0,
+training_equal,3,0,0,0.377390
+CPU_anchor_training_equal,3,0,0,0.449274
