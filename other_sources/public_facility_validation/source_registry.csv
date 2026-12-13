@@ -1,0 +1,26 @@
+source_id,priority,boundary,url,access_status,variables,validation_use,limitations
+ESIF-HEAT,P0,thermal loops,https://github.com/M-D-Murphy/Data-Centre-Waste-Heat/tree/f2f733afb2e788a7a8ba1145f2f4d0762ecff133,monthly CSVs reread; raw minute data pending,"2016-09 to 2017-08; heat, supply/return temperature",thermal balance and partition,air summary header ambiguous; no external rejection split
+ESIF-WATER,P0,tower water,https://docs.nlr.gov/docs/fy18osti/72196.pdf,Fig. 4 visually digitized; source rechecked,12 approximate monthly targets,seasonal model diagnostic,estimated sand filter; excludes MAU; no independent hourly target
+ESIF-POWER,P0,power/weather,https://data.openei.org/submissions/8616,existing frozen repository; metadata reread,"2016-2025 common span; IT, cooling, HVAC, pump, weather",match 2016-17 timestamps,same lineage; coverage and time zones required
+AAU,P0,load/configuration,https://zenodo.org/records/24831920,record rechecked; archive not retrieved,"4 configurations x 4 loads; measured PIT/PDC, temperatures",configuration holdout,PSNC lacks power; derived KPI not independent
+RISE,P0,thermal architecture,https://zenodo.org/records/23237930,record rechecked; archive not retrieved,"9 servers, 5 air and 3 hybrid cases, five minutes",load/temperature and heat partition,older CPUs; different campaign dates; no water
+VANDERBILT,P0,chiller,https://iahmed.me/EngineeringScienceBuilding/datasets/v1/dataset.html,schema rechecked; raw pending,"2018 five-minute flow, temperatures, electrical power","COP, PLR, fans and pumps",building proxy; preprocessing W/K/m3/s; timezone removed
+GOOGLE,P0,water boundary,https://github.com/DumitruAndriuta/data-centre-water-energy/tree/cf21b32febfa56ef57f3e63a095909f59fe02d57,128 rows reread via connector; selected values retained,2022-25 location withdrawal/discharge/consumption,cross-site accounting heterogeneity,secondary transcription; primary source checks pending; no IT
+QUINCY,P0,reuse,https://www.epa.gov/waterreuse/water-reuse-case-study-quincy-washington,prior source inspection; acquisition pending,industrial reuse architecture and treatment volumes,recovery and supply mapping,throughput not freshwater abstraction; epochs
+RZREG,P1,cross-site,https://rechenzentrumsregister.bund.de/,registry lead from prior search,reported efficiency indicators,external distribution check,field availability and completeness not verified
+NYC-ANNUAL,P1,building boundary,https://data.cityofnewyork.us/d/5zyy-y8am,schema lead,annual energy/water and DC-specific fields,matched property checks,populated DC cases unknown
+NYC-MONTHLY,P1,building power,https://data.cityofnewyork.us/d/fvp3-gcb2,dataset lead,monthly energy,join by property/year,not monthly water
+AAU-AIRFLOW,P1,airflow,https://zenodo.org/records/21262042,prior metadata lead,"air velocity, temperature, power",effective delta T,raw pending; check lineage overlap
+DEC,P1,evaporative cooling,https://github.com/alaniszeo/OSD-ECMTest,prior inventory lead,experimental and modeled DEC/IEC/DIEC points,effectiveness,filter numerical data; pad not mist
+JOHRA,P1,humidification,https://doi.org/10.5281/zenodo.10780453,prior metadata lead,"airflow, humidity, water, electricity",moist-air balance,office proxy; raw pending
+AQUASPICE,P1,treatment,https://doi.org/10.17632/249yhxbcvj.1,prior metadata lead,pilot BAC/UF/RO,recovery and reject,not tower heat transfer
+ASHRAE1043,P1,chiller,https://figshare.com/articles/dataset/Chiller_operation_data_set/28435232,secondary archive lead,controlled operation/faults,domain sensitivity,verify primary provenance
+ALMERIA,P0,tower,https://zenodo.org/records/10806201,prior CB03-05 evidence; original archive pending,water-loss measurements,original/alternate version reconciliation,not necessarily evaporation; 132 vs 148 rows
+VA-DEQ,P1,withdrawal,https://datascience.deq.virginia.gov/Water-Withdrawals-View/,regulatory lead,monthly reported abstraction,direct permit match,no matching DC records verified
+EPA-DMR,P1,effluent,https://echo.epa.gov/tools/data-downloads/icis-npdes-dmr-summary,regulatory lead,outfall discharge and quality,return flows,facility matches unverified; sewer discharges may be absent
+DALLES,P1,municipal,https://www.thedalles.gov/,primary table not retrieved,Google service deliveries,independent water boundary,period and source mix unresolved
+MLPERF,P1,service/energy,https://mlcommons.org/benchmarks/inference-datacenter/,prior results portal lead,AC power measured submissions and throughput,energy per completed inference,only matched quality/latency/power results
+H100-B200,P1,device power,https://doi.org/10.1038/s41597-026-07496-6,existing repo lineage to check,training telemetry,architecture transfer,not full node AC
+EIA923,P2,indirect water,https://www.eia.gov/electricity/data/eia923/,existing public source,generator water and generation,grid water attribution,not onsite; average versus marginal
+AN2026,LEAD,tower water,https://doi.org/10.1016/j.energy.2026.143205,paper lead only,reported reconstruction error,method comparison,raw data unconfirmed
+SYNTHETIC,EXCLUDE,facility digital twin,https://github.com/gridpass/data-center-datasets,synthetic catalog lead,synthetic telemetry,simulation only,not empirical validation
