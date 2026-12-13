@@ -1,0 +1,77 @@
+{
+  "raw_rows": 55029,
+  "complete_hours": 381,
+  "humidity_semantics": {
+    "1": {
+      "MAE_against_g_per_kg_dry_air": 0.07606169326518991,
+      "MAE_against_g_per_m3": 1.5179658619455694
+    },
+    "2": {
+      "MAE_against_g_per_kg_dry_air": 0.08609789408182457,
+      "MAE_against_g_per_m3": 1.616286974455033
+    },
+    "3": {
+      "MAE_against_g_per_kg_dry_air": 0.09387241783428842,
+      "MAE_against_g_per_m3": 1.4156113161198483
+    },
+    "5": {
+      "MAE_against_g_per_kg_dry_air": 0.1639904815374129,
+      "MAE_against_g_per_m3": 1.715171363009732
+    },
+    "6": {
+      "MAE_against_g_per_kg_dry_air": 0.08072214273250818,
+      "MAE_against_g_per_m3": 1.7912046481669772
+    },
+    "7": {
+      "MAE_against_g_per_kg_dry_air": 0.04825717402112607,
+      "MAE_against_g_per_m3": 1.288344352790714
+    },
+    "8": {
+      "MAE_against_g_per_kg_dry_air": 0.07980758613586345,
+      "MAE_against_g_per_m3": 1.5689614949245794
+    },
+    "9": {
+      "MAE_against_g_per_kg_dry_air": 0.05050969436355228,
+      "MAE_against_g_per_m3": 1.2649704532375539
+    },
+    "10": {
+      "MAE_against_g_per_kg_dry_air": 0.09112804374821205,
+      "MAE_against_g_per_m3": 1.7272777446878038
+    }
+  },
+  "treatment": [
+    {
+      "period": "train",
+      "n": 276,
+      "upstream_counter": 21433.999999999985,
+      "supply_counter": 7220.299999999996,
+      "exhaust_counter": 223.40000000000055,
+      "apparent_product_to_feed": 0.3472846878790707,
+      "unclosed_counter": 13990.299999999988,
+      "product_exceeds_feed_hours": 5,
+      "feed_zero_hours": 28
+    },
+    {
+      "period": "test",
+      "n": 105,
+      "upstream_counter": 13870.499999999942,
+      "supply_counter": 6326.100000000006,
+      "exhaust_counter": 3381.899999999998,
+      "apparent_product_to_feed": 0.699902671136588,
+      "unclosed_counter": 4162.499999999938,
+      "product_exceeds_feed_hours": 1,
+      "feed_zero_hours": 0
+    },
+    {
+      "period": "all",
+      "n": 381,
+      "upstream_counter": 35304.49999999993,
+      "supply_counter": 13546.400000000001,
+      "exhaust_counter": 3605.2999999999984,
+      "apparent_product_to_feed": 0.48582192071832303,
+      "unclosed_counter": 18152.799999999927,
+      "product_exceeds_feed_hours": 6,
+      "feed_zero_hours": 28
+    }
+  ]
+}
