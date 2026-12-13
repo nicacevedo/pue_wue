@@ -1,0 +1,10 @@
+location,year,withdrawal_Mgal,discharge_Mgal,consumption_Mgal,consumption_fraction
+"Storey County, NV",2025,66.7,60,6.7,0.10044977511244378
+"Lancaster, OH",2025,307.1,171.3,135.8,0.44220123738196027
+"Mesa, AZ",2025,19.4,9.7,9.7,0.5
+"Quilicura, Chile",2025,278.2,135.2,143,0.5140186915887851
+"Council Bluffs, IA",2025,1746.4,400.4,1346,0.7707283554741181
+"Montgomery County, TN",2025,499.5,74.8,424.7,0.8502502502502503
+"Jackson County, AL",2025,191,17.4,173.6,0.9089005235602093
+"Lenoir, NC",2025,378.3,34,344.3,0.9101242400211472
+"Berkeley County, SC",2025,988.5,86.8,901.7,0.912190187152251

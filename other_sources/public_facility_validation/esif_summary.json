@@ -1,0 +1,17 @@
+{
+  "evidence": "same-report arithmetic + source monthly summaries; not predictive validation",
+  "esif": {
+    "water_approx_m3": 5450.992968959999,
+    "implied_report_water_m3": 5443.2,
+    "difference_pct": 0.14316888888887824,
+    "JJA_fraction": 0.4756944444444444,
+    "DJF_fraction": 0.06944444444444445,
+    "air_mean_kW_unweighted": 169.45833333333334,
+    "liquid_mean_kW_unweighted": 722.675,
+    "liquid_share_of_means": 0.8100526827081154,
+    "monthly_liquid_fraction_range": [
+      0.7959157626037013,
+      0.8302631578947369
+    ]
+  }
+}

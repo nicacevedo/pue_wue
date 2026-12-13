@@ -1,0 +1,26 @@
+{
+  "thermal_repository": "M-D-Murphy/Data-Centre-Waste-Heat",
+  "thermal_commit": "f2f733afb2e788a7a8ba1145f2f4d0762ecff133",
+  "thermal_blobs": {
+    "NREL_HPCDC_201609.csv": "14a1e5e0b978ad4033ac3d7aea2522ad898cca5d",
+    "NREL_HPCDC_201610.csv": "6cbe2bcb295a37b0e3c9039fb1e636100841ba9c",
+    "NREL_HPCDC_201611.csv": "42d1139fc4389ca41e813b2595cc4d5db4035e27",
+    "NREL_HPCDC_201612.csv": "a535fcff2dffc7dc9e21958c077be9db1520017b",
+    "NREL_HPCDC_201701.csv": "c05e0569afe3979031efabdea5b76d11c72d6e83",
+    "NREL_HPCDC_201702.csv": "381fab562f0e0d8d65514aa17c9a4083e55a3330",
+    "NREL_HPCDC_201703.csv": "db350d5db33c32a9ec922fb160147d7d9eab3833",
+    "NREL_HPCDC_201704.csv": "7d88f6d3a20b396d571c54d1097b3b61fec9bcb8",
+    "NREL_HPCDC_201705.csv": "1525de541aac06dc9c4a58b09d6cf7098e969707",
+    "NREL_HPCDC_201706.csv": "f6f1d51a7302561680750b1ed57f47a61150ed45",
+    "NREL_HPCDC_201707.csv": "dbb1909c3af31442a49a3fe581389e30989c8b01",
+    "NREL_HPCDC_201708.csv": "32690238a58e0322ae9204b90f99604343ed295b"
+  },
+  "air_summary_blob": "571d31f1845022e06751cbf8406295082654357e",
+  "liquid_summary_blob": "c93cbeb9a6ffc6fa2cbe50a49c3bac10ec4dd1c8",
+  "monthly_power_repository": "nicacevedo/data-center-externalities-modeling",
+  "monthly_power_commit": "5a66d74646da10fc418ff063627ad9b24e0f514a",
+  "monthly_power_path": "other_sources/nlr_esif_fullstack/facility_overhead/analysis/THERMOSYPHON_COMMISSIONING_AUDIT.csv",
+  "monthly_power_blob": "0122e9684da61ffcc05d382f3830a702363a2ff5",
+  "water_commit": "b252fc6f2a4d1fb6c78620279971cd08f94d3af6",
+  "water_blob": "26e91100624b86db22edfb58b8eb7e9761f82867"
+}

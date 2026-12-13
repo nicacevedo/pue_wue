@@ -1,0 +1,294 @@
+{
+  "source_blob": "7c976aee7ca0266b9b82d1282973c3fcf609f5d9",
+  "raw_rows": 55029,
+  "malformed": 0,
+  "distinct_dates": 48,
+  "distinct_minutes": 27603,
+  "minute_multiplicity": {
+    "1": 177,
+    "2": 27426,
+    "3": 0,
+    "4": 0
+  },
+  "complete_hour_blocks": 381,
+  "rejected_calendar_hours": 2404,
+  "train_hours": 276,
+  "test_hours": 105,
+  "train_days": 33,
+  "test_days": 15,
+  "test_start": "2022-07-21",
+  "first": "2022-05-08T20:00",
+  "last": "2022-09-01T13:00",
+  "scan": {
+    "Vw_1": {
+      "min": 71557.8,
+      "max": 187370.8,
+      "negative_steps": 0,
+      "positive_steps": 16455,
+      "zero_steps": 38573,
+      "first": 71557.8,
+      "last": 187370.8
+    },
+    "Vw_2": {
+      "min": 20958.3,
+      "max": 64107,
+      "negative_steps": 0,
+      "positive_steps": 2824,
+      "zero_steps": 52204,
+      "first": 20958.3,
+      "last": 64107
+    },
+    "Vw_3": {
+      "min": 5306.5,
+      "max": 15514.8,
+      "negative_steps": 0,
+      "positive_steps": 5750,
+      "zero_steps": 49278,
+      "first": 5306.5,
+      "last": 15514.8
+    },
+    "E_1": {
+      "min": 14579.4,
+      "max": 24496.6,
+      "negative_steps": 0,
+      "positive_steps": 21764,
+      "zero_steps": 33264,
+      "first": 14579.4,
+      "last": 24496.6
+    },
+    "E_2": {
+      "min": 453.9,
+      "max": 596.7,
+      "negative_steps": 0,
+      "positive_steps": 344,
+      "zero_steps": 54684,
+      "first": 453.9,
+      "last": 596.7
+    },
+    "E_3": {
+      "min": 15.5,
+      "max": 52.5,
+      "negative_steps": 0,
+      "positive_steps": 141,
+      "zero_steps": 54887,
+      "first": 15.5,
+      "last": 52.5
+    },
+    "E_4": {
+      "min": 133.7,
+      "max": 293.6,
+      "negative_steps": 0,
+      "positive_steps": 510,
+      "zero_steps": 54518,
+      "first": 133.7,
+      "last": 293.6
+    },
+    "P_1": {
+      "min": 14.5,
+      "max": 12047.1,
+      "negative_steps": 17930,
+      "positive_steps": 19635,
+      "zero_steps": 17463,
+      "first": 2464.9,
+      "last": 9472.2
+    },
+    "P_2": {
+      "min": 0,
+      "max": 122.4,
+      "negative_steps": 13659,
+      "positive_steps": 9508,
+      "zero_steps": 31861,
+      "first": 99.6,
+      "last": 0
+    },
+    "P_3": {
+      "min": 0,
+      "max": 56.4,
+      "negative_steps": 6106,
+      "positive_steps": 6316,
+      "zero_steps": 42606,
+      "first": 0,
+      "last": 0
+    },
+    "P_4": {
+      "min": 11.1,
+      "max": 200.6,
+      "negative_steps": 16613,
+      "positive_steps": 15074,
+      "zero_steps": 23341,
+      "first": 13.3,
+      "last": 175.1
+    },
+    "T_1": {
+      "min": 22.8,
+      "max": 25.8,
+      "negative_steps": 1155,
+      "positive_steps": 1182,
+      "zero_steps": 52691,
+      "first": 23.8,
+      "last": 23.9
+    },
+    "T_2": {
+      "min": 17.9,
+      "max": 25.8,
+      "negative_steps": 1488,
+      "positive_steps": 1619,
+      "zero_steps": 51921,
+      "first": 23.8,
+      "last": 24
+    },
+    "T_3": {
+      "min": 10.8,
+      "max": 44.3,
+      "negative_steps": 8133,
+      "positive_steps": 8536,
+      "zero_steps": 38359,
+      "first": 21.9,
+      "last": 24.1
+    },
+    "T_4": {
+      "min": 13.1,
+      "max": 69,
+      "negative_steps": 10921,
+      "positive_steps": 10577,
+      "zero_steps": 33530,
+      "first": 23.5,
+      "last": 24.7
+    },
+    "T_5": {
+      "min": 9.9,
+      "max": 50,
+      "negative_steps": 6773,
+      "positive_steps": 7402,
+      "zero_steps": 40853,
+      "first": 20.5,
+      "last": 24
+    },
+    "T_6": {
+      "min": 12.6,
+      "max": 27,
+      "negative_steps": 9307,
+      "positive_steps": 11003,
+      "zero_steps": 34718,
+      "first": 18.6,
+      "last": 16
+    },
+    "T_7": {
+      "min": 14,
+      "max": 39,
+      "negative_steps": 7238,
+      "positive_steps": 9281,
+      "zero_steps": 38509,
+      "first": 19.9,
+      "last": 22.5
+    },
+    "T_8": {
+      "min": 14.2,
+      "max": 28.8,
+      "negative_steps": 8858,
+      "positive_steps": 9670,
+      "zero_steps": 36500,
+      "first": 20.8,
+      "last": 23
+    },
+    "T_9": {
+      "min": 4.6,
+      "max": 42.3,
+      "negative_steps": 6494,
+      "positive_steps": 6774,
+      "zero_steps": 41760,
+      "first": 15.6,
+      "last": 21.4
+    },
+    "T_10": {
+      "min": 4.4,
+      "max": 32.5,
+      "negative_steps": 8468,
+      "positive_steps": 8429,
+      "zero_steps": 38131,
+      "first": 15.8,
+      "last": 20.8
+    },
+    "RH_1": {
+      "min": 19.9,
+      "max": 61.5,
+      "negative_steps": 4797,
+      "positive_steps": 4896,
+      "zero_steps": 45335,
+      "first": 23.8,
+      "last": 44.3
+    },
+    "RH_2": {
+      "min": 20.4,
+      "max": 90,
+      "negative_steps": 5655,
+      "positive_steps": 5644,
+      "zero_steps": 43729,
+      "first": 24.2,
+      "last": 45.5
+    },
+    "RH_3": {
+      "min": 20.1,
+      "max": 76.2,
+      "negative_steps": 12788,
+      "positive_steps": 12616,
+      "zero_steps": 29624,
+      "first": 26.8,
+      "last": 43.5
+    },
+    "RH_5": {
+      "min": 12,
+      "max": 87,
+      "negative_steps": 14316,
+      "positive_steps": 14098,
+      "zero_steps": 26614,
+      "first": 27.9,
+      "last": 41.7
+    },
+    "RH_6": {
+      "min": 23,
+      "max": 92.4,
+      "negative_steps": 17092,
+      "positive_steps": 15177,
+      "zero_steps": 22759,
+      "first": 28.5,
+      "last": 78
+    },
+    "RH_7": {
+      "min": 16.5,
+      "max": 78,
+      "negative_steps": 16736,
+      "positive_steps": 15463,
+      "zero_steps": 22829,
+      "first": 26.5,
+      "last": 38
+    },
+    "RH_8": {
+      "min": 19.6,
+      "max": 77.5,
+      "negative_steps": 16444,
+      "positive_steps": 15739,
+      "zero_steps": 22845,
+      "first": 24.9,
+      "last": 45
+    },
+    "RH_9": {
+      "min": 13.1,
+      "max": 91,
+      "negative_steps": 15258,
+      "positive_steps": 15608,
+      "zero_steps": 24162,
+      "first": 35.9,
+      "last": 40.3
+    },
+    "RH_10": {
+      "min": 32.8,
+      "max": 96.5,
+      "negative_steps": 15727,
+      "positive_steps": 15851,
+      "zero_steps": 23450,
+      "first": 37.2,
+      "last": 44.4
+    }
+  }
+}
