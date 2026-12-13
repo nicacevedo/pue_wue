@@ -1,0 +1,15 @@
+{
+  "raw_rows": 459161,
+  "valid_common_minutes": 451448,
+  "expected_minutes": 525600,
+  "complete_thermal_hours": 6073,
+  "observed_thermal_MWh": 6674.23245833332,
+  "observed_liquid_MWh": 5399.938733333328,
+  "observed_it_MWh": 6633.252729641874,
+  "it_valid_hours": 7495,
+  "mean_fill_thermal_MWh": 7821.899703606897,
+  "mean_fill_it_MWh": 7821.729511449753,
+  "source_annual_IT_MWh": 7776,
+  "thermal_coverage": 0.8589193302891933,
+  "observed_liquid_fraction": 0.8090726187684798
+}
