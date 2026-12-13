@@ -24,3 +24,12 @@ Run python reproduce.py in this directory. Optional --fetch-google or --google-c
 
 ## Review
 Acquire, hash, verify and align raw sources, preregister whole campaign/site/time holdouts, compare common target and domain baselines, report uncertainty and component errors. No frozen status promotion until independent tests pass. The editable PPTX/PDF decks, report PDF exports and figures remain in the separate local review ZIP; they are not part of this text/data commit.
+
+## Empirical follow-up — current status supersedes acquisition statements above
+
+- [Gap closure ledger](GAP_CLOSURE_STATUS.md) and [derived-output verification](derived_output_checks.json).
+- [Johra full counter audit](johra_counter_audit/README.md): 55,029 records, 381 complete hours; real chronological conditional test. Older instantaneous-flow assumption is not suitable for these cumulative counters.
+- [Johra physical boundary](johra_physical_boundary/README.md): original CSV schematic inspected; supply/exhaust/RO feed meters separated; provisional units and sensor uncertainty retained. No direct transfer to DC cooling coefficients.
+- [ESIF full thermal archive](esif_raw_thermal_audit/README.md): all 12 files processed, raw schema confirms air channel; thermal coverage 85.9%; monthly power support differs. Seasonal water proxy remains exploratory. No frozen water gate change.
+
+New fits exist as diagnostics; the original release reports remain historical snapshots. No canonical simulation or validation status has been promoted. All new experiments are additive.

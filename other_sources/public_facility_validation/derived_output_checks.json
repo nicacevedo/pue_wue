@@ -1,0 +1,253 @@
+{
+  "scope": "Independent recomputation from committed derived output tables, not a second raw-data run or external validation",
+  "input_head": "da2ff417ca1151482d180d4f6462d617c4aa4db1",
+  "n_checks": 41,
+  "checks": [
+    {
+      "name": "Johra total complete hours",
+      "actual": 381,
+      "expected": 381,
+      "pass": true
+    },
+    {
+      "name": "train hours",
+      "actual": 276,
+      "expected": 276,
+      "pass": true
+    },
+    {
+      "name": "supply train signed WAPE",
+      "actual": 35.308057460192565,
+      "expected": 35.308057460192565,
+      "pass": true
+    },
+    {
+      "name": "supply train positive WAPE",
+      "actual": 35.10926616594507,
+      "expected": 35.10926616594507,
+      "pass": true
+    },
+    {
+      "name": "supply train scaled WAPE",
+      "actual": 25.486626644561188,
+      "expected": 25.486626644561188,
+      "pass": true
+    },
+    {
+      "name": "supply train affine WAPE",
+      "actual": 27.214254524928776,
+      "expected": 27.214254524928776,
+      "pass": true
+    },
+    {
+      "name": "supply train mean WAPE",
+      "actual": 101.57215756621748,
+      "expected": 101.57215756621748,
+      "pass": true
+    },
+    {
+      "name": "exhaust train signed WAPE",
+      "actual": 116.41059172957297,
+      "expected": 116.41059172957297,
+      "pass": true
+    },
+    {
+      "name": "exhaust train positive WAPE",
+      "actual": 116.3787612890019,
+      "expected": 116.3787612890019,
+      "pass": true
+    },
+    {
+      "name": "exhaust train scaled WAPE",
+      "actual": 129.52358013347086,
+      "expected": 129.52358013347086,
+      "pass": true
+    },
+    {
+      "name": "exhaust train affine WAPE",
+      "actual": 79.67811297131489,
+      "expected": 79.67811297131489,
+      "pass": true
+    },
+    {
+      "name": "exhaust train mean WAPE",
+      "actual": 155.2748692797728,
+      "expected": 155.2748692797728,
+      "pass": true
+    },
+    {
+      "name": "train apparent feed ratio",
+      "actual": 0.3472846878790707,
+      "expected": 0.3472846878790707,
+      "pass": true
+    },
+    {
+      "name": "test hours",
+      "actual": 105,
+      "expected": 105,
+      "pass": true
+    },
+    {
+      "name": "supply test signed WAPE",
+      "actual": 29.000775795316745,
+      "expected": 29.000775795316745,
+      "pass": true
+    },
+    {
+      "name": "supply test positive WAPE",
+      "actual": 29.000775795316745,
+      "expected": 29.000775795316745,
+      "pass": true
+    },
+    {
+      "name": "supply test scaled WAPE",
+      "actual": 13.172069533226956,
+      "expected": 13.172069533226956,
+      "pass": true
+    },
+    {
+      "name": "supply test affine WAPE",
+      "actual": 13.29231187933349,
+      "expected": 13.29231187933349,
+      "pass": true
+    },
+    {
+      "name": "supply test mean WAPE",
+      "actual": 57.90512115782592,
+      "expected": 57.90512115782592,
+      "pass": true
+    },
+    {
+      "name": "exhaust test signed WAPE",
+      "actual": 68.67960999151084,
+      "expected": 68.67960999151084,
+      "pass": true
+    },
+    {
+      "name": "exhaust test positive WAPE",
+      "actual": 68.67960999151084,
+      "expected": 68.67960999151084,
+      "pass": true
+    },
+    {
+      "name": "exhaust test scaled WAPE",
+      "actual": 63.91626781898906,
+      "expected": 63.91626781898906,
+      "pass": true
+    },
+    {
+      "name": "exhaust test affine WAPE",
+      "actual": 62.369861409793096,
+      "expected": 62.369861409793096,
+      "pass": true
+    },
+    {
+      "name": "exhaust test mean WAPE",
+      "actual": 98.20495810818971,
+      "expected": 98.20495810818971,
+      "pass": true
+    },
+    {
+      "name": "test apparent feed ratio",
+      "actual": 0.699902671136588,
+      "expected": 0.699902671136588,
+      "pass": true
+    },
+    {
+      "name": "ESIF raw_rows",
+      "actual": 459161,
+      "expected": 459161,
+      "pass": true
+    },
+    {
+      "name": "ESIF valid_common_minutes",
+      "actual": 451448,
+      "expected": 451448,
+      "pass": true
+    },
+    {
+      "name": "ESIF expected_minutes",
+      "actual": 525600,
+      "expected": 525600,
+      "pass": true
+    },
+    {
+      "name": "ESIF complete_thermal_hours",
+      "actual": 6073,
+      "expected": 6073,
+      "pass": true
+    },
+    {
+      "name": "ESIF observed_thermal_MWh",
+      "actual": 6674.23245833332,
+      "expected": 6674.23245833332,
+      "pass": true
+    },
+    {
+      "name": "ESIF observed_liquid_MWh",
+      "actual": 5399.938733333328,
+      "expected": 5399.938733333328,
+      "pass": true
+    },
+    {
+      "name": "ESIF it_observed_MWh",
+      "actual": 6633.252729641874,
+      "expected": 6633.252729641874,
+      "pass": true
+    },
+    {
+      "name": "ESIF it_hours",
+      "actual": 7495,
+      "expected": 7495,
+      "pass": true
+    },
+    {
+      "name": "ESIF coverage",
+      "actual": 0.8589193302891933,
+      "expected": 0.8589193302891933,
+      "pass": true
+    },
+    {
+      "name": "ESIF liquid share",
+      "actual": 0.8090726187684798,
+      "expected": 0.8090726187684798,
+      "pass": true
+    },
+    {
+      "name": "constant_IT_intensity n",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "constant_IT_intensity WAPE",
+      "actual": 69.05570359368231,
+      "expected": 69.05570359368231,
+      "pass": true
+    },
+    {
+      "name": "drybulb_gated_IT n",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "drybulb_gated_IT WAPE",
+      "actual": 41.97874355182551,
+      "expected": 41.97874355182551,
+      "pass": true
+    },
+    {
+      "name": "wetbulb_gated_IT n",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "wetbulb_gated_IT WAPE",
+      "actual": 45.51187034842979,
+      "expected": 45.51187034842979,
+      "pass": true
+    }
+  ]
+}
