@@ -1,0 +1,38 @@
+[
+  {
+    "channel": 1,
+    "mean_P_native": 5747.666852580923,
+    "sum_E_counter": 2190.1999999999953,
+    "sum_P_over_1000_hour": 2189.8610708333326,
+    "ratio_E_to_P_over_1000": 1.0001547719949804,
+    "WAPE_pct": 0.750327177121253,
+    "positive_E": 381
+  },
+  {
+    "channel": 2,
+    "mean_P_native": 65.03881233595799,
+    "sum_E_counter": 24.900000000000034,
+    "sum_P_over_1000_hour": 24.779787500000012,
+    "ratio_E_to_P_over_1000": 1.0048512320777578,
+    "WAPE_pct": 19.562058232928447,
+    "positive_E": 241
+  },
+  {
+    "channel": 3,
+    "mean_P_native": 24.546102362204717,
+    "sum_E_counter": 9.499999999999984,
+    "sum_P_over_1000_hour": 9.352065000000001,
+    "ratio_E_to_P_over_1000": 1.0158184315442613,
+    "WAPE_pct": 101.18694736842114,
+    "positive_E": 95
+  },
+  {
+    "channel": 4,
+    "mean_P_native": 105.69878608923885,
+    "sum_E_counter": 40.80000000000001,
+    "sum_P_over_1000_hour": 40.2712375,
+    "ratio_E_to_P_over_1000": 1.0131300285967129,
+    "WAPE_pct": 29.573568218953532,
+    "positive_E": 265
+  }
+]
