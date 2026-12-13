@@ -1,0 +1,42 @@
+// Run from SPECpower_full_suite_bundle: node power_refit_benchmark.mjs
+// Tested on source CSV contents pinned at e0565aff7de31adf7973e0565da9385ab3b729d2.
+import fs from 'node:fs';
+function benchmark(files){
+ const legacy={Intel:[655,[.2299,.7104],[.2762,.3963,.2765],[.2497,1.0553,.2623,.4607]],AMD:[420,[.2687,.7095],[.2525,.8053,-.1177],[.1934,1.8615,.5036,.1114]],Ampere:[209,[.4554,.5209],[.4631,.5042,.0829],[.4460,.7982,.3884,.2451]],L4:[70.3,[.9331,.0674],[.9278,.1285,-.0487],[.9212,.1631,.1065,-.0488]],L40:[315.7,[.6493,.3840],[.6153,.5885,-.1769],[.6272,.4366,.5118,-.2120]],"4070":[193.3,[.5377,.4768],[.5243,.4972,-.0113],[.5437,.2818,.5348,-.0477]],GPU06:[203.4,[.6040,.4147],[.5812,.7223,-.2556],[.5953,.2517,.6786,-.3096]],A100:[313.8,[.6139,.4216],[.5891,.5632,-.1904],[.6023,.3062,.6286,-.2247]],MI210:[151,[.4422,.5255],[.4662,.2254,.2411],[.4552,.5690,.2192,.2964]]};
+ function csv(s){let rows=[],r=[],v="",quote=false;for(let i=0;i<s.length;i++){let c=s[i];if(c==='"'){if(quote&&s[i+1]==='"'){v+='"';i++}else quote=!quote;}else if(c===","&&!quote){r.push(v);v=""}else if(c==="\n"&&!quote){r.push(v.replace(/\r$/,""));rows.push(r);r=[];v=""}else v+=c}if(v||r.length){r.push(v);rows.push(r)}let h=rows.shift();return rows.map(r=>Object.fromEntries(h.map((x,i)=>[x,r[i]])))}
+ const median=a=>{a=[...a].sort((a,b)=>a-b);let i=Math.floor(a.length/2);return a.length%2?a[i]:(a[i-1]+a[i])/2}, group=(a,f)=>{let g={};for(const x of a)(g[f(x)]??=[]).push(x);return g},dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),basis=(q,m)=>m===1?[1,q]:m===2?[1,q,q*q]:[1,Math.min(.1,q),Math.max(q-.1,0),Math.max(q-.1,0)**2];
+ function lin(A,b){let n=b.length,M=A.map((r,i)=>[...r,b[i]]);for(let i=0;i<n;i++){let j=i;for(let k=i+1;k<n;k++)if(Math.abs(M[k][i])>Math.abs(M[j][i]))j=k;if(Math.abs(M[j][i])<1e-10)return null;[M[j],M[i]]=[M[i],M[j]];let z=M[i][i];for(let k=i;k<=n;k++)M[i][k]/=z;for(let j=0;j<n;j++)if(j!==i){let v=M[j][i];for(let k=i;k<=n;k++)M[j][k]-=v*M[i][k]}}return M.map(r=>r[n])}
+ function fit(points,m,anchor=null){
+  const n=m+1,H=Array.from({length:n},()=>Array(n).fill(0)),b=Array(n).fill(0);
+  for(const {q,y,w=1} of points){let a=basis(q,m);for(let i=0;i<n;i++){b[i]+=w*a[i]*y;for(let j=0;j<n;j++)H[i][j]+=w*a[i]*a[j]}}
+  const D=m===1?[[0,1]]:m===2?[[0,1,0],[0,1,2]]:[[0,1,0,0],[0,0,1,0],[0,0,1,1.8]];
+  const eq=anchor===null?[]:[[basis(0,m),anchor],[basis(1,m),1]];let best=null,err=Infinity;
+  for(let mask=0;mask<(1<<D.length);mask++){let E=[...eq,...D.flatMap((d,i)=>mask&(1<<i)?[[d,0]]:[])];if(E.length>n)continue;let A=H.map((r,i)=>[...r,...E.map(([d])=>d[i])]);for(const [d] of E)A.push([...d,...Array(E.length).fill(0)]);let z=lin(A,[...b,...E.map(e=>e[1])]);if(!z)continue;let c=z.slice(0,n);if(D.some(d=>dot(d,c)<-1e-8))continue;let loss=points.reduce((s,p)=>s+(p.w??1)*(dot(basis(p.q,m),c)-p.y)**2,0);if(loss<err){err=loss;best=c}}
+  if(!best)throw Error("fit failed");return best;
+ }
+ const rows=[],coeff=[],host=[],diagnostics=[];
+ function score(f,fold,m,method,test,pred,extra={}){let y=test.map(r=>r.y),p=test.map(pred);rows.push({family:f,fold,model:m,method,n:y.length,abs:y.reduce((s,v,i)=>s+Math.abs(v-p[i]),0),sum:y.reduce((a,b)=>a+b,0),bias:y.reduce((s,v,i)=>s+p[i]-v,0),...extra})}
+ const cpu=csv(files["SPECpower_cohort_100.csv"]);
+ const srv=Object.values(group(cpu,r=>r.result_id)).map(a=>{a.sort((a,b)=>+a.target_pct-+b.target_pct);let f=/amd/i.test(a[0].cpu)?"AMD":/ampere/i.test(a[0].cpu)?"Ampere":"Intel",p=+a.at(-1).power_W; if(a.length!==11||a.some((r,i)=>+r.target_pct!==10*i)||p<=0)throw Error("CPU grid");return {f,id:a[0].result_id,g:a[0].hardware_group,p,pts:a.map(r=>({q:+r.target_pct/100,y:+r.power_W/p}))}});
+ for(const [f,ss] of Object.entries(group(srv,s=>s.f))){
+  function fits(tr,m){let med=Array.from({length:11},(_,i)=>({q:i/10,y:median(tr.map(s=>s.pts[i].y))}));let pool=tr.flatMap(s=>s.pts);return {pointwise:fit(med,m),pooled:fit(pool,m),anchored:fit(med,m,med[0].y)}}
+  for(let m=1;m<=3;m++){let full=fits(ss,m);for(const [method,c] of Object.entries(full))coeff.push({family:f,model:m,method,c,pmax_W:median(ss.map(s=>s.p)),idle_fraction:dot(basis(0,m),c),end_fraction:dot(basis(1,m),c)});}
+  for(const s of ss){let tr=ss.filter(t=>t.g!==s.g);if(!tr.length)continue;for(let m=1;m<=3;m++){let ff=fits(tr,m);for(const [method,c] of Object.entries({legacy:legacy[f][m],...ff})){score(f,s.id,m,method,s.pts,r=>dot(basis(r.q,m),c)); // Conditional shape with measured test P100; not unknown-server absolute forecast.
+    score(f,s.id,m,method+"_absolute",s.pts.map(r=>({...r,y:r.y*s.p})),r=>dot(basis(r.q,m),c)*(method==="legacy"?legacy[f][0]:median(tr.map(t=>t.p))));}}}
+ }
+ for(const [path,source] of Object.entries(files)){if(!path.includes("mfu_aggregated"))continue;let f=path.match(/_([^_]+)\.csv$/)[1],raw=csv(source);let d=raw.filter(r=>r.model_name!=="baseline"&&r.mfu_percentage_mean!==""&&r.power_draw_watts_mean!==""&&Number.isFinite(+r.mfu_percentage_mean)&&+r.mfu_percentage_mean>=0&&+r.power_draw_watts_mean>0).map(r=>({job:r.model_name,q:+r.mfu_percentage_mean,y:+r.power_draw_watts_mean,wall:r.power_meter_active_power_w_mean===""?NaN:+r.power_meter_active_power_w_mean}));
+  let fullMax=Math.max(...d.map(r=>r.q)),by=group(d,r=>r.job); diagnostics.push({family:f,rows:d.length,jobs:Object.keys(by).length,fullMFU:fullMax,wallRows:d.filter(r=>Number.isFinite(r.wall)&&r.wall>0).length});
+  for(let m=1;m<=3;m++){let c=fit(d.map(r=>({q:r.q/fullMax,y:r.y/legacy[f][0]})),m);coeff.push({family:f,model:m,method:"pooled_active",c,pmax_W:legacy[f][0],idle_fraction:null,end_fraction:dot(basis(1,m),c),mfu_max:fullMax});}
+  for(const [job,te] of Object.entries(by)){let tr=d.filter(r=>r.job!==job),max=Math.max(...tr.map(r=>r.q));if(!(max>0))continue;let norm=tr.map(r=>({q:r.q/max,y:r.y/legacy[f][0]})),test=te.map(r=>({...r,q:r.q/max})),supported=test.filter(r=>r.q<=1+1e-12),nOutside=test.length-supported.length;
+   for(let m=1;m<=3;m++){let c=fit(norm,m);for(const [method,cf] of [["legacy_same_scale",legacy[f][m]],["pooled_active",c]]){score(f,job,m,method,test,r=>legacy[f][0]*dot(basis(r.q,m),cf),{outside:nOutside});if(supported.length)score(f,job,m,method+"_supported",supported,r=>legacy[f][0]*dot(basis(r.q,m),cf),{outside:0})}score(f,job,m,"legacy_historical_scale",te,r=>legacy[f][0]*dot(basis(r.q/fullMax,m),legacy[f][m]),{outside:nOutside})}
+   let wtr=tr.filter(r=>Number.isFinite(r.wall)&&r.wall>0),wte=te.filter(r=>Number.isFinite(r.wall)&&r.wall>0);if(wtr.length>=2&&wte.length){let c=lin([[wtr.length,wtr.reduce((s,r)=>s+r.y,0)],[wtr.reduce((s,r)=>s+r.y,0),wtr.reduce((s,r)=>s+r.y*r.y,0)]],[wtr.reduce((s,r)=>s+r.wall,0),wtr.reduce((s,r)=>s+r.y*r.wall,0)]);if(c)for(const [method,predict] of [["1.5x",r=>1.5*r.y],["affine",r=>c[0]+c[1]*r.y]])host.push({family:f,fold:job,method,n:wte.length,abs:wte.reduce((s,r)=>s+Math.abs(predict(r)-r.wall),0),sum:wte.reduce((s,r)=>s+r.wall,0),a:c[0],b:c[1]});}
+  }
+ }
+ const summary=Object.entries(group(rows,r=>[r.family,r.model,r.method].join("|"))).map(([k,a])=>({family:a[0].family,model:a[0].model,method:a[0].method,folds:a.length,n:a.reduce((s,r)=>s+r.n,0),WAPE:100*a.reduce((s,r)=>s+r.abs,0)/a.reduce((s,r)=>s+r.sum,0),medianFoldWAPE:median(a.map(r=>100*r.abs/r.sum)),biasPct:100*a.reduce((s,r)=>s+r.bias,0)/a.reduce((s,r)=>s+r.sum,0),outside:a.reduce((s,r)=>s+(r.outside??0),0)}));
+ const hs=Object.values(group(host,r=>r.family+"|"+r.method)).map(a=>({family:a[0].family,method:a[0].method,n:a.reduce((s,r)=>s+r.n,0),WAPE:100*a.reduce((s,r)=>s+r.abs,0)/a.reduce((s,r)=>s+r.sum,0),medianOffset:median(a.map(r=>r.a)),medianSlope:median(a.map(r=>r.b))}));
+ return {rows,summary,coeff,host,hostSummary:hs,diagnostics};
+}
+const names=["SPECpower_cohort_100.csv","external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_L4.csv","external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_L40.csv","external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_4070.csv","external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_GPU06.csv","external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_A100.csv","external_gpu_power_benchmark/aggregation_results/mfu_aggregated_per_config_MI210.csv"];
+const result=benchmark(Object.fromEntries(names.map(p=>[p,fs.readFileSync(p,'utf8')])));
+fs.mkdirSync('CorrectedPower', {recursive:true});
+for(const [k,v] of Object.entries(result)) fs.writeFileSync('CorrectedPower/'+k+'.json',JSON.stringify(v,null,2)+'\n');

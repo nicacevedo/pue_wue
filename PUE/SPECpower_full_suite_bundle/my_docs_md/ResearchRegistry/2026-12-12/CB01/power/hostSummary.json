@@ -1,0 +1,66 @@
+[
+  {
+    "family": "L4",
+    "method": "1.5x",
+    "n": 392,
+    "WAPE": 64.44859450902734,
+    "medianOffset": 282.4148896369478,
+    "medianSlope": -0.014289405124226245
+  },
+  {
+    "family": "L4",
+    "method": "affine",
+    "n": 392,
+    "WAPE": 0.07606431932262844,
+    "medianOffset": 282.4148896369478,
+    "medianSlope": -0.014289405124226245
+  },
+  {
+    "family": "L40",
+    "method": "1.5x",
+    "n": 504,
+    "WAPE": 5.032823021350246,
+    "medianOffset": 102.5024259438951,
+    "medianSlope": 1.0710001793955426
+  },
+  {
+    "family": "L40",
+    "method": "affine",
+    "n": 504,
+    "WAPE": 1.367592306066554,
+    "medianOffset": 102.5024259438951,
+    "medianSlope": 1.0710001793955426
+  },
+  {
+    "family": "GPU06",
+    "method": "1.5x",
+    "n": 336,
+    "WAPE": 39.6905496917856,
+    "medianOffset": 230.46082296639335,
+    "medianSlope": 0.9614090130928379
+  },
+  {
+    "family": "GPU06",
+    "method": "affine",
+    "n": 336,
+    "WAPE": 1.094898296423966,
+    "medianOffset": 230.46082296639335,
+    "medianSlope": 0.9614090130928379
+  },
+  {
+    "family": "MI210",
+    "method": "1.5x",
+    "n": 504,
+    "WAPE": 44.28842581167566,
+    "medianOffset": 263.31249605414763,
+    "medianSlope": -0.002233338885304013
+  },
+  {
+    "family": "MI210",
+    "method": "affine",
+    "n": 504,
+    "WAPE": 0.1178414627978429,
+    "medianOffset": 263.31249605414763,
+    "medianSlope": -0.002233338885304013
+  }
+]
