@@ -30,3 +30,7 @@ See [LITERATURE_BENCHMARK_LB01.md](LITERATURE_BENCHMARK_LB01.md) for new execute
 ### LB03 expanded reproducibility record
 
 [Expanded LB03 report](LB03_equipment_joint_repair/REPORT_EXPANDED.md) and [verified core bundle](LB03_equipment_joint_repair/LB03_core_repository.zip) supplement the first LB03 commit. Full hourly joint and equipment event outputs, per-branch temperature/PLR domain audit, source-plan cross-scoring and exact source hashes are now committed. The previous report remains historical, including its original WaterSplit allocation check. No production changes.
+
+## Independent review (2026-12-12)
+
+[Review response and controlled correction tests](../2026-12-12/README.md). The fixed-load scaling discrepancy, coefficient-wise median power endpoints, and WaterSplit-m1 accounting boundary confound previous headline comparisons. LB01–LB04 remain historical numerical benchmarks; do not use their affected headline rates as production-aligned/physically validated findings. See dated response for confirmed versus pending issues, actual sensitivity results, and correction priorities. The reviewer’s original full report is pending archival on their work branch.
