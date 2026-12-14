@@ -1,0 +1,68 @@
+[
+  {
+    "loop": "CHW",
+    "exp": 0,
+    "k": 0.01139211665527455,
+    "maxResidual": 1.9187673672149685e-10,
+    "maxError": 1.940876348527354e-10,
+    "maxLast": 1.6651055480555208e-8,
+    "overDesign": 12,
+    "maximumInputAtDesign": 0.9886078833447255,
+    "minimumFlowPumpPowerFraction": 0.3
+  },
+  {
+    "loop": "CHW",
+    "exp": 2,
+    "k": 0.01139211665527455,
+    "maxResidual": 1.685877215606979e-8,
+    "maxError": 1.7470006996589404e-8,
+    "maxLast": 4.762294311269372e-7,
+    "overDesign": 12,
+    "maximumInputAtDesign": 0.9886078833447255,
+    "minimumFlowPumpPowerFraction": 0.026999999999999996
+  },
+  {
+    "loop": "CW",
+    "exp": 0,
+    "k": 0.010252904989747095,
+    "maxResidual": 1.1330114624286125e-10,
+    "maxError": 1.1447465197989004e-10,
+    "maxLast": 1.0937346592907049e-8,
+    "overDesign": 11,
+    "maximumInputAtDesign": 0.9897470950102529,
+    "minimumFlowPumpPowerFraction": 0.3
+  },
+  {
+    "loop": "CW",
+    "exp": 2,
+    "k": 0.010252904989747095,
+    "maxResidual": 9.872866746363229e-9,
+    "maxError": 1.0193062838226297e-8,
+    "maxLast": 3.110002657346191e-7,
+    "overDesign": 11,
+    "maximumInputAtDesign": 0.9897470950102529,
+    "minimumFlowPumpPowerFraction": 0.026999999999999996
+  },
+  {
+    "loop": "CW+HX",
+    "exp": 0,
+    "k": 0.015037593984962405,
+    "maxResidual": 7.689389125431489e-10,
+    "maxError": 7.806781887609304e-10,
+    "maxLast": 5.0365491264961444e-8,
+    "overDesign": 16,
+    "maximumInputAtDesign": 0.9849624060150376,
+    "minimumFlowPumpPowerFraction": 0.3
+  },
+  {
+    "loop": "CW+HX",
+    "exp": 2,
+    "k": 0.015037593984962405,
+    "maxResidual": 6.939024688179529e-8,
+    "maxError": 7.277775448955026e-8,
+    "maxLast": 0.0000014676633718959232,
+    "overDesign": 16,
+    "maximumInputAtDesign": 0.9849624060150376,
+    "minimumFlowPumpPowerFraction": 0.026999999999999996
+  }
+]

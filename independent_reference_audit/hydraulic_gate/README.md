@@ -1,0 +1,9 @@
+# Hydraulic fixed-point and design-flow gate — 2026-12-14
+
+Baseline b402fdaa8d8a8fc3171a13f74c09708f75338691. [Canonical equations](https://github.com/nicacevedo/pue_wue/blob/b402fdaa8d8a8fc3171a13f74c09708f75338691/PUE/SPECpower_full_suite_bundle/cooling_sim.py#L234-L269); callers L324 and L372; convergence tracking L381–382, minimum-flow check L590, sensitivity L636.
+
+Normalize flow by design flow and incoming heat by rho cp dT Vdes. The exact canonical four-pass iteration becomes v=max(0.3,q+k*v^(1+P_EXP)), k=dp/(eta_h rho cp dT). Test 1001 equally spaced incoming loads q=0..1 for each of six pressure-law/loop combinations. Compare to a bracketed fixed-point root on [0.3,1.1] (stable low-flow branch); report absolute dimensionless residual, error and relative last-pass change. This is an executed algebraic transcription, not native Python or measured equipment data. CW+HX uses the documented 70 kPa sensitivity. No new literature source was verified; canonical source only.
+
+At v=1, the incoming heat limit is q=1-k, not 1, because shaft heat must also be transported. The count of samples above design flow is not proof that the actual simulator chooses those states: its upstream capacity constraints and design gains may exclude them. Design flow is not necessarily manufacturer maximum flow. The test demonstrates why convergence alone cannot establish hydraulic feasibility. At minimum flow, the two pressure laws predict shaft power fractions 0.3 and 0.027 of design respectively; this is a model sensitivity, not measured savings. Recommend an explicit equipment-specific maximum-flow gate and pressure/efficiency map only when supported by manufacturer data. No canonical changes.
+
+Reproduce: node independent_reference_audit/hydraulic_gate/check.mjs. Results in results.json. Existing audit index reviewed; binary slides not inspected; no full plant replay or independent equipment data acquired.

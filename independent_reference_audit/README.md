@@ -67,3 +67,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Advisor-week evidence and temporal flexibility
 
 [Advisor briefing](advisor_week/README.md) · [Self-contained HTML evidence pack](advisor_week/advisor_evidence_pack.html) · [One-factor complexity](advisor_week/one_factor_complexity.json) · [Temporal experiments](advisor_week/temporal_results.json) · [Synthetic subhour stress](advisor_week/temporal_stress_results.json). Consolidates closest-paper reproductions, evidence classes, complexity and recoverability, physical equations and parameter provenance. New 5-min-resolution fixed-CPU training/cooling sensitivity and coarse-command stress replay; no canonical changes.
+
+## Hydraulic fixed-point gate
+
+[Report](hydraulic_gate/README.md) · [Results](hydraulic_gate/results.json) · [Experiment register](hydraulic_gate/experiment_register.tsv). Six normalized pressure-law cases, 6,006 synthetic points; convergence versus design-flow boundary. No measured pump validation or canonical changes.
