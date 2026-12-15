@@ -71,3 +71,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Hydraulic fixed-point gate
 
 [Report](hydraulic_gate/README.md) · [Results](hydraulic_gate/results.json) · [Experiment register](hydraulic_gate/experiment_register.tsv). Six normalized pressure-law cases, 6,006 synthetic points; convergence versus design-flow boundary. No measured pump validation or canonical changes.
+
+## Historical price-only information gate
+
+[Report](forecast_price_gate/README.md) · [Results](forecast_price_gate/results.json) · [Experiment register](forecast_price_gate/experiment_register.tsv) · [Source review](forecast_price_gate/source_review.tsv). Four held-out days, fixed 20-hour training pool, oracle versus prior-day persistence and fixed timing; isolated price proxy, not coupled simulation.

@@ -1,0 +1,2 @@
+id	status	evidence	limitation
+F01	executed	120 historical input rows; four day price-only comparisons	unit incremental power proxy; no coupled plant or actual forecast archive
