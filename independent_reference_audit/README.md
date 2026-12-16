@@ -75,3 +75,7 @@ Future updates should record baseline commit, source provenance and review depth
 ## Historical price-only information gate
 
 [Report](forecast_price_gate/README.md) · [Results](forecast_price_gate/results.json) · [Experiment register](forecast_price_gate/experiment_register.tsv) · [Source review](forecast_price_gate/source_review.tsv). Four held-out days, fixed 20-hour training pool, oracle versus prior-day persistence and fixed timing; isolated price proxy, not coupled simulation.
+
+## Stored water-value response gate
+
+[Report](pareto_response_gate/README.md) · [Results](pareto_response_gate/results.json) · [Experiment register](pareto_response_gate/experiment_register.tsv) · [Source review](pareto_response_gate/source_review.tsv). Eight stored response tables checked for within-schedule dominance and water monotonicity; no canonical changes or new empirical validation.

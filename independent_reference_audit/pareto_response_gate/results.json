@@ -1,0 +1,410 @@
+{
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 1545,
+    "predictedDominated": 0,
+    "referenceDominated": 288,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "hot-dry|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 14,
+        "example": null
+      },
+      {
+        "key": "hot-humid|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 14,
+        "example": null
+      },
+      {
+        "key": "mild|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 14,
+        "example": null
+      },
+      {
+        "key": "shoulder|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 14,
+        "example": null
+      },
+      {
+        "key": "cold|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/joint/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 1523,
+    "predictedDominated": 0,
+    "referenceDominated": 290,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "hot-dry|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 16,
+        "example": null
+      },
+      {
+        "key": "hot-humid|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 16,
+        "example": null
+      },
+      {
+        "key": "mild|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 16,
+        "example": null
+      },
+      {
+        "key": "shoulder|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 16,
+        "example": null
+      },
+      {
+        "key": "cold|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/test/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 1126,
+    "predictedDominated": 0,
+    "referenceDominated": 86,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "2024-05-13|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 10,
+        "example": null
+      },
+      {
+        "key": "2024-05-14|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 6,
+        "example": null
+      },
+      {
+        "key": "2024-05-15|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 6,
+        "example": null
+      },
+      {
+        "key": "2024-05-16|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 6,
+        "example": null
+      },
+      {
+        "key": "2024-05-17|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 6,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/test/joint/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 1055,
+    "predictedDominated": 0,
+    "referenceDominated": 84,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "2024-05-13|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 14,
+        "example": null
+      },
+      {
+        "key": "2024-05-14|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 15,
+        "example": null
+      },
+      {
+        "key": "2024-05-15|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 14,
+        "example": null
+      },
+      {
+        "key": "2024-05-16|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 13,
+        "example": null
+      },
+      {
+        "key": "2024-05-17|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 16,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/tower_only/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 0,
+    "predictedDominated": 0,
+    "referenceDominated": 0,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "hot-dry|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      },
+      {
+        "key": "hot-humid|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      },
+      {
+        "key": "mild|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 10,
+        "example": null
+      },
+      {
+        "key": "shoulder|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 5,
+        "example": null
+      },
+      {
+        "key": "cold|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/tower_only/joint/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 0,
+    "predictedDominated": 0,
+    "referenceDominated": 0,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "hot-dry|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 13,
+        "example": null
+      },
+      {
+        "key": "hot-humid|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 12,
+        "example": null
+      },
+      {
+        "key": "mild|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 11,
+        "example": null
+      },
+      {
+        "key": "shoulder|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 12,
+        "example": null
+      },
+      {
+        "key": "cold|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/test/tower_only/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 0,
+    "predictedDominated": 0,
+    "referenceDominated": 0,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "2024-05-13|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 2,
+        "example": null
+      },
+      {
+        "key": "2024-05-14|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      },
+      {
+        "key": "2024-05-15|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      },
+      {
+        "key": "2024-05-16|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      },
+      {
+        "key": "2024-05-17|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 1,
+        "example": null
+      }
+    ]
+  },
+  "PUE/SPECpower_full_suite_bundle/Sim_figs/test/tower_only/joint/cooling_sim_frontier.csv": {
+    "rows": 3120,
+    "groups": 195,
+    "invalid": 0,
+    "predictedDominated": 0,
+    "referenceDominated": 0,
+    "predictedWaterIncreases": 0,
+    "referenceWaterIncreases": 0,
+    "referenceGroups": [
+      {
+        "key": "2024-05-13|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 12,
+        "example": null
+      },
+      {
+        "key": "2024-05-14|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 11,
+        "example": null
+      },
+      {
+        "key": "2024-05-15|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 12,
+        "example": null
+      },
+      {
+        "key": "2024-05-16|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 7,
+        "example": null
+      },
+      {
+        "key": "2024-05-17|P3-W0-C3",
+        "valid": 16,
+        "dominated": [],
+        "referenceDominated": [],
+        "unique": 15,
+        "example": null
+      }
+    ]
+  }
+}
